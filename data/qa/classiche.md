@@ -39,3 +39,20 @@ Differenze:
 - 1948: nazionalità di Troubetzkoy indicata come francese, da verificare.
 
 Eccezioni alla domenica (date confermate dall'albo italiano): 1908-05-18 (lunedì), 1913-05-12 e 1914-05-25 (lunedì, gare di due giorni), 1940-05-23 (giovedì), 1953-05-14 (giovedì).
+
+## 24 Ore di Le Mans (94 edizioni, 1923-2026)
+
+Fonte dei vincitori: [Wikipedia inglese](https://en.wikipedia.org/wiki/List_of_24_Hours_of_Le_Mans_winners). Date fino al 2020: [lemans-stats](https://rubennaatje.github.io/lemans-stats/years), che riporta il giorno di partenza (`data` è il giorno dopo). Le date 2021-2023 e 2025-2026 sono controllate su pagine di stampa e ufficiali; il 2024 (15-16 giugno) viene dalle conoscenze del modello, non da una pagina letta.
+
+Controlli indipendenti:
+
+- Date e vincitori: [The Third Turn](https://thethirdturn.com/wiki/24_Hours_of_Le_Mans) (campione: 1924-1926, 1930-1932, 1949-1954, 1958-1960, 1970-1972).
+- 2025: [FIA WEC](https://www.fiawec.com/en/news/les-24-heures-du-mans-2025-en-chiffres/8375) (date); 2026: [FIA WEC](https://www.fiawec.com/en/news/toyota-triumphs-in-epic-94th-edition-of-24-hours-of-le-mans/13634) e [AP/TSN](https://www.tsn.ca/motorsports/article/toyota-wins-le-mans-24-hour-race-to-end-ferraris-win-streak-in-the-endurance-classic/) (date e vincitori).
+
+Differenze e scelte:
+
+- 1949: Chinetti è indicato come statunitense da Wikipedia; nel 1949 usata la nazionalità italiana, come nelle vittorie precedenti.
+- Lord Howe e John Winter (pseudonimo di Louis Krages) sono scritti con il nome di gara.
+- Anni senza gara (1936, 1940-1948): non hanno una riga.
+
+La domenica è rispettata in tutte le edizioni, per costruzione dalla data di partenza (sempre di sabato).
