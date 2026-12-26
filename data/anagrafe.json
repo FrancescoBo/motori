@@ -1,1 +1,27 @@
-{}
+{
+"enzo-ferrari": {"nascita": "1898-02-18", "morte": "1988-08-14", "luogo": "Modena", "fonte": "https://en.wikipedia.org/wiki/Enzo_Ferrari", "letta": "2026-12-26", "nota": "La pagina riporta anche il 20 febbraio 1898 come data dell'atto di nascita; uso la data dell'infobox."},
+"gioacchino-colombo": {"nascita": "1903-01-09", "morte": "1988-04-24", "luogo": "Legnano", "fonte": "https://en.wikipedia.org/wiki/Gioacchino_Colombo", "letta": "2026-12-26", "nota": "Altre banche dati (oldracingcars, historicracing) danno la morte il 27 aprile 1987."},
+"ross-brawn": {"nascita": "1954-11-23", "morte": null, "luogo": "Ashton-under-Lyne", "fonte": "https://en.wikipedia.org/wiki/Ross_Brawn", "letta": "2026-12-26"},
+"marco-bezzecchi": {"nascita": "1998-11-12", "morte": null, "luogo": "Rimini", "fonte": "https://en.wikipedia.org/wiki/Marco_Bezzecchi", "letta": "2026-12-26"},
+"marc-marquez": {"nascita": "1993-02-17", "morte": null, "luogo": "Cervera", "fonte": "https://en.wikipedia.org/wiki/Marc_Marquez", "letta": "2026-12-26"},
+"francesco-bagnaia": {"nascita": "1997-01-14", "morte": null, "luogo": "Torino", "fonte": "https://en.wikipedia.org/wiki/Francesco_Bagnaia", "letta": "2026-12-26"},
+"alfieri-maserati": {"nascita": "1887-09-23", "morte": "1932-03-03", "luogo": "Voghera", "fonte": "https://en.wikipedia.org/wiki/Alfieri_Maserati", "letta": "2026-12-26"},
+"enea-bastianini": {"nascita": "1997-12-30", "morte": null, "luogo": "Rimini", "fonte": "https://en.wikipedia.org/wiki/Enea_Bastianini", "letta": "2026-12-26"},
+"celestino-vietti": {"nascita": "2001-10-13", "morte": null, "luogo": "Cirié", "fonte": "https://en.wikipedia.org/wiki/Celestino_Vietti", "letta": "2026-12-26"},
+"andrea-migno": {"nascita": "1996-01-10", "morte": null, "luogo": "Cattolica", "fonte": "https://en.wikipedia.org/wiki/Andrea_Migno", "letta": "2026-12-26"},
+"patrick-head": {"nascita": "1946-06-05", "morte": null, "luogo": "Farnborough", "fonte": "https://en.wikipedia.org/wiki/Patrick_Head", "letta": "2026-12-26"},
+"bill-france": {"nascita": "1909-09-26", "morte": "1992-06-07", "luogo": "Washington, D.C.", "fonte": "https://en.wikipedia.org/wiki/Bill_France_Sr.", "letta": "2026-12-26", "nota": "Pagina di Bill France Sr., fondatore di NASCAR; il figlio Bill France Jr. è un'altra persona."},
+"casey-stoner": {"nascita": "1985-10-16", "morte": null, "luogo": "Southport", "fonte": "https://en.wikipedia.org/wiki/Casey_Stoner", "letta": "2026-12-26"},
+"valentino-rossi": {"nascita": "1979-02-16", "morte": null, "luogo": "Urbino", "fonte": "https://en.wikipedia.org/wiki/Valentino_Rossi", "letta": "2026-12-26"},
+"giacomo-agostini": {"nascita": "1942-06-16", "morte": null, "luogo": "Brescia", "fonte": "https://en.wikipedia.org/wiki/Giacomo_Agostini", "letta": "2026-12-26"},
+"kenny-roberts": {"nascita": "1951-12-31", "morte": null, "luogo": "Modesto", "fonte": "https://en.wikipedia.org/wiki/Kenny_Roberts", "letta": "2026-12-26"},
+"marcello-gandini": {"nascita": "1938-08-26", "morte": "2024-03-13", "luogo": "Torino", "fonte": "https://en.wikipedia.org/wiki/Marcello_Gandini", "letta": "2026-12-26"},
+"jarno-saarinen": {"nascita": "1945-12-11", "morte": "1973-05-20", "luogo": "Turku", "fonte": "https://en.wikipedia.org/wiki/Jarno_Saarinen", "letta": "2026-12-26"},
+"kel-carruthers": {"nascita": "1938-01-03", "morte": null, "luogo": "Sydney", "fonte": "https://en.wikipedia.org/wiki/Kel_Carruthers", "letta": "2026-12-26"},
+"pier-paolo-bianchi": {"nascita": "1952-03-11", "fonte": "https://en.wikipedia.org/wiki/Pier_Paolo_Bianchi", "letta": "2026-12-26", "nota": "La pagina non indica il luogo di nascita né se il pilota sia deceduto; morte non compilata."},
+"murray-walker": {"nascita": "1923-10-10", "morte": "2021-03-13", "luogo": "Hall Green, Birmingham", "fonte": "https://en.wikipedia.org/wiki/Murray_Walker", "letta": "2026-12-26"},
+"charlie-whiting": {"nascita": "1952-08-12", "morte": "2019-03-14", "luogo": "Sevenoaks", "fonte": "https://en.wikipedia.org/wiki/Charlie_Whiting", "letta": "2026-12-26"},
+"louis-guillaume-perreaux": {"nascita": "1816-02-19", "morte": "1889-04-05", "luogo": "Almenêches", "fonte": "https://en.wikipedia.org/wiki/Louis-Guillaume_Perreaux", "letta": "2026-12-26"},
+"carlo-guzzi": {"nascita": "1889-11-04", "morte": "1964-11-03", "luogo": "Milano", "fonte": "https://it.wikipedia.org/wiki/Carlo_Guzzi", "letta": "2026-12-26"},
+"giorgio-parodi": {"morte": "1955-08-18", "fonte": "https://it.wikipedia.org/wiki/Giorgio_Parodi", "letta": "2026-12-26", "nota": "La pagina dà solo l'anno di nascita (1897): nascita non compilata."}
+}
