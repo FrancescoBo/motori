@@ -4,7 +4,7 @@ File JSON in UTF-8, testi in italiano. Gli identificativi sono minuscoli, senza 
 
 ## Come si combinano i file
 
-1. `data/spunti/MM.json` e `data/spunti/moto-MM.json`: fatti **calcolati** dai dati F1 e dall'albo del Motomondiale (`tools/genera_spunti.py`, `tools/genera_spunti_moto.py`). Non si correggono a mano.
+1. `data/spunti/MM.json` e `data/spunti/moto-MM.json` e `classiche-MM.json`: fatti **calcolati** dai dati F1, dall'albo del Motomondiale e da quelli delle classiche (`tools/genera_spunti*.py`). Non si correggono a mano.
 2. `data/fatti/MM.json`: fatti **raccolti** leggendo fonti. Se un fatto ha lo stesso `id` di uno spunto, lo sostituisce: è così che si corregge o si verifica uno spunto.
 3. `data/correzioni.json`: `{ "id": { "campo": valore } }`, per ritocchi veloci (per esempio la forza).
 
@@ -52,6 +52,7 @@ Un fatto non vale di più perché è italiano: l'occhio italiano sta nel campo `
 ### Trappole già incontrate
 
 - **Pagine-almanacco** ("questo giorno nella storia"). Utili per le idee, spesso imprecise nei numeri: non bastano mai da sole.
+- **Primati.** Un record vero ieri può essere caduto: controllare che valga ancora il giorno del post.
 - **Fuso orario.** La vendita della Honda F1: Autosport la data al 5 marzo 2009, il comunicato Honda al 6. Vale la data del luogo del fatto o del comunicato.
 - **Annuncio, firma, notizia sui giornali.** Sono spesso tre giorni diversi: scrivere quale si usa.
 - **Nazionalità.** Lo script guarda quella sportiva: Mario Andretti risulta statunitense, la Benetton italiana. I casi dubbi si decidono a mano.
@@ -73,7 +74,9 @@ Se le classi corrono in giorni diversi: `"date": { "125": "AAAA-MM-GG" }`. Se la
 
 Le classiche con una sola gara l'anno stanno in `data/albi/classiche/<competizione>.json`: formato in `prompts/6-albi-classiche.md`.
 
-`data/albi/piloti-moto.json` è generato dall'albo. Date di nascita e di morte dei piloti moto, e di chi manca in `persone.json`, vanno in `data/anagrafe.json` (formato in `prompts/5-anagrafe.md`).
+`data/albi/piloti-moto.json` e `piloti-classiche.json` sono generati dagli albi. Le persone e le marche aggiunte da giugno in poi stanno in `data/persone/MM.json` e `data/marche/MM.json`.
+
+Gli albi di Sanremo e della 1000 km di Monza sono parziali (non partono dalla prima edizione): non ricavarne "prime volte" o primati. Montecarlo non ha le date di 18 edizioni. Date di nascita e di morte dei piloti moto, e di chi manca in `persone.json`, vanno in `data/anagrafe.json` (formato in `prompts/5-anagrafe.md`).
 
 ## Formula 1 (generati da F1DB)
 

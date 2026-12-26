@@ -1,5 +1,5 @@
 """Funzioni condivise: lettura dei dati e unione di spunti automatici, fatti raccolti e correzioni."""
-import glob, json, os
+import datetime as dt, glob, json, os
 from urllib.parse import urlparse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -17,10 +17,15 @@ def leggi(rel):
         return json.load(f)
 
 
+def mensili(cartella):
+    """File aggiunti mese per mese (data/persone/MM.json, data/marche/MM.json): due sessioni non si pestano i piedi."""
+    return [os.path.relpath(p, ROOT) for p in sorted(glob.glob(os.path.join(ROOT, 'data', cartella, '*.json')))]
+
+
 def persone():
     """Vincitori moto, piloti F1 e anagrafica compilata a mano (che ha la precedenza)."""
-    p = {x['id']: x for x in leggi('data/albi/piloti-moto.json')}
-    for rel in ('data/f1/persone.json', 'data/persone.json'):
+    p = {x['id']: x for x in leggi('data/albi/piloti-classiche.json') + leggi('data/albi/piloti-moto.json')}
+    for rel in ['data/f1/persone.json', 'data/persone.json'] + mensili('persone'):
         for x in leggi(rel):
             p[x['id']] = {**p.get(x['id'], {}), **x}
     for i, x in leggi('data/anagrafe.json').items():  # nascite e morti completate a parte
@@ -31,8 +36,9 @@ def persone():
 
 def squadre():
     p = {x['id']: x for x in leggi('data/squadre.json')}
-    for x in leggi('data/marche.json'):
-        p[x['id']] = {**p.get(x['id'], {}), **x}
+    for rel in ['data/marche.json'] + mensili('marche'):
+        for x in leggi(rel):
+            p[x['id']] = {**p.get(x['id'], {}), **x}
     return p
 
 
@@ -44,9 +50,14 @@ def fatti():
             with open(p, encoding='utf-8') as f:
                 for x in json.load(f):
                     tutti[x['id']] = x
-    # uno spunto moto sparisce se un fatto raccolto racconta gia' quella gara
-    mano = [(f['data'], set(f['protagonisti'])) for f in tutti.values() if f['origine'] != 'Script' and f['ambito'] == 'Moto']
-    tutti = {i: f for i, f in tutti.items() if not (f['origine'] == 'Script' and f['ambito'] == 'Moto' and any(d == f['data'] and s & set(f['protagonisti']) for d, s in mano))}
+    # uno spunto da un albo sparisce se un fatto raccolto racconta gia' quella gara
+    g = lambda d: dt.date.fromisoformat(d).toordinal()
+    mano = [f for f in tutti.values() if f['origine'] != 'Script' and f['tipo'] not in ('Nascita', 'Morte')]
+    def doppio(f):
+        if f['origine'] != 'Script' or f['ambito'] == 'F1': return False
+        larg = 0 if '-moto-' in f['id'] else 2  # le classiche durano piu' giorni
+        return any(m.get('gara') == f.get('gara') or (m['ambito'] != 'F1' and abs(g(m['data']) - g(f['data'])) <= larg and set(m['protagonisti']) & set(f['protagonisti'])) for m in mano if m['data'][:7] == f['data'][:7])
+    tutti = {i: f for i, f in tutti.items() if not doppio(f)}
     for i, c in leggi('data/correzioni.json').items():
         if i in tutti:
             tutti[i] = {**tutti[i], **c}

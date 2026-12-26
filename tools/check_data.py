@@ -93,6 +93,7 @@ for p in sorted(glob.glob(os.path.join(ROOT, 'data/fatti/*.json')) + glob.glob(o
             avv.append(f"{k}: solo pagine-almanacco come fonte, serve una fonte specifica")
         if f['stato'] in ('Da rivedere', 'Scartato') and not f.get('note'): e('serve una nota che spieghi il motivo')
         if f['tipo'] == 'Morte' and f['tono'] != 'Lutto': e('una morte deve avere tono Lutto')
+        if mano and re.search(r'\b(ancora oggi|tuttora|nella storia|nessuno ha mai|nessun altro|record assoluto)\b', f['cosa']) and f['stato'] == 'Candidato' and 'primato' not in (f.get('note') or '').lower(): avv.append(f"{k}: contiene un primato, controllare che valga ancora oggi e scriverlo in note")
         if len(f['cosa']) > 700: avv.append(f"{k}: testo lungo ({len(f['cosa'])} caratteri)")
 
 mano = [f for (k, m), f in visti.items() if m]
@@ -102,7 +103,7 @@ for f in spunti:
     per_data[f['data']].append(f)
 for i, f in enumerate(mano):
     for g in per_data[f['data']] + [x for x in mano[i + 1:] if x['data'] == f['data']]:
-        if g['id'] != f['id'] and not (g['origine'] == 'Script' and g['ambito'] == f['ambito'] == 'Moto') and set(g['protagonisti']) & set(f['protagonisti']):
+        if g['id'] != f['id'] and (g['origine'] != 'Script' or g['tipo'] == f['tipo'] and g['tipo'] in ('Nascita', 'Morte')) and set(g['protagonisti']) & set(f['protagonisti']):
             avv.append(f"possibile doppione: {f['id']} / {g['id']}")
 
 # equilibrio dei fatti raccolti, mese per mese
