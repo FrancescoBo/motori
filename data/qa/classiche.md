@@ -131,3 +131,7 @@ Controlli indipendenti: date di arrivo 1979-1983, 1989, 1995, 2000 sulla retrosp
 
 - La retrospettiva stampa «13 gennaio 2002» con partenza «28 dicembre 2002»: la partenza è del 2001.
 - 2008: annullata, nessuna riga.
+
+## 500 Miglia di Indianapolis (110 edizioni, 1911-2026)
+
+Vincitori, date e vetture: [Wikipedia inglese](https://en.wikipedia.org/wiki/List_of_Indianapolis_500_winners). Controlli indipendenti (riepilogo AP su [NBC Sports](https://www.nbcsports.com/motor-sports/news/highlights-from-the-the-indianapolis-500-runnings-51-60)): 1967, 1968, 1969, 1977, 1978, 1979, 1981. Nessuna data mancante. Fino al 1970 si correva il 30 maggio in qualunque giorno (31 se il 30 era domenica).
