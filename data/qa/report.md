@@ -5,7 +5,7 @@ Generato il 2026-12-26 da `tools/check_data.py`.
 - Fatti: 2194 (raccolti a mano o da modelli: 102; automatici: 2092)
 - Stato: Candidato 2165, Verificato 28, Da rivedere 1
 - Giorni con un fatto di forza 2 o 3: 285 su 366
-- Errori: 0; avvisi: 9
+- Errori: 0; avvisi: 1
 
 ## Errori
 
@@ -13,15 +13,7 @@ Nessuno.
 
 ## Avvisi
 
-- 1926-04-28-parry-thomas-record-miglio: solo pagine-almanacco come fonte, serve una fonte specifica
-- 1946-04-22-villoresi-nizza-dopoguerra: solo pagine-almanacco come fonte, serve una fonte specifica
-- 1960-04-18-ireland-primo-successo-lotus: solo pagine-almanacco come fonte, serve una fonte specifica
-- 1964-04-17-ford-mustang-debutto: solo pagine-almanacco come fonte, serve una fonte specifica
-- 1977-04-11-waldegard-safari-escort: solo pagine-almanacco come fonte, serve una fonte specifica
-- 1979-04-15-villeneuve-race-of-champions: solo pagine-almanacco come fonte, serve una fonte specifica
-- 1981-04-23-lotus-88-bocciata: solo pagine-almanacco come fonte, serve una fonte specifica
-- 1982-04-18-monza-prima-gara-gruppo-c: solo pagine-almanacco come fonte, serve una fonte specifica
-- 1990-04-16-waldegard-ultima-safari: solo pagine-almanacco come fonte, serve una fonte specifica
+- 1979-04-15-villeneuve-race-of-champions: più fonti ma dello stesso sito, valgono come una
 
 ## Equilibrio della raccolta
 
