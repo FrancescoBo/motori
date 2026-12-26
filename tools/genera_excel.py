@@ -55,7 +55,7 @@ def main(dest, dal, al):
         ris = [[c for c in r] for r in w['Risultati'].iter_rows(min_row=5, values_only=True) if r[0]]
 
     # proposta automatica: solo per i giorni senza scelta
-    scelte, ult, decp, lutto = {}, {}, None, None
+    scelte, ult, decp, lutto, ultimi = {}, {}, None, None, []
     for g in giorni:
         v = vecchi.get(g)
         if v and v['id']:
@@ -64,13 +64,14 @@ def main(dest, dal, al):
             def costo(x):
                 y = ult.get(chi(x))
                 return ((3 if (int(x['data'][:4]) // 10) == decp else 0) + (4 if y and (g - y).days < 10 else 0) + (4 if x['tono'] == 'Lutto' and lutto and (g - lutto).days < 7 else 0)
-                        + (1 if x['tono'] == 'Lutto' else 0) + (2 if x['tipo'] in ('Nascita', 'Morte') else 0) - 2 * x['forza'] - (1.2 if x['italiano'] else 0) - x.get('peso', 50) / 100)
+                        + (1 if x['tono'] == 'Lutto' else 0) + (2 if x['tipo'] in ('Nascita', 'Morte') else 0) + (2.5 if x['ambito'] != 'F1' and ultimi[-1:] not in ([], ['F1']) else 0) + (3 if x['ambito'] == 'Moto' and 'Moto' in ultimi[-6:] else 0) - (2 if x['ambito'] != 'F1' and ultimi[-2:] == ['F1', 'F1'] else 0)
+                        + (1.5 if x['data'] >= '2018' else 0) - (1 if x['stato'] == 'Verificato' else 0) + (6 if x['stato'] == 'Da rivedere' else 0) - 2 * x['forza'] - (1.2 if x['italiano'] else 0) - x.get('peso', 50) / 100)
             buoni = [x for x in cand[g] if x['forza'] >= 2]
             f = min(buoni, key=costo) if buoni else None
         scelte[g] = f
         decp = int(f['data'][:4]) // 10 if f else None
         if f:
-            ult[chi(f)] = g
+            ult[chi(f)] = g; ultimi.append(f['ambito'])
             if f['tono'] == 'Lutto': lutto = g
     caro = set()
     for k in sorted({(g - dal).days // 7 for g in giorni}):
@@ -88,7 +89,7 @@ def main(dest, dal, al):
     testi = [('Calendario editoriale: pagina motori', None),
              ('Generato il', dt.date.today().strftime('%d/%m/%Y') + ', da tools/genera_excel.py'), ('Che cosa compili', 'Solo le celle gialle. Il resto si aggiorna da solo.'),
              ('Calendario', 'Nella colonna «Fatto scelto» apri il menu: trovi i candidati di quel giorno. Puoi anche incollare un altro id preso dalla pagina o dal foglio Archivio. Titolo, anno, protagonista e gli altri dati compaiono da soli.'),
-             ('Proposta iniziale', 'I fatti già inseriti sono una proposta automatica, basata quasi solo sui dati di Formula 1. Va rivista quando ci saranno i fatti raccolti per marzo e aprile.'),
+             ('Proposta iniziale', 'I fatti già inseriti sono una proposta automatica, che alterna ambiti, epoche e protagonisti. Marzo comprende i fatti raccolti; aprile per ora ha solo i dati di Formula 1 e va rifatto dopo la raccolta.'),
              ('Candidati', 'Fino a 6 fatti per giorno, dal più forte. Forza 3 = da carosello, 2 = da post breve, 1 = di riserva.'),
              ('Equilibrio', 'Conta i post del periodo indicato e li confronta con gli obiettivi. Gli obiettivi e le date in giallo si possono cambiare.'),
              ('Risultati', 'Una riga per post e per social dopo l\'uscita. Il tasso è interazioni diviso visualizzazioni.'),

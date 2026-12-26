@@ -66,6 +66,8 @@ for p in sorted(glob.glob(os.path.join(ROOT, 'data/fatti/*.json')) + glob.glob(o
             g = {gruppo(s['url']) for s in f['fonti'] if s.get('url')}
             if len(g) < 2 and not any(s['tipo'] == "Giornale dell'epoca" for s in f['fonti']):
                 e('verificato senza due fonti indipendenti né un giornale dell\'epoca')
+        if mano and f['stato'] == 'Candidato' and len(f['fonti']) > 1 and len({gruppo(s['url']) for s in f['fonti'] if s.get('url')}) < 2 and not f.get('note'):
+            avv.append(f"{k}: più fonti ma dello stesso sito, valgono come una")
         if f['stato'] in ('Da rivedere', 'Scartato') and not f.get('note'): e('serve una nota che spieghi il motivo')
         if f['tipo'] == 'Morte' and f['tono'] != 'Lutto': e('una morte deve avere tono Lutto')
         if len(f['cosa']) > 700: avv.append(f"{k}: testo lungo ({len(f['cosa'])} caratteri)")
@@ -80,6 +82,16 @@ for i, f in enumerate(mano):
         if g['id'] != f['id'] and set(g['protagonisti']) & set(f['protagonisti']):
             avv.append(f"possibile doppione: {f['id']} / {g['id']}")
 
+# equilibrio dei fatti raccolti, mese per mese
+equi = []
+for m in range(1, 13):
+    xs = [f for f in mano if f['data'][5:7] == f'{m:02d}' and f['stato'] != 'Scartato']
+    if len(xs) < 15:
+        continue
+    q = lambda cond: round(100 * sum(map(cond, xs)) / len(xs))
+    equi.append(f"{m:02d}: {len(xs)} fatti; F1 {q(lambda f: f['ambito'] == 'F1')}%, moto {q(lambda f: f['ambito'] == 'Moto')}%; "
+                f"dal 2010 in poi {q(lambda f: f['data'] >= '2010')}% (obiettivo: massimo 25%); nascite e morti {q(lambda f: f['tipo'] in ('Nascita', 'Morte'))}% (massimo 20%); italiani {q(lambda f: bool(f['italiano']))}%")
+
 T = [f for f in fatti() if f['stato'] != 'Scartato']
 forti = {f['data'][5:] for f in T if f['forza'] >= 2}
 giorni = [(dt.date(2024, 1, 1) + dt.timedelta(i)).strftime('%m-%d') for i in range(366)]
@@ -89,12 +101,13 @@ righe = ['# Controllo dei dati', '', f'Generato il {dt.date.today().isoformat()}
          f'- Fatti: {len(T)} (raccolti a mano o da modelli: {len(mano)}; automatici: {len(T) - len(mano)})',
          '- Stato: ' + ', '.join(f'{k} {v}' for k, v in c.items()),
          f'- Giorni con un fatto di forza 2 o 3: {len(forti)} su 366', f'- Errori: {len(err)}; avvisi: {len(avv)}', '']
-for t, xs in (('Errori', err), ('Avvisi', avv), ('Giorni scoperti', [', '.join(f'{int(g[3:])}/{int(g[:2])}' for g in scop)])):
+for t, xs in (('Errori', err), ('Avvisi', avv), ('Equilibrio della raccolta', equi), ('Giorni scoperti', [', '.join(f'{int(g[3:])}/{int(g[:2])}' for g in scop)])):
     righe += [f'## {t}', ''] + ([f'- {x}' for x in xs] or ['Nessuno.']) + ['']
 os.makedirs(os.path.join(ROOT, 'data/qa'), exist_ok=True)
 with open(os.path.join(ROOT, 'data/qa/report.md'), 'w', encoding='utf-8') as f:
     f.write('\n'.join(righe))
 print('\n'.join(righe[4:8]))
+for x in equi: print('equilibrio', x)
 for x in err[:40]: print('ERRORE', x)
 for x in avv[:20]: print('avviso', x)
 sys.exit(bool(err))

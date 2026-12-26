@@ -11,13 +11,17 @@ Per il mese servono **da 40 a 60 fatti**, con queste priorità:
 1. Almeno 2 fatti di forza 2 o 3 per ogni **giorno scoperto** (elenco in `data/qa/report.md`).
 2. Almeno 1 fatto extra-GP per ogni altro giorno.
 3. Circa metà con un legame italiano, senza forzarlo.
-4. Indicativamente 60% Formula 1 e suo mondo, 15% moto, 25% il resto. Tra le moto contano anche 125 e 250: molti piloti italiani hanno lì una parte importante della loro storia.
+4. **Ambito:** circa 45% Formula 1 e suo mondo, 20% moto, 35% il resto (rally, endurance, corse storiche, America, industria). I GP di F1 ci sono già: qui servono le storie fuori dalla gara. Tra le moto contano anche 125 e 250: molti piloti italiani hanno lì una parte importante della loro storia.
+5. **Epoca:** al massimo 25% dei fatti dal 2010 in poi, e solo se resteranno: un titolo, un addio, una svolta. Contratti di metà classifica, annunci di calendario e cambi di sedile recenti no. Per la F1 cerca soprattutto tra il 1950 e il 2009: passaggi di pilota, liti, nascite e chiusure di squadre, soluzioni tecniche vietate, scandali, prime volte.
+6. **Nascite e morti:** insieme al massimo il 20%, solo per figure che hanno una storia da raccontare.
+
+`check_data.py` stampa una riga "equilibrio" con queste percentuali: guardala a metà lavoro, quando puoi ancora correggere.
 
 Se per un giorno non trovi niente di solido, lascialo scoperto e scrivilo nel rapporto. Meglio un vuoto che un fatto debole gonfiato.
 
 ## Prima di iniziare
 
-1. Leggi `SCHEMA.md` per intero e i due fatti di esempio in `data/fatti/03.json`: sono il formato e il tono da seguire.
+1. Leggi `SCHEMA.md` per intero e i fatti `Verificato` in `data/fatti/03.json`, note comprese: sono il formato, il tono e il livello di precisione da seguire.
 2. Guarda `data/spunti/MM.json` del mese: quei fatti ci sono già, non rifarli.
 3. Esegui `python3 tools/check_data.py`: deve finire senza errori.
 
@@ -26,13 +30,18 @@ Se per un giorno non trovi niente di solido, lascialo scoperto e scrivilo nel ra
 - Ricerca web mirata: "accadde oggi" di testate affidabili, comunicati di squadre e case, archivi di giornali, siti di musei e federazioni, Wikipedia per orientarti.
 - **Apri** ogni pagina che citi. Un risultato di ricerca o un riassunto non è una fonte.
 - La data del giorno deve essere scritta nella pagina. Se c'è solo "all'inizio di marzo", il fatto non entra.
-- Per ogni fatto prova a trovare una seconda fonte indipendente. Se non c'è, il fatto entra lo stesso con una sola.
+- Per almeno 5 fatti italiani prova un giornale dell'epoca (archivio de La Stampa, archivio de l'Unità, emeroteca del CONI): è la fonte che vale di più.
+- Per ogni fatto prova a trovare una seconda fonte indipendente. Due articoli dello stesso sito, o due testate che riprendono lo stesso comunicato, valgono come una. Se non c'è, il fatto entra lo stesso con una sola.
 
 ## Regole che non si discutono
 
 - **Niente dalla memoria.** Se una cosa la sai ma non trovi la pagina che la dice, non la scrivi.
 - **Niente frasi copiate** o tradotte parola per parola: leggi, poi racconta con parole tue.
 - `stato` è sempre `Candidato`, oppure `Da rivedere` se le fonti non concordano (in `note` scrivi chi dice che cosa). Mai `Verificato`: lo decide un'altra sessione.
+- **`Da rivedere` solo se il dubbio tocca la data o la sostanza.** Se le fonti litigano su un dettaglio (età, luogo di nascita, numero esatto), togli il dettaglio dal testo, segnalo in `note` e lascia `Candidato`.
+- **Attento alle scorciatoie.** Invenzioni e auto hanno spesso più autori, e un titolo può essere stato vinto con due modelli diversi: non attribuire tutto a uno solo. Per i brevetti distingui deposito, rilascio e costruzione.
+- Per ogni persona nominata controlla la grafia esatta del nome e **se è ancora viva**: scrivi `nascita` e, se serve, `morte` in `persone.json`.
+- `tono`: `Festa` solo per vittorie e successi, non per ogni annuncio.
 - `origine` è `Sonnet`. Ogni fonte ha `letta` con la data di oggi.
 - Non modificare mai `data/spunti/`, `data/f1/`, `data/squadre.json` e `data/circuiti.json`.
 - Non aggiustare un dato per far passare un controllo: se non torna, `Da rivedere` con una nota.
@@ -42,5 +51,6 @@ Se per un giorno non trovi niente di solido, lascialo scoperto e scrivilo nel ra
 ## Consegna
 
 1. Scrivi i fatti in `data/fatti/MM.json`, uno per riga, in ordine di giorno, **senza togliere quelli già presenti**. Aggiungi le persone e le marche che mancano.
-2. Ogni 15 fatti circa: `python3 tools/check_data.py`, `python3 tools/build_data.py`, commit (`Fatti di marzo: giorni 1-10`) e push su `main`.
+2. Ogni 15 fatti circa: `python3 tools/check_data.py`, `python3 tools/build_data.py`, commit (`Fatti di aprile: giorni 1-10`), poi `git pull --rebase` e push su `main`.
+   Può esserci un'altra sessione che lavora sul Motomondiale. Se `git pull` segnala un conflitto in `data/motori-data.js` o `data/qa/report.md`, non risolverlo a mano: sono file generati, rilancia i due script e prosegui.
 3. Alla fine scrivi in chat un rapporto breve: quanti fatti, quanti per ambito, giorni rimasti scoperti, fatti `Da rivedere`, siti che non si aprivano, e i 5 fatti più belli con una riga sul perché.

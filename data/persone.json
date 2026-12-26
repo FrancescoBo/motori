@@ -14,7 +14,7 @@
 {"id": "patrick-head", "nome": "Patrick", "cognome": "Head", "nazione": "gb"},
 {"id": "milt-marion", "nome": "Milt", "cognome": "Marion", "nazione": "us"},
 {"id": "bill-france", "nome": "Bill", "cognome": "France", "nazione": "us"},
-{"id": "franco-uncini", "nome": "Franco", "cognome": "Uncini", "nazione": "it"},
+{"id": "franco-uncini", "nome": "Franco", "cognome": "Uncini", "nazione": "it", "nascita": "1955-03-09"},
 {"id": "casey-stoner", "nome": "Casey", "cognome": "Stoner", "nazione": "au"},
 {"id": "valentino-rossi", "nome": "Valentino", "cognome": "Rossi", "nazione": "it"},
 {"id": "giacomo-agostini", "nome": "Giacomo", "cognome": "Agostini", "nazione": "it"},
@@ -27,7 +27,7 @@
 {"id": "charlie-whiting", "nome": "Charlie", "cognome": "Whiting", "nazione": "gb"},
 {"id": "carlo-guzzi", "nome": "Carlo", "cognome": "Guzzi", "nazione": "it"},
 {"id": "giorgio-parodi", "nome": "Giorgio", "cognome": "Parodi", "nazione": "it"},
-{"id": "louis-guillaume-perraux", "nome": "Louis-Guillaume", "cognome": "Perraux", "nazione": "fr"},
+{"id": "louis-guillaume-perreaux", "nome": "Louis-Guillaume", "cognome": "Perreaux", "nazione": "fr"},
 {"id": "sabine-schmitz", "nome": "Sabine", "cognome": "Schmitz", "nazione": "de"},
 {"id": "andrea-dovizioso", "nome": "Andrea", "cognome": "Dovizioso", "nazione": "it"},
 {"id": "eddie-jordan", "nome": "Eddie", "cognome": "Jordan", "nazione": "ie"},
@@ -39,9 +39,10 @@
 {"id": "emil-jellinek", "nome": "Emil", "cognome": "Jellinek", "nazione": "at"},
 {"id": "fernando-minoia", "nome": "Ferdinando", "cognome": "Minoia", "nazione": "it"},
 {"id": "giuseppe-morandi", "nome": "Giuseppe", "cognome": "Morandi", "nazione": "it"},
-{"id": "sandro-munari", "nome": "Sandro", "cognome": "Munari", "nazione": "it"},
+{"id": "sandro-munari", "nome": "Sandro", "cognome": "Munari", "nazione": "it", "nascita": "1940-03-27", "morte": "2026-02-27"},
 {"id": "henry-segrave", "nome": "Henry", "cognome": "Segrave", "nazione": "gb"},
 {"id": "carlo-abarth", "nome": "Carlo", "cognome": "Abarth", "nazione": "it"},
 {"id": "guido-scagliarini", "nome": "Guido", "cognome": "Scagliarini", "nazione": "it"},
-{"id": "stefano-perugini", "nome": "Stefano", "cognome": "Perugini", "nazione": "it"}
+{"id": "stefano-perugini", "nome": "Stefano", "cognome": "Perugini", "nazione": "it"},
+{"id": "jean-claude-migeot", "nome": "Jean-Claude", "cognome": "Migeot", "nazione": "fr"}
 ]

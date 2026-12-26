@@ -18,6 +18,7 @@ Le pagine di stagione di Wikipedia in inglese: `https://en.wikipedia.org/wiki/AA
 
 - Dopo ogni decennio conta le vittorie per pilota e confrontale con una classifica pubblica dei plurivincitori. Alla fine i totali di Agostini, Nieto, Hailwood, Rossi e Biaggi devono coincidere: se non coincidono, cerca la gara mancante, non correggere il totale.
 - Differenze che restano: in `data/qa/motomondiale.md`.
-- `python3 tools/check_data.py` senza errori, poi commit e push su `main` a ogni decennio.
+- `python3 tools/check_data.py` senza errori, poi commit, `git pull --rebase` e push su `main` a ogni decennio.
+- Lavora **solo** in `data/albi/motomondiale/` e `data/qa/motomondiale.md`: un'altra sessione sta scrivendo i fatti. Non serve lanciare `build_data.py`. Non mettere nel commit `data/qa/report.md`: riportalo indietro con `git checkout data/qa/report.md`.
 
 Alla fine scrivi un rapporto breve: stagioni fatte, dubbi, totale dei piloti italiani vincitori per classe.
