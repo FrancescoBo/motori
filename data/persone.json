@@ -104,5 +104,17 @@
 {"id": "eliska-junkova", "nome": "Eliška", "cognome": "Junková", "nazione": "cz", "nascita": "1900-11-16", "morte": "1994-01-05", "luogo": "Olomouc"},
 {"id": "albert-divo", "nome": "Albert", "cognome": "Divo", "nazione": "fr"},
 {"id": "al-unser-jr", "nome": "Al", "cognome": "Unser jr", "nazione": "us"},
-{"id": "scott-goodyear", "nome": "Scott", "cognome": "Goodyear", "nazione": "ca"}
+{"id": "scott-goodyear", "nome": "Scott", "cognome": "Goodyear", "nazione": "ca"},
+{"id": "charlie-collier", "nome": "Charlie", "cognome": "Collier", "nazione": "gb"},
+{"id": "rem-fowler", "nome": "Rem", "cognome": "Fowler", "nazione": "gb"},
+{"id": "a-j-foyt", "nome": "A. J.", "cognome": "Foyt", "nazione": "us"},
+{"id": "gordon-johncock", "nome": "Gordon", "cognome": "Johncock", "nazione": "us"},
+{"id": "janet-guthrie", "nome": "Janet", "cognome": "Guthrie", "nazione": "us"},
+{"id": "angel-nieto", "nome": "Ángel", "cognome": "Nieto", "nazione": "es"},
+{"id": "nicky-hayden", "nome": "Nicky", "cognome": "Hayden", "nazione": "us", "nascita": "1981-07-30", "morte": "2017-05-22", "luogo": "Owensboro"},
+{"id": "helio-castroneves", "nome": "Hélio", "cognome": "Castroneves", "nazione": "br"},
+{"id": "alex-palou", "nome": "Álex", "cognome": "Palou", "nazione": "es"},
+{"id": "umberto-masetti", "nome": "Umberto", "cognome": "Masetti", "nazione": "it", "nascita": "1926-05-04", "morte": "2006-05-28", "luogo": "Parma"},
+{"id": "tarquinio-provini", "nome": "Tarquinio", "cognome": "Provini", "nazione": "it", "nascita": "1933-05-29", "morte": "2005-01-06", "luogo": "Roveleto di Cadeo"},
+{"id": "rob-walker", "nome": "Rob", "cognome": "Walker", "nazione": "gb"}
 ]

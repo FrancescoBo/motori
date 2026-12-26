@@ -21,5 +21,10 @@
 {"id": "rolls-royce", "nome": "Rolls-Royce", "nazione": "gb"},
 {"id": "itala", "nome": "Itala", "nazione": "it"},
 {"id": "marmon", "nome": "Marmon", "nazione": "us"},
-{"id": "chenard-walcker", "nome": "Chenard & Walcker", "nazione": "fr"}
+{"id": "chenard-walcker", "nome": "Chenard & Walcker", "nazione": "fr"},
+{"id": "matchless", "nome": "Matchless", "nazione": "gb"},
+{"id": "norton", "nome": "Norton", "nazione": "gb"},
+{"id": "volkswagen", "nome": "Volkswagen", "nazione": "de"},
+{"id": "gilera", "nome": "Gilera", "nazione": "it"},
+{"id": "mondial", "nome": "Mondial", "nazione": "it"}
 ]

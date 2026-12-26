@@ -2,10 +2,10 @@
 
 Generato il 2026-12-26 da `tools/check_data.py`.
 
-- Fatti: 2218 (raccolti a mano o da modelli: 127; automatici: 2091)
-- Stato: Candidato 2189, Verificato 28, Da rivedere 1
+- Fatti: 2235 (raccolti a mano o da modelli: 145; automatici: 2090)
+- Stato: Candidato 2206, Verificato 28, Da rivedere 1
 - Giorni con un fatto di forza 2 o 3: 288 su 366
-- Errori: 0; avvisi: 6
+- Errori: 0; avvisi: 12
 
 ## Errori
 
@@ -18,13 +18,19 @@ Nessuno.
 - possibile doppione: 1950-05-13-silverstone-primo-mondiale-re / 1950-05-13-esordio-luigi-fagioli
 - possibile doppione: 1950-05-13-silverstone-primo-mondiale-re / 1950-05-13-esordio-nino-farina
 - possibile doppione: 1950-05-13-silverstone-primo-mondiale-re / 1950-05-13-gp-great-britain
+- possibile doppione: 1961-05-14-moss-monaco-ferrari / 1961-05-14-gp-monaco
+- possibile doppione: 1981-05-31-villeneuve-turbo-monaco / 1981-05-31-gp-monaco
+- possibile doppione: 1982-05-23-patrese-monaco-senza-saperlo / 1982-05-23-gp-monaco
+- possibile doppione: 1988-05-15-senna-monaco-portier / 1988-05-15-gp-monaco
+- possibile doppione: 1992-05-17-mansell-cinque-su-cinque / 1992-05-17-gp-san-marino
+- possibile doppione: 1996-05-19-panis-monaco-ligier / 1996-05-19-gp-monaco
 - possibile doppione: 2002-05-12-austria-ordine-ferrari-barrichello / 2002-05-12-gp-austria
 
 ## Equilibrio della raccolta
 
 - 03: 53 fatti; F1 36%, moto 26%; dal 2010 in poi 38% (obiettivo: massimo 25%); nascite e morti 26% (massimo 20%); italiani 49%
 - 04: 49 fatti; F1 29%, moto 20%; dal 2010 in poi 0% (obiettivo: massimo 25%); nascite e morti 18% (massimo 20%); italiani 53%
-- 05: 25 fatti; F1 20%, moto 4%; dal 2010 in poi 0% (obiettivo: massimo 25%); nascite e morti 4% (massimo 20%); italiani 76%
+- 05: 43 fatti; F1 28%, moto 16%; dal 2010 in poi 5% (obiettivo: massimo 25%); nascite e morti 9% (massimo 20%); italiani 70%
 
 ## Giorni scoperti
 
