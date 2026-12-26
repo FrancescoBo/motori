@@ -30,5 +30,18 @@
 {"id": "louis-guillaume-perraux", "nome": "Louis-Guillaume", "cognome": "Perraux", "nazione": "fr"},
 {"id": "sabine-schmitz", "nome": "Sabine", "cognome": "Schmitz", "nazione": "de"},
 {"id": "andrea-dovizioso", "nome": "Andrea", "cognome": "Dovizioso", "nazione": "it"},
-{"id": "eddie-jordan", "nome": "Eddie", "cognome": "Jordan", "nazione": "ie"}
+{"id": "eddie-jordan", "nome": "Eddie", "cognome": "Jordan", "nazione": "ie"},
+{"id": "harvey-postlethwaite", "nome": "Harvey", "cognome": "Postlethwaite", "nazione": "gb"},
+{"id": "gottlieb-daimler", "nome": "Gottlieb", "cognome": "Daimler", "nazione": "de"},
+{"id": "fermin-velez", "nome": "Fermín", "cognome": "Vélez", "nazione": "es"},
+{"id": "andy-evans", "nome": "Andy", "cognome": "Evans", "nazione": "us"},
+{"id": "wilhelm-werner", "nome": "Wilhelm", "cognome": "Werner", "nazione": "de"},
+{"id": "emil-jellinek", "nome": "Emil", "cognome": "Jellinek", "nazione": "at"},
+{"id": "fernando-minoia", "nome": "Ferdinando", "cognome": "Minoia", "nazione": "it"},
+{"id": "giuseppe-morandi", "nome": "Giuseppe", "cognome": "Morandi", "nazione": "it"},
+{"id": "sandro-munari", "nome": "Sandro", "cognome": "Munari", "nazione": "it"},
+{"id": "henry-segrave", "nome": "Henry", "cognome": "Segrave", "nazione": "gb"},
+{"id": "carlo-abarth", "nome": "Carlo", "cognome": "Abarth", "nazione": "it"},
+{"id": "guido-scagliarini", "nome": "Guido", "cognome": "Scagliarini", "nazione": "it"},
+{"id": "stefano-perugini", "nome": "Stefano", "cognome": "Perugini", "nazione": "it"}
 ]
