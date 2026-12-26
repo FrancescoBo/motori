@@ -122,3 +122,12 @@ Sono incluse le edizioni dal 1965, anche quelle più corte e le 6 Ore del Mondia
 Controlli indipendenti: 1973, 1974, 1975, 1978, 1979 (racingsportscars e Motor Sport). Nessuna data mancante. Il 25 aprile spiega molte date non di domenica.
 
 - La tabella di Wikipedia non riporta ancora la 6 Ore dell'8 novembre 2026: aggiunta da fonte di stampa.
+
+## Dakar (47 edizioni, 1979-2026; 2008 annullata)
+
+Vincitori e mezzi: [Wikipedia inglese](https://en.wikipedia.org/wiki/Dakar_Rally). Date 1979-2007: [retrospettiva 1979-2007](https://www.horizonsunlimited.com/hubb/attachments/morocco/24643d1605898042-searching-old-dakar-routes-histo_1979_2007_us.pdf); 2009-2026: pagine di edizione di Wikipedia (2019, 2020 e 2024 dagli estratti di ricerca).
+
+Controlli indipendenti: date di arrivo 1979-1983, 1989, 1995, 2000 sulla retrospettiva; vincitori auto 2011-2018 con la [galleria di Motorsport.com](https://www.motorsport.com/dakar/news/dakar-winners-cars-list/4624302/). Nessuna data mancante. In `vincitori` ci sono pilota e navigatore dell'auto; `moto` è il pilota.
+
+- La retrospettiva stampa «13 gennaio 2002» con partenza «28 dicembre 2002»: la partenza è del 2001.
+- 2008: annullata, nessuna riga.
