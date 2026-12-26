@@ -88,11 +88,11 @@
 {"id": "henri-toivonen", "nome": "Henri", "cognome": "Toivonen", "nazione": "fi", "morte": "1986-05-02"},
 {"id": "sergio-cresto", "nome": "Sergio", "cognome": "Cresto", "nazione": "us", "nascita": "1956-01-19", "morte": "1986-05-02"},
 {"id": "marcel-renault", "nome": "Marcel", "cognome": "Renault", "nazione": "fr", "nascita": "1872-05-14", "luogo": "Parigi"},
-{"id": "louis-renault", "nome": "Louis", "cognome": "Renault", "nazione": "fr"},
-{"id": "charles-rolls", "nome": "Charles", "cognome": "Rolls", "nazione": "gb"},
-{"id": "henry-royce", "nome": "Henry", "cognome": "Royce", "nazione": "gb"},
+{"id": "louis-renault", "nome": "Louis", "cognome": "Renault", "nazione": "fr", "nascita": "1877-02-12", "morte": "1944-10-24", "luogo": "Parigi"},
+{"id": "charles-rolls", "nome": "Charles", "cognome": "Rolls", "nazione": "gb", "nascita": "1877-08-27", "morte": "1910-07-12", "luogo": "Londra"},
+{"id": "henry-royce", "nome": "Henry", "cognome": "Royce", "nazione": "gb", "nascita": "1863-03-27", "morte": "1933-04-22", "luogo": "Alwalton"},
 {"id": "henry-edmunds", "nome": "Henry", "cognome": "Edmunds", "nazione": "gb"},
-{"id": "alessandro-cagno", "nome": "Alessandro", "cognome": "Cagno", "nazione": "it"},
+{"id": "alessandro-cagno", "nome": "Alessandro", "cognome": "Cagno", "nazione": "it", "nascita": "1883-05-02", "morte": "1971-12-23", "luogo": "Torino"},
 {"id": "vincenzo-florio", "nome": "Vincenzo", "cognome": "Florio", "nazione": "it", "nascita": "1883-03-18", "morte": "1959-01-06", "luogo": "Palermo"},
 {"id": "mario-umberto-borzacchini", "nome": "Baconin", "cognome": "Borzacchini", "nazione": "it"},
 {"id": "franco-cortese", "nome": "Franco", "cognome": "Cortese", "nazione": "it", "nascita": "1903-02-10", "morte": "1986-11-13", "luogo": "Oggebbio"},
@@ -100,5 +100,9 @@
 {"id": "renzo-pasolini", "nome": "Renzo", "cognome": "Pasolini", "nazione": "it", "nascita": "1938-07-18", "morte": "1973-05-20", "luogo": "Rimini"},
 {"id": "ray-harroun", "nome": "Ray", "cognome": "Harroun", "nazione": "us", "nascita": "1879-01-12", "morte": "1968-01-19", "luogo": "Spartansburg"},
 {"id": "andre-lagache", "nome": "André", "cognome": "Lagache", "nazione": "fr", "nascita": "1885-01-21", "morte": "1938-10-02", "luogo": "Pantin"},
-{"id": "rene-leonard", "nome": "René", "cognome": "Léonard", "nazione": "fr", "nascita": "1889-06-23", "morte": "1965-08-15"}
+{"id": "rene-leonard", "nome": "René", "cognome": "Léonard", "nazione": "fr", "nascita": "1889-06-23", "morte": "1965-08-15"},
+{"id": "eliska-junkova", "nome": "Eliška", "cognome": "Junková", "nazione": "cz", "nascita": "1900-11-16", "morte": "1994-01-05", "luogo": "Olomouc"},
+{"id": "albert-divo", "nome": "Albert", "cognome": "Divo", "nazione": "fr"},
+{"id": "al-unser-jr", "nome": "Al", "cognome": "Unser jr", "nazione": "us"},
+{"id": "scott-goodyear", "nome": "Scott", "cognome": "Goodyear", "nazione": "ca"}
 ]

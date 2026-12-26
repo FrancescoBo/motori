@@ -2,10 +2,10 @@
 
 Generato il 2026-12-26 da `tools/check_data.py`.
 
-- Fatti: 2213 (raccolti a mano o da modelli: 122; automatici: 2091)
-- Stato: Candidato 2184, Verificato 28, Da rivedere 1
+- Fatti: 2218 (raccolti a mano o da modelli: 127; automatici: 2091)
+- Stato: Candidato 2189, Verificato 28, Da rivedere 1
 - Giorni con un fatto di forza 2 o 3: 288 su 366
-- Errori: 0; avvisi: 0
+- Errori: 0; avvisi: 6
 
 ## Errori
 
@@ -13,13 +13,18 @@ Nessuno.
 
 ## Avvisi
 
-Nessuno.
+- possibile doppione: 1950-05-13-silverstone-primo-mondiale-re / 1950-05-13-esordio-alfa-romeo
+- possibile doppione: 1950-05-13-silverstone-primo-mondiale-re / 1950-05-13-esordio-juan-manuel-fangio
+- possibile doppione: 1950-05-13-silverstone-primo-mondiale-re / 1950-05-13-esordio-luigi-fagioli
+- possibile doppione: 1950-05-13-silverstone-primo-mondiale-re / 1950-05-13-esordio-nino-farina
+- possibile doppione: 1950-05-13-silverstone-primo-mondiale-re / 1950-05-13-gp-great-britain
+- possibile doppione: 2002-05-12-austria-ordine-ferrari-barrichello / 2002-05-12-gp-austria
 
 ## Equilibrio della raccolta
 
 - 03: 53 fatti; F1 36%, moto 26%; dal 2010 in poi 38% (obiettivo: massimo 25%); nascite e morti 26% (massimo 20%); italiani 49%
 - 04: 49 fatti; F1 29%, moto 20%; dal 2010 in poi 0% (obiettivo: massimo 25%); nascite e morti 18% (massimo 20%); italiani 53%
-- 05: 20 fatti; F1 10%, moto 5%; dal 2010 in poi 0% (obiettivo: massimo 25%); nascite e morti 5% (massimo 20%); italiani 80%
+- 05: 25 fatti; F1 20%, moto 4%; dal 2010 in poi 0% (obiettivo: massimo 25%); nascite e morti 4% (massimo 20%); italiani 76%
 
 ## Giorni scoperti
 
