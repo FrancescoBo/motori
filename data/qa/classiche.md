@@ -96,3 +96,13 @@ Differenze:
 - 1978: 2-8 ottobre (calendario ed eWRC) contro 3-7.
 - 1992: eWRC dà 11-15 ottobre, Wikipedia 12-14 o 12-15; usato eWRC.
 - 1994 (9 o 10-12), 1997 (12 o 13-15), 2002 (19 o 20-22): solo l'inizio differisce; scelti 9, 12 e 20.
+
+## 12 Ore di Sebring (74 edizioni, 1952-2026)
+
+Vincitori e vetture: [Wikipedia inglese](https://en.wikipedia.org/wiki/12_Hours_of_Sebring). Date: [archivio di racingsportscars.com](https://www.racingsportscars.com/track/archive/SEBRING.html) (1962-2026); 1952-1961 da [sebringraceway.com](https://www.sebringraceway.com/track-history/), pagine di edizione di Wikipedia, Revs Institute e dagli estratti di The Third Turn.
+
+Controlli indipendenti (date su racingsportscars): 1975, 1978, 1995, 1998, 2020. Nessuna data mancante.
+
+- 1975: arrivo il 21 marzo, di venerdì (The Third Turn dà il 22).
+- 1998: racingsportscars dà il 22 marzo (domenica); usato il 21.
+- 1953-1955 corse di domenica, 1967 il 1° aprile, 2020 il 14 novembre: tutto coerente.
