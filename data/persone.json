@@ -78,5 +78,6 @@
 {"id": "ferruccio-lamborghini", "nome": "Ferruccio", "cognome": "Lamborghini", "nazione": "it", "nascita": "1916-04-28", "morte": "1993-02-20"},
 {"id": "john-parry-thomas", "nome": "John Godfrey", "cognome": "Parry-Thomas", "nazione": "gb"},
 {"id": "camille-jenatzy", "nome": "Camille", "cognome": "Jenatzy", "nazione": "be"},
-{"id": "phil-read", "nome": "Phil", "cognome": "Read", "nazione": "gb"}
+{"id": "phil-read", "nome": "Phil", "cognome": "Read", "nazione": "gb"},
+{"id": "alfredo-milani", "nome": "Alfredo", "cognome": "Milani", "nazione": "it"}
 ]
