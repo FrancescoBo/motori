@@ -79,3 +79,20 @@ Differenze:
 - 2016: la tabella dà 22-24, la pagina dell'edizione 22-25 (e nel testo 21-24); usato 22-24.
 
 Il rally dura più giorni: l'arrivo cade spesso in un giorno feriale e il controllo sulla domenica non si applica. 1939: un solo record per i due equipaggi a pari merito. Anni senza gara (1913-1923, 1940-1948, 1957, 1974): non hanno una riga.
+
+## Rallye Sanremo (30 edizioni, 1973-2003)
+
+Solo gli anni del Mondiale: manca il 1995 (valido solo per la Coppa 2 litri). Il 1986 è incluso con nota: la gara si corse, ma la FIA ne annullò il risultato per il Mondiale; se servono solo i risultati validi, va tolta quella riga.
+
+Vincitori e vetture: [albo del Rallye Sanremo](https://www.rallyesanremo.it/media), sito ufficiale. Date: pagine di stagione del Mondiale su Wikipedia inglese (1973-1999, 2002) e pagine di edizione (2000, 2001, 2003).
+
+Controlli indipendenti (eWRC-results, dagli estratti del motore di ricerca): 1975, 1978, 1982, 1983, 1992. Vincitori del Mondiale confrontati anche con juwra.com.
+
+Differenze:
+
+- Il sito ufficiale scrive «Vatanen/Harriman (FIN)»: la grafia corretta è Harryman, britannico. Per il 2000-2002 indica «Panizzi/Panizzi».
+- 1975: Wikipedia dà 1-4 ottobre nel calendario e 4-10 nella tabella dei risultati; eWRC conferma 1-4.
+- 1982, 1983: le due tabelle di Wikipedia divergono sul giorno di arrivo; usato eWRC (9 e 7 ottobre).
+- 1978: 2-8 ottobre (calendario ed eWRC) contro 3-7.
+- 1992: eWRC dà 11-15 ottobre, Wikipedia 12-14 o 12-15; usato eWRC.
+- 1994 (9 o 10-12), 1997 (12 o 13-15), 2002 (19 o 20-22): solo l'inizio differisce; scelti 9, 12 e 20.
