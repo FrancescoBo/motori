@@ -1,0 +1,10 @@
+{"anno": 1960, "fonte": {"url": "https://en.wikipedia.org/wiki/1960_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1960-01-francia", "data": "1960-05-22", "nome": "GP di Francia", "circuito": "Clermont-Ferrand (Charade)", "paese": "fr", "classi": {"350": "Gary Hocking (zw)", "500": "John Surtees (gb)"}},
+{"id": "1960-02-tt", "data": "1960-06-17", "nome": "Tourist Trophy", "circuito": "Isola di Man", "paese": "gb", "classi": {"125": "Carlo Ubbiali (it)", "250": "Gary Hocking (zw)", "350": "John Hartle (gb)", "500": "John Surtees (gb)"}, "nota": "Al TT le classi corrono in giorni diversi: la data è quella riportata per il GP e vale solo per una parte delle gare, da verificare prima dell'uso."},
+{"id": "1960-03-olanda", "data": "1960-06-25", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Carlo Ubbiali (it)", "250": "Carlo Ubbiali (it)", "350": "John Surtees (gb)", "500": "Remo Venturi (it)"}},
+{"id": "1960-04-belgio", "data": "1960-07-03", "nome": "GP del Belgio", "circuito": "Spa-Francorchamps", "paese": "be", "classi": {"125": "Ernst Degner (de)", "250": "Carlo Ubbiali (it)", "500": "John Surtees (gb)"}},
+{"id": "1960-05-germania", "data": "1960-07-24", "nome": "GP di Germania", "circuito": "Solitude", "paese": "de", "classi": {"250": "Gary Hocking (zw)", "500": "John Surtees (gb)"}},
+{"id": "1960-06-ulster", "data": "1960-08-06", "nome": "GP dell'Ulster", "circuito": "Dundrod", "paese": "gb", "classi": {"125": "Carlo Ubbiali (it)", "250": "Carlo Ubbiali (it)", "350": "John Surtees (gb)", "500": "John Hartle (gb)"}},
+{"id": "1960-07-nazioni", "data": "1960-09-11", "nome": "GP delle Nazioni", "circuito": "Monza", "paese": "it", "classi": {"125": "Carlo Ubbiali (it)", "250": "Carlo Ubbiali (it)", "350": "Gary Hocking (zw)", "500": "John Surtees (gb)"}}
+]}

@@ -1,0 +1,14 @@
+{"anno": 1961, "fonte": {"url": "https://en.wikipedia.org/wiki/1961_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1961-01-spagna", "data": "1961-04-23", "nome": "GP di Spagna", "circuito": "Montjuïc", "paese": "es", "classi": {"125": "Tom Phillis (au)", "250": "Gary Hocking (zw)"}},
+{"id": "1961-02-germania-ovest", "data": "1961-05-14", "nome": "GP della Germania Ovest", "circuito": "Hockenheim", "paese": "de", "classi": {"125": "Ernst Degner (de)", "250": "Kunimitsu Takahashi (jp)", "350": "František Šťastný (cz)", "500": "Gary Hocking (zw)"}},
+{"id": "1961-03-francia", "data": "1961-05-21", "nome": "GP di Francia", "circuito": "Clermont-Ferrand (Charade)", "paese": "fr", "classi": {"125": "Tom Phillis (au)", "250": "Tom Phillis (au)", "500": "Gary Hocking (zw)"}},
+{"id": "1961-04-tt", "data": "1961-06-12", "nome": "Tourist Trophy", "circuito": "Isola di Man", "paese": "gb", "classi": {"125": "Mike Hailwood (gb)", "250": "Mike Hailwood (gb)", "350": "Phil Read (gb)", "500": "Mike Hailwood (gb)"}, "nota": "Al TT le classi corrono in giorni diversi: la data è quella riportata per il GP e vale solo per una parte delle gare, da verificare prima dell'uso."},
+{"id": "1961-05-olanda", "data": "1961-06-24", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Tom Phillis (au)", "250": "Mike Hailwood (gb)", "350": "Gary Hocking (zw)", "500": "Gary Hocking (zw)"}},
+{"id": "1961-06-belgio", "data": "1961-07-02", "nome": "GP del Belgio", "circuito": "Spa-Francorchamps", "paese": "be", "classi": {"125": "Luigi Taveri (ch)", "250": "Jim Redman (zw)", "500": "Gary Hocking (zw)"}},
+{"id": "1961-07-germania-est", "data": "1961-07-30", "nome": "GP della Germania Est", "circuito": "Sachsenring", "paese": "de", "classi": {"125": "Ernst Degner (de)", "250": "Mike Hailwood (gb)", "350": "Gary Hocking (zw)", "500": "Gary Hocking (zw)"}},
+{"id": "1961-08-ulster", "data": "1961-08-12", "nome": "GP dell'Ulster", "circuito": "Dundrod", "paese": "gb", "classi": {"125": "Kunimitsu Takahashi (jp)", "250": "Bob McIntyre (gb)", "350": "Gary Hocking (zw)", "500": "Gary Hocking (zw)"}},
+{"id": "1961-09-nazioni", "data": "1961-09-03", "nome": "GP delle Nazioni", "circuito": "Monza", "paese": "it", "classi": {"125": "Ernst Degner (de)", "250": "Jim Redman (zw)", "350": "Gary Hocking (zw)", "500": "Mike Hailwood (gb)"}},
+{"id": "1961-10-svezia", "data": "1961-09-17", "nome": "GP di Svezia", "circuito": "Kristianstad (Råbelöv)", "paese": "se", "classi": {"125": "Luigi Taveri (ch)", "250": "Mike Hailwood (gb)", "350": "František Šťastný (cz)", "500": "Gary Hocking (zw)"}},
+{"id": "1961-11-argentina", "data": "1961-10-15", "nome": "GP d'Argentina", "circuito": "Buenos Aires", "paese": "ar", "classi": {"125": "Tom Phillis (au)", "250": "Tom Phillis (au)", "500": "Jorge Kissling (ar)"}}
+]}
