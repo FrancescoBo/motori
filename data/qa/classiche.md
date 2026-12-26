@@ -19,3 +19,23 @@ Differenze:
 - 1927: l'albo ufficiale scrive «Minoja», Wikipedia «Minoia»; usato Minoia.
 
 Eccezioni alla domenica: nessuna.
+
+## Targa Florio (61 edizioni, 1906-1977)
+
+Fonte: [albo d'oro di Wikipedia italiana](https://it.wikipedia.org/wiki/Albo_d%27oro_della_Targa_Florio) (con le date).
+
+Controlli indipendenti:
+
+- Date: [Motor Sport](https://www.motorsportmagazine.com/database/races/1913-targa-florio) (1913, 1930), [racingsportscars.com](https://www.racingsportscars.com/race/Targa_Florio-1962-05-06.html) (1951, 1962, 1968, 1969), [goldenera.fi](https://goldenera.fi/gp2804.htm) (1928, 1929), [flyinglap](https://www.flyinglap.com.br/sicily/) (1912-1914), archivio del Club Piloti su [Google Arts & Culture](https://artsandculture.google.com/asset/the-first-victory-of-maserati-with-severi/jwFR7S_LHYS94w) (1937, 1938, 1953).
+- Vincitori: [sportscardigest](https://sportscardigest.com/races/targa-florio/) (tutto il periodo).
+
+Differenze:
+
+- 1913: Motor Sport dà domenica 11 maggio (giorno di partenza); Wikipedia e flyinglap arrivano al 12. Usato 11-12.
+- 1937: il vincitore è «Francesco Severi» nell'albo italiano, «Giovanni» per sportscardigest, «Giulio» per la Wikipedia inglese, Goodwood e il Club Piloti; usato Giulio.
+- 1950: il secondo Bornigia è «Franco» per l'albo italiano e Motor Sport, «Giancarlo» per la Wikipedia inglese; usato Franco.
+- 1956: la Wikipedia inglese affianca von Hanstein a Maglioli; Porsche e l'albo italiano danno Maglioli solo. Usato Maglioli.
+- 1912: l'albo italiano affianca Pedrini a Snipe; le altre fonti no. Citato in nota.
+- 1948: nazionalità di Troubetzkoy indicata come francese, da verificare.
+
+Eccezioni alla domenica (date confermate dall'albo italiano): 1908-05-18 (lunedì), 1913-05-12 e 1914-05-25 (lunedì, gare di due giorni), 1940-05-23 (giovedì), 1953-05-14 (giovedì).
