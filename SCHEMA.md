@@ -4,7 +4,7 @@ File JSON in UTF-8, testi in italiano. Gli identificativi sono minuscoli, senza 
 
 ## Come si combinano i file
 
-1. `data/spunti/MM.json`: fatti **calcolati** dai dati F1 (`tools/genera_spunti.py`). Non si correggono a mano.
+1. `data/spunti/MM.json` e `data/spunti/moto-MM.json`: fatti **calcolati** dai dati F1 e dall'albo del Motomondiale (`tools/genera_spunti.py`, `tools/genera_spunti_moto.py`). Non si correggono a mano.
 2. `data/fatti/MM.json`: fatti **raccolti** leggendo fonti. Se un fatto ha lo stesso `id` di uno spunto, lo sostituisce: è così che si corregge o si verifica uno spunto.
 3. `data/correzioni.json`: `{ "id": { "campo": valore } }`, per ritocchi veloci (per esempio la forza).
 
@@ -51,10 +51,13 @@ Un fatto non vale di più perché è italiano: l'occhio italiano sta nel campo `
 
 ### Trappole già incontrate
 
+- **Pagine-almanacco** ("questo giorno nella storia"). Utili per le idee, spesso imprecise nei numeri: non bastano mai da sole.
 - **Fuso orario.** La vendita della Honda F1: Autosport la data al 5 marzo 2009, il comunicato Honda al 6. Vale la data del luogo del fatto o del comunicato.
 - **Annuncio, firma, notizia sui giornali.** Sono spesso tre giorni diversi: scrivere quale si usa.
 - **Nazionalità.** Lo script guarda quella sportiva: Mario Andretti risulta statunitense, la Benetton italiana. I casi dubbi si decidono a mano.
 - **Lutti.** Lo script segnala solo i piloti in gara. Pubblico, commissari e meccanici vanno controllati (per esempio Monza 1961 e Montjuïc 1975).
+- **Tourist Trophy.** Le classi corrono in giorni diversi e l'albo ne riporta uno: lo script lo esclude.
+- **Leggende.** Se un episodio è famoso ma discusso (i fari spenti di Nuvolari), va raccontato come leggenda.
 - **Vittorie condivise.** Negli anni '50 due piloti potevano dividersi l'auto e la vittoria.
 
 ## Anagrafiche
@@ -67,6 +70,10 @@ Un fatto non vale di più perché è italiano: l'occhio italiano sta nel campo `
 
 Esempio: `data/albi/motomondiale/1954.json`. Per ogni gara: `id`, `data`, `nome`, `circuito`, `paese`, `classi` (`{ "125": "Guido Sala (it)" }`), `nota`.
 Se le classi corrono in giorni diversi: `"date": { "125": "AAAA-MM-GG" }`. Se la pagina non dà i giorni, si scrive in `nota`.
+
+Le classiche con una sola gara l'anno stanno in `data/albi/classiche/<competizione>.json`: formato in `prompts/6-albi-classiche.md`.
+
+`data/albi/piloti-moto.json` è generato dall'albo. Date di nascita e di morte dei piloti moto, e di chi manca in `persone.json`, vanno in `data/anagrafe.json` (formato in `prompts/5-anagrafe.md`).
 
 ## Formula 1 (generati da F1DB)
 

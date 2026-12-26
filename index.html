@@ -100,7 +100,7 @@ footer{color:var(--text2);font-size:14px;padding:26px 0 40px;max-width:90ch}
 <div class="wrap">
 <nav role="tablist" id="nav"></nav>
 <main id="main"></main>
-<footer>Sito non ufficiale, senza legami con le società della Formula 1, la FIA o le squadre. Dati di Formula 1: <a href="https://github.com/f1db/f1db">F1DB</a>, licenza CC BY 4.0, con nomi tradotti e testi rielaborati. I fatti candidati non sono ancora stati verificati.</footer>
+<footer>Sito non ufficiale, senza legami con le società della Formula 1, la FIA o le squadre. Dati di Formula 1: <a href="https://github.com/f1db/f1db">F1DB</a>, licenza CC BY 4.0, con nomi tradotti e testi rielaborati. Vittorie nel Motomondiale: Wikipedia, licenza CC BY-SA 4.0. I fatti candidati non sono ancora stati verificati.</footer>
 </div>
 <div id="tip" hidden></div>
 <script src="data/motori-data.js"></script>
@@ -159,7 +159,7 @@ function vQual(){const sc=tutti.filter(k=>max(k,()=>1)<2),rac=F.filter(f=>f.orig
  return `<div class="kpi">${k(F.length,'fatti in archivio')}${k(rac.length,'raccolti da fonti')}${k(ver.length,'verificati')}${k(rev.length,'da rivedere')}${k(sc.length,'giorni da coprire')}</div>
  <div class="due"><div><section class="card"><h2>Giorni da coprire</h2><p class="nota">Nessun fatto da post breve o da carosello.</p>${MESI.map((m,i)=>{const x=sc.filter(k=>+k.slice(0,2)===i+1);return x.length?`<p style="margin:10px 0 5px"><b>${m[0].toUpperCase()+m.slice(1)}</b> <span class="tag">${x.length} giorni</span></p><div class="gg">${x.map(k=>`<button class="btn" data-g="${k}">${+k.slice(3)}</button>`).join('')}</div>`:''}).join('')}</section>
  <section class="card"><h2>Fatti da rivedere</h2>${rev.length?rev.map(scheda).join(''):'<p class="vuoto">Nessuno per ora.</p>'}</section></div>
- <aside><section class="card"><h2>Raccolta mese per mese</h2><p class="nota">Fatti trovati leggendo fonti, esclusi quelli calcolati dai dati F1.</p><table><tbody>${pm.map(([m,n])=>`<tr><td style="width:90px">${m}</td><td><span class="bar" style="width:${n/mx*100}%"></span></td><td class="n">${n}</td></tr>`).join('')}</tbody></table></section>
+ <aside><section class="card"><h2>Raccolta mese per mese</h2><p class="nota">Fatti trovati leggendo fonti, esclusi quelli calcolati dai risultati.</p><table><tbody>${pm.map(([m,n])=>`<tr><td style="width:90px">${m}</td><td><span class="bar" style="width:${n/mx*100}%"></span></td><td class="n">${n}</td></tr>`).join('')}</tbody></table></section>
  <section class="card"><h2>Gare con un lutto</h2><p class="nota">Il registro va scelto con cura, o si sceglie un altro fatto.</p><table><tbody>${av.map(f=>`<tr class="clk" data-g="${f.g}"><td style="white-space:nowrap">${gl(f.g)} <b>${f.a}</b></td><td>${esc(f.avviso.slice(f.avviso.indexOf(':')+2,f.avviso.indexOf('. Controllare')))}</td></tr>`).join('')}</tbody></table></section></aside></div>`}
 const T={oggi:['Oggi',()=>vOggi(S.g)],calendario:['Calendario',vCal],fatti:['Fatti',vFatti],qualita:['Qualità',vQual]};
 function via(){const[t,x]=(location.hash.slice(1)||'oggi').split('/');S.t=T[t]?t:'oggi';if(S.t==='oggi')S.g=tutti.includes(x)?x:oggi;disegna()}

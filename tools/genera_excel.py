@@ -54,6 +54,10 @@ def main(dest, dal, al):
             if r[0]: vecchi[r[0].date() if hasattr(r[0], 'date') else r[0]] = {'id': r[2], 'formato': r[12], 'intanto': r[13], 'tema': r[14], 'stato': r[15], 'note': r[18]}
         ris = [[c for c in r] for r in w['Risultati'].iter_rows(min_row=5, values_only=True) if r[0]]
 
+    def anniv(x, g):  # anniversari tondi: bonus nella proposta
+        n = g.year - int(x['data'][:4])
+        return 6 if n == 100 else 3 if n in (1, 50, 75) else 2 if n in (10, 20, 25, 30, 40, 60, 70, 80, 90, 125) else 0
+
     # proposta automatica: solo per i giorni senza scelta
     scelte, ult, decp, lutto, ultimi = {}, {}, None, None, []
     for g in giorni:
@@ -65,7 +69,7 @@ def main(dest, dal, al):
                 y = ult.get(chi(x))
                 return ((3 if (int(x['data'][:4]) // 10) == decp else 0) + (4 if y and (g - y).days < 10 else 0) + (4 if x['tono'] == 'Lutto' and lutto and (g - lutto).days < 7 else 0)
                         + (1 if x['tono'] == 'Lutto' else 0) + (2 if x['tipo'] in ('Nascita', 'Morte') else 0) + (2.5 if x['ambito'] != 'F1' and ultimi[-1:] not in ([], ['F1']) else 0) + (3 if x['ambito'] == 'Moto' and 'Moto' in ultimi[-6:] else 0) - (2 if x['ambito'] != 'F1' and ultimi[-2:] == ['F1', 'F1'] else 0)
-                        + (1.5 if x['data'] >= '2018' else 0) - (1 if x['stato'] == 'Verificato' else 0) + (6 if x['stato'] == 'Da rivedere' else 0) - 2 * x['forza'] - (1.2 if x['italiano'] else 0) - x.get('peso', 50) / 100)
+                        - anniv(x, g) + (1.5 if x['data'] >= '2018' else 0) - (1 if x['stato'] == 'Verificato' else 0) + (6 if x['stato'] == 'Da rivedere' else 0) - 2 * x['forza'] - (1.2 if x['italiano'] else 0) - x.get('peso', 50) / 100)
             buoni = [x for x in cand[g] if x['forza'] >= 2]
             f = min(buoni, key=costo) if buoni else None
         scelte[g] = f
@@ -89,7 +93,7 @@ def main(dest, dal, al):
     testi = [('Calendario editoriale: pagina motori', None),
              ('Generato il', dt.date.today().strftime('%d/%m/%Y') + ', da tools/genera_excel.py'), ('Che cosa compili', 'Solo le celle gialle. Il resto si aggiorna da solo.'),
              ('Calendario', 'Nella colonna «Fatto scelto» apri il menu: trovi i candidati di quel giorno. Puoi anche incollare un altro id preso dalla pagina o dal foglio Archivio. Titolo, anno, protagonista e gli altri dati compaiono da soli.'),
-             ('Proposta iniziale', 'I fatti già inseriti sono una proposta automatica, che alterna ambiti, epoche e protagonisti. Marzo comprende i fatti raccolti; aprile per ora ha solo i dati di Formula 1 e va rifatto dopo la raccolta.'),
+             ('Proposta iniziale', 'I fatti già inseriti sono una proposta automatica, che alterna ambiti, epoche e protagonisti. Gli anniversari tondi hanno la precedenza (colonna «Anni fa» nel foglio Candidati, in grassetto).'),
              ('Candidati', 'Fino a 6 fatti per giorno, dal più forte. Forza 3 = da carosello, 2 = da post breve, 1 = di riserva.'),
              ('Equilibrio', 'Conta i post del periodo indicato e li confronta con gli obiettivi. Gli obiettivi e le date in giallo si possono cambiare.'),
              ('Risultati', 'Una riga per post e per social dopo l\'uscita. Il tasso è interazioni diviso visualizzazioni.'),
@@ -109,18 +113,19 @@ def main(dest, dal, al):
                      ' '.join(x for x in (f.get('avviso'), f.get('note')) if x), '\n'.join(s['url'] for s in f['fonti'])])
     wa.freeze_panes = 'C2'; nA = len(F) + 1; wa.auto_filter.ref = f'A1:N{nA}'
     wk = wb.create_sheet('Candidati')
-    testata(wk, 1, ['Uscita', 'N.', 'ID', 'Titolo', 'Anno', 'Ambito', 'Tipo', 'Italiano', 'Tono', 'Forza', 'Stato', 'Testo'], [12, 6, 38, 46, 8, 14, 13, 18, 12, 8, 13, 90])
+    testata(wk, 1, ['Uscita', 'N.', 'ID', 'Titolo', 'Anno', 'Ambito', 'Tipo', 'Italiano', 'Tono', 'Forza', 'Stato', 'Anni fa', 'Testo'], [12, 6, 38, 46, 8, 14, 13, 18, 12, 8, 13, 9, 90])
     r, zona = 2, {}
     for g in giorni:
         a = r
         for n, f in enumerate(cand[g], 1):
-            riga(wk, r, [g, n, f['id'], f['titolo'], int(f['data'][:4]), f['ambito'], f['tipo'], ', '.join(f['italiano']) or 'No', f['tono'], f['forza'], f['stato'], f['cosa']])
+            riga(wk, r, [g, n, f['id'], f['titolo'], int(f['data'][:4]), f['ambito'], f['tipo'], ', '.join(f['italiano']) or 'No', f['tono'], f['forza'], f['stato'], g.year - int(f['data'][:4]), f['cosa']])
+            if anniv(f, g): wk.cell(r, 12).font = BOLD
             wk.cell(r, 1).number_format = 'DD/MM/YYYY'
             if (g - dal).days % 2:
-                for c in range(1, 13): wk.cell(r, c).fill = CHIARO
+                for c in range(1, 14): wk.cell(r, c).fill = CHIARO
             r += 1
         zona[g] = (a, r - 1) if r > a else None
-    wk.freeze_panes = 'D2'; wk.auto_filter.ref = f'A1:L{r - 1}'
+    wk.freeze_panes = 'D2'; wk.auto_filter.ref = f'A1:M{r - 1}'
 
     # --- Calendario ---
     wc = wb.create_sheet('Calendario', 1)

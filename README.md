@@ -26,7 +26,7 @@ python3 tools/check_data.py && python3 tools/build_data.py
 | Percorso | Che cos'è |
 |---|---|
 | `data/fatti/` | Fatti raccolti da fonti, un file per mese |
-| `data/spunti/` | Fatti calcolati dai dati F1 (generati) |
+| `data/spunti/` | Fatti calcolati dai dati F1 e dall'albo moto (generati) |
 | `data/f1/` | Gran Premi, stagioni e piloti (generati da F1DB) |
 | `data/albi/` | Vincitori delle altre competizioni |
 | `data/persone.json`, `data/marche.json` | Anagrafiche fuori dalla F1 |
@@ -39,5 +39,5 @@ Il calendario editoriale è un file Excel e **non** sta qui: il repository è pu
 
 ## Fonti e licenze
 
-Dati di Formula 1: [F1DB](https://github.com/f1db/f1db), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), con nomi tradotti e testi rielaborati. Bandiere: flag-icons (MIT). Carattere: Roboto Condensed (licenza in `assets/fonts/`).
+Albo del Motomondiale: pagine di stagione di Wikipedia, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Dati di Formula 1: [F1DB](https://github.com/f1db/f1db), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), con nomi tradotti e testi rielaborati. Bandiere: flag-icons (MIT). Carattere: Roboto Condensed (licenza in `assets/fonts/`).
 Progetto non ufficiale, senza legami con le società della Formula 1, la FIA, la FIM o le squadre.

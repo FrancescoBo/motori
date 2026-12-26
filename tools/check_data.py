@@ -9,7 +9,7 @@ from comune import *
 err, avv = [], []
 P, S = persone(), squadre()
 GARE = {g['id'] for g in leggi('data/f1/gp.json')}
-for p in glob.glob(os.path.join(ROOT, 'data/albi/*/*.json')):
+for p in glob.glob(os.path.join(ROOT, 'data/albi/motomondiale/*.json')):
     with open(p, encoding='utf-8') as f:
         a = json.load(f)
     n = os.path.relpath(p, ROOT)
@@ -24,10 +24,31 @@ for p in glob.glob(os.path.join(ROOT, 'data/albi/*/*.json')):
             if not re.fullmatch(r'[^()]+ \([a-z]{2}\)', w):
                 err.append(f"{n}: {g['id']} classe {c}: scrivere «Nome Cognome (it)», trovato «{w}»")
 
+for p in glob.glob(os.path.join(ROOT, 'data/albi/classiche/*.json')):
+    n = os.path.relpath(p, ROOT)
+    with open(p, encoding='utf-8') as f:
+        a = json.load(f)
+    for c in ('competizione', 'ambito', 'fonte', 'edizioni'):
+        if c not in a: err.append(f'{n}: manca «{c}»')
+    for g in a.get('edizioni', []):
+        GARE.add(g.get('id'))
+        try: dt.date.fromisoformat(g.get('data') or '')
+        except ValueError:
+            if not g.get('nota'): err.append(f"{n}: {g.get('id')}: data mancante o non valida, senza nota")
+        for w in g.get('vincitori', []):
+            if not re.fullmatch(r'[^()]+ \([a-z]{2}\)', w): err.append(f"{n}: {g.get('id')}: scrivere «Nome Cognome (it)», trovato «{w}»")
+for i, x in leggi('data/anagrafe.json').items():
+    if i not in P: err.append(f'anagrafe.json: «{i}» non è in nessuna anagrafica')
+    for k in ('nascita', 'morte'):
+        if x.get(k):
+            try: dt.date.fromisoformat(x[k])
+            except ValueError: err.append(f'anagrafe.json: {i}: {k} non valida')
+
+ALMANACCO = re.compile(r'this-week|day-motor-sport|that-was-the-week|this-day-in-history|automotivehistory\.org')
 visti = {}
 OBBL = ['id', 'data', 'titolo', 'cosa', 'ambito', 'tipo', 'italiano', 'protagonisti', 'forza', 'tono', 'fonti', 'stato', 'origine']
 for p in sorted(glob.glob(os.path.join(ROOT, 'data/fatti/*.json')) + glob.glob(os.path.join(ROOT, 'data/spunti/*.json'))):
-    rel, mese = os.path.relpath(p, ROOT), os.path.basename(p)[:2]
+    rel, mese = os.path.relpath(p, ROOT), os.path.basename(p)[-7:-5]
     mano = os.sep + 'fatti' + os.sep in p
     with open(p, encoding='utf-8') as f:
         try:
@@ -68,6 +89,8 @@ for p in sorted(glob.glob(os.path.join(ROOT, 'data/fatti/*.json')) + glob.glob(o
                 e('verificato senza due fonti indipendenti né un giornale dell\'epoca')
         if mano and f['stato'] == 'Candidato' and len(f['fonti']) > 1 and len({gruppo(s['url']) for s in f['fonti'] if s.get('url')}) < 2 and not f.get('note'):
             avv.append(f"{k}: più fonti ma dello stesso sito, valgono come una")
+        if mano and f['stato'] == 'Candidato' and f['fonti'] and all(ALMANACCO.search(s.get('url', '')) for s in f['fonti']):
+            avv.append(f"{k}: solo pagine-almanacco come fonte, serve una fonte specifica")
         if f['stato'] in ('Da rivedere', 'Scartato') and not f.get('note'): e('serve una nota che spieghi il motivo')
         if f['tipo'] == 'Morte' and f['tono'] != 'Lutto': e('una morte deve avere tono Lutto')
         if len(f['cosa']) > 700: avv.append(f"{k}: testo lungo ({len(f['cosa'])} caratteri)")
@@ -79,7 +102,7 @@ for f in spunti:
     per_data[f['data']].append(f)
 for i, f in enumerate(mano):
     for g in per_data[f['data']] + [x for x in mano[i + 1:] if x['data'] == f['data']]:
-        if g['id'] != f['id'] and set(g['protagonisti']) & set(f['protagonisti']):
+        if g['id'] != f['id'] and not (g['origine'] == 'Script' and g['ambito'] == f['ambito'] == 'Moto') and set(g['protagonisti']) & set(f['protagonisti']):
             avv.append(f"possibile doppione: {f['id']} / {g['id']}")
 
 # equilibrio dei fatti raccolti, mese per mese

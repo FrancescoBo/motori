@@ -18,10 +18,14 @@ def leggi(rel):
 
 
 def persone():
-    """Piloti F1 + anagrafica compilata a mano (che ha la precedenza)."""
-    p = {x['id']: x for x in leggi('data/f1/persone.json')}
-    for x in leggi('data/persone.json'):
-        p[x['id']] = {**p.get(x['id'], {}), **x}
+    """Vincitori moto, piloti F1 e anagrafica compilata a mano (che ha la precedenza)."""
+    p = {x['id']: x for x in leggi('data/albi/piloti-moto.json')}
+    for rel in ('data/f1/persone.json', 'data/persone.json'):
+        for x in leggi(rel):
+            p[x['id']] = {**p.get(x['id'], {}), **x}
+    for i, x in leggi('data/anagrafe.json').items():  # nascite e morti completate a parte
+        if i in p:
+            p[i] = {**{k: v for k, v in x.items() if k in ('nascita', 'morte', 'luogo') and v}, **p[i]}
     return p
 
 
@@ -40,6 +44,9 @@ def fatti():
             with open(p, encoding='utf-8') as f:
                 for x in json.load(f):
                     tutti[x['id']] = x
+    # uno spunto moto sparisce se un fatto raccolto racconta gia' quella gara
+    mano = [(f['data'], set(f['protagonisti'])) for f in tutti.values() if f['origine'] != 'Script' and f['ambito'] == 'Moto']
+    tutti = {i: f for i, f in tutti.items() if not (f['origine'] == 'Script' and f['ambito'] == 'Moto' and any(d == f['data'] and s & set(f['protagonisti']) for d, s in mano))}
     for i, c in leggi('data/correzioni.json').items():
         if i in tutti:
             tutti[i] = {**tutti[i], **c}
