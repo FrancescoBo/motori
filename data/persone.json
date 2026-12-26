@@ -1,5 +1,22 @@
 [
 {"id": "enzo-ferrari", "nome": "Enzo", "cognome": "Ferrari", "nazione": "it"},
 {"id": "gioacchino-colombo", "nome": "Gioacchino", "cognome": "Colombo", "nazione": "it"},
-{"id": "ross-brawn", "nome": "Ross", "cognome": "Brawn", "nazione": "gb"}
+{"id": "ross-brawn", "nome": "Ross", "cognome": "Brawn", "nazione": "gb"},
+{"id": "marco-bezzecchi", "nome": "Marco", "cognome": "Bezzecchi", "nazione": "it"},
+{"id": "marc-marquez", "nome": "Marc", "cognome": "Márquez", "nazione": "es"},
+{"id": "francesco-bagnaia", "nome": "Francesco", "cognome": "Bagnaia", "nazione": "it"},
+{"id": "alfieri-maserati", "nome": "Alfieri", "cognome": "Maserati", "nazione": "it"},
+{"id": "joaquim-santos", "nome": "Joaquim", "cognome": "Santos", "nazione": "pt"},
+{"id": "enea-bastianini", "nome": "Enea", "cognome": "Bastianini", "nazione": "it"},
+{"id": "celestino-vietti", "nome": "Celestino", "cognome": "Vietti", "nazione": "it"},
+{"id": "andrea-migno", "nome": "Andrea", "cognome": "Migno", "nazione": "it"},
+{"id": "frank-williams", "nome": "Frank", "cognome": "Williams", "nazione": "gb"},
+{"id": "patrick-head", "nome": "Patrick", "cognome": "Head", "nazione": "gb"},
+{"id": "milt-marion", "nome": "Milt", "cognome": "Marion", "nazione": "us"},
+{"id": "bill-france", "nome": "Bill", "cognome": "France", "nazione": "us"},
+{"id": "franco-uncini", "nome": "Franco", "cognome": "Uncini", "nazione": "it"},
+{"id": "casey-stoner", "nome": "Casey", "cognome": "Stoner", "nazione": "au"},
+{"id": "valentino-rossi", "nome": "Valentino", "cognome": "Rossi", "nazione": "it"},
+{"id": "giacomo-agostini", "nome": "Giacomo", "cognome": "Agostini", "nazione": "it"},
+{"id": "kenny-roberts", "nome": "Kenny", "cognome": "Roberts", "nazione": "us"}
 ]

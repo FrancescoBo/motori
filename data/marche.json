@@ -1,1 +1,9 @@
-[]
+[
+{"id": "aprilia", "nome": "Aprilia", "nazione": "it"},
+{"id": "ducati", "nome": "Ducati", "nazione": "it"},
+{"id": "ford", "nome": "Ford", "nazione": "us"},
+{"id": "gresini", "nome": "Gresini", "nazione": "it"},
+{"id": "suzuki", "nome": "Suzuki", "nazione": "jp"},
+{"id": "lamborghini", "nome": "Lamborghini", "nazione": "it"},
+{"id": "yamaha", "nome": "Yamaha", "nazione": "jp"}
+]
