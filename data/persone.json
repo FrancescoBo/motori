@@ -44,5 +44,17 @@
 {"id": "carlo-abarth", "nome": "Carlo", "cognome": "Abarth", "nazione": "it"},
 {"id": "guido-scagliarini", "nome": "Guido", "cognome": "Scagliarini", "nazione": "it"},
 {"id": "stefano-perugini", "nome": "Stefano", "cognome": "Perugini", "nazione": "it"},
-{"id": "jean-claude-migeot", "nome": "Jean-Claude", "cognome": "Migeot", "nazione": "fr"}
+{"id": "jean-claude-migeot", "nome": "Jean-Claude", "cognome": "Migeot", "nazione": "fr"},
+{"id": "tazio-nuvolari", "nome": "Tazio", "cognome": "Nuvolari", "nazione": "it"},
+{"id": "decimo-compagnoni", "nome": "Decimo", "cognome": "Compagnoni", "nazione": "it"},
+{"id": "wilhelm-maybach", "nome": "Wilhelm", "cognome": "Maybach", "nazione": "de"},
+{"id": "hannu-mikkola", "nome": "Hannu", "cognome": "Mikkola", "nazione": "fi"},
+{"id": "gunnar-palm", "nome": "Gunnar", "cognome": "Palm", "nazione": "se"},
+{"id": "davide-tardozzi", "nome": "Davide", "cognome": "Tardozzi", "nazione": "it"},
+{"id": "marco-lucchinelli", "nome": "Marco", "cognome": "Lucchinelli", "nazione": "it"},
+{"id": "loris-capirossi", "nome": "Loris", "cognome": "Capirossi", "nazione": "it", "nascita": "1973-04-04"},
+{"id": "max-biaggi", "nome": "Max", "cognome": "Biaggi", "nazione": "it", "nascita": "1971-06-26"},
+{"id": "alan-kulwicki", "nome": "Alan", "cognome": "Kulwicki", "nazione": "us", "nascita": "1954-12-14", "morte": "1993-04-01"},
+{"id": "paul-rosche", "nome": "Paul", "cognome": "Rosche", "nazione": "de", "nascita": "1934-04-01", "morte": "2016-11-15"},
+{"id": "daijiro-kato", "nome": "Daijiro", "cognome": "Kato", "nazione": "jp", "morte": "2003-04-20"}
 ]

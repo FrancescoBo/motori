@@ -10,5 +10,9 @@
 {"id": "moto-guzzi", "nome": "Moto Guzzi", "nazione": "it"},
 {"id": "om", "nome": "OM", "nazione": "it"},
 {"id": "sunbeam", "nome": "Sunbeam", "nazione": "gb"},
-{"id": "abarth", "nome": "Abarth", "nazione": "it"}
+{"id": "abarth", "nome": "Abarth", "nazione": "it"},
+{"id": "daimler", "nome": "Daimler", "nazione": "de"},
+{"id": "bimota", "nome": "Bimota", "nazione": "it"},
+{"id": "mv-agusta", "nome": "MV Agusta", "nazione": "it"},
+{"id": "firestone", "nome": "Firestone", "nazione": "us"}
 ]
