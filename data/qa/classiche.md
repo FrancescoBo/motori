@@ -106,3 +106,9 @@ Controlli indipendenti (date su racingsportscars): 1975, 1978, 1995, 1998, 2020.
 - 1975: arrivo il 21 marzo, di venerdì (The Third Turn dà il 22).
 - 1998: racingsportscars dà il 22 marzo (domenica); usato il 21.
 - 1953-1955 corse di domenica, 1967 il 1° aprile, 2020 il 14 novembre: tutto coerente.
+
+## 24 Ore di Daytona (64 edizioni, 1962-2026)
+
+Vincitori, vetture e date: [Wikipedia inglese](https://en.wikipedia.org/wiki/24_Hours_of_Daytona). Comprese le edizioni brevi 1962-1965 e 1972. Date confrontate con [racingsportscars.com](https://www.racingsportscars.com/track/archive/Daytona.html): 1969, 1970, 1971, 1973, 1975, 1976. Nessuna data mancante.
+
+- 1973: Wikipedia dà 2-3 febbraio, racingsportscars l'arrivo il 4; usato il 4.
