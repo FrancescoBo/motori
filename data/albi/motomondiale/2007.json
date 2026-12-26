@@ -1,0 +1,21 @@
+{"anno": 2007, "fonte": {"url": "https://en.wikipedia.org/wiki/2007_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "2007-01-qatar", "data": "2007-03-10", "nome": "GP del Qatar", "circuito": "Lusail", "paese": "qa", "classi": {"125": "Héctor Faubel (es)", "250": "Jorge Lorenzo (es)", "MotoGP": "Casey Stoner (au)"}},
+{"id": "2007-02-spagna", "data": "2007-03-25", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"125": "Gábor Talmácsi (hu)", "250": "Jorge Lorenzo (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2007-03-turchia", "data": "2007-04-22", "nome": "GP di Turchia", "circuito": "Istanbul", "paese": "tr", "classi": {"125": "Simone Corsi (it)", "250": "Andrea Dovizioso (it)", "MotoGP": "Casey Stoner (au)"}},
+{"id": "2007-04-cina", "data": "2007-05-06", "nome": "GP di Cina", "circuito": "Shanghai", "paese": "cn", "classi": {"125": "Lukáš Pešek (cz)", "250": "Jorge Lorenzo (es)", "MotoGP": "Casey Stoner (au)"}},
+{"id": "2007-05-francia", "data": "2007-05-20", "nome": "GP di Francia", "circuito": "Le Mans", "paese": "fr", "classi": {"125": "Sergio Gadea (es)", "250": "Jorge Lorenzo (es)", "MotoGP": "Chris Vermeulen (au)"}},
+{"id": "2007-06-italia", "data": "2007-05-27", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"125": "Héctor Faubel (es)", "250": "Álvaro Bautista (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2007-07-catalogna", "data": "2007-06-10", "nome": "GP di Catalogna", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"125": "Tomoyoshi Koyama (jp)", "250": "Jorge Lorenzo (es)", "MotoGP": "Casey Stoner (au)"}},
+{"id": "2007-08-gran-bretagna", "data": "2007-06-24", "nome": "GP di Gran Bretagna", "circuito": "Donington Park", "paese": "gb", "classi": {"125": "Mattia Pasini (it)", "250": "Andrea Dovizioso (it)", "MotoGP": "Casey Stoner (au)"}},
+{"id": "2007-09-olanda", "data": "2007-06-30", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Mattia Pasini (it)", "250": "Jorge Lorenzo (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2007-10-germania", "data": "2007-07-15", "nome": "GP di Germania", "circuito": "Sachsenring", "paese": "de", "classi": {"125": "Gábor Talmácsi (hu)", "250": "Hiroshi Aoyama (jp)", "MotoGP": "Dani Pedrosa (es)"}},
+{"id": "2007-11-stati-uniti", "data": "2007-07-22", "nome": "GP degli Stati Uniti", "circuito": "Laguna Seca", "paese": "us", "classi": {"MotoGP": "Casey Stoner (au)"}},
+{"id": "2007-12-rep-ceca", "data": "2007-08-19", "nome": "GP della Repubblica Ceca", "circuito": "Brno", "paese": "cz", "classi": {"125": "Héctor Faubel (es)", "250": "Jorge Lorenzo (es)", "MotoGP": "Casey Stoner (au)"}},
+{"id": "2007-13-san-marino", "data": "2007-09-02", "nome": "GP di San Marino", "circuito": "Misano", "paese": "it", "classi": {"125": "Mattia Pasini (it)", "250": "Jorge Lorenzo (es)", "MotoGP": "Casey Stoner (au)"}},
+{"id": "2007-14-portogallo", "data": "2007-09-16", "nome": "GP del Portogallo", "circuito": "Estoril", "paese": "pt", "classi": {"125": "Héctor Faubel (es)", "250": "Álvaro Bautista (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2007-15-giappone", "data": "2007-09-23", "nome": "GP del Giappone", "circuito": "Motegi", "paese": "jp", "classi": {"125": "Mattia Pasini (it)", "250": "Mika Kallio (fi)", "MotoGP": "Loris Capirossi (it)"}},
+{"id": "2007-16-australia", "data": "2007-10-14", "nome": "GP d'Australia", "circuito": "Phillip Island", "paese": "au", "classi": {"125": "Lukáš Pešek (cz)", "250": "Jorge Lorenzo (es)", "MotoGP": "Casey Stoner (au)"}},
+{"id": "2007-17-malesia", "data": "2007-10-21", "nome": "GP della Malesia", "circuito": "Sepang", "paese": "my", "classi": {"125": "Gábor Talmácsi (hu)", "250": "Hiroshi Aoyama (jp)", "MotoGP": "Casey Stoner (au)"}},
+{"id": "2007-18-valencia", "data": "2007-11-04", "nome": "GP della Comunità Valenciana", "circuito": "Valencia", "paese": "es", "classi": {"125": "Héctor Faubel (es)", "250": "Mika Kallio (fi)", "MotoGP": "Dani Pedrosa (es)"}}
+]}

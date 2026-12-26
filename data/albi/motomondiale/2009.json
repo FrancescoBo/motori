@@ -1,0 +1,20 @@
+{"anno": 2009, "fonte": {"url": "https://en.wikipedia.org/wiki/2009_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "2009-01-qatar", "data": "2009-04-12", "nome": "GP del Qatar", "circuito": "Lusail", "paese": "qa", "classi": {"125": "Andrea Iannone (it)", "250": "Héctor Barberá (es)", "MotoGP": "Casey Stoner (au)"}, "date": {"MotoGP": "2009-04-13"}, "nota": "La MotoGP si corse il lunedì per la pioggia della domenica."},
+{"id": "2009-02-giappone", "data": "2009-04-26", "nome": "GP del Giappone", "circuito": "Motegi", "paese": "jp", "classi": {"125": "Andrea Iannone (it)", "250": "Álvaro Bautista (es)", "MotoGP": "Jorge Lorenzo (es)"}},
+{"id": "2009-03-spagna", "data": "2009-05-03", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"125": "Bradley Smith (gb)", "250": "Hiroshi Aoyama (jp)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2009-04-francia", "data": "2009-05-17", "nome": "GP di Francia", "circuito": "Le Mans", "paese": "fr", "classi": {"125": "Julián Simón (es)", "250": "Marco Simoncelli (it)", "MotoGP": "Jorge Lorenzo (es)"}},
+{"id": "2009-05-italia", "data": "2009-05-31", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"125": "Bradley Smith (gb)", "250": "Mattia Pasini (it)", "MotoGP": "Casey Stoner (au)"}},
+{"id": "2009-06-catalogna", "data": "2009-06-14", "nome": "GP di Catalogna", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"125": "Andrea Iannone (it)", "250": "Álvaro Bautista (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2009-07-olanda", "data": "2009-06-27", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Sergio Gadea (es)", "250": "Hiroshi Aoyama (jp)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2009-08-stati-uniti", "data": "2009-07-05", "nome": "GP degli Stati Uniti", "circuito": "Laguna Seca", "paese": "us", "classi": {"MotoGP": "Dani Pedrosa (es)"}},
+{"id": "2009-09-germania", "data": "2009-07-19", "nome": "GP di Germania", "circuito": "Sachsenring", "paese": "de", "classi": {"125": "Julián Simón (es)", "250": "Marco Simoncelli (it)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2009-10-gran-bretagna", "data": "2009-07-26", "nome": "GP di Gran Bretagna", "circuito": "Donington Park", "paese": "gb", "classi": {"125": "Julián Simón (es)", "250": "Hiroshi Aoyama (jp)", "MotoGP": "Andrea Dovizioso (it)"}},
+{"id": "2009-11-rep-ceca", "data": "2009-08-16", "nome": "GP della Repubblica Ceca", "circuito": "Brno", "paese": "cz", "classi": {"125": "Nicolás Terol (es)", "250": "Marco Simoncelli (it)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2009-12-indianapolis", "data": "2009-08-30", "nome": "GP di Indianapolis", "circuito": "Indianapolis", "paese": "us", "classi": {"125": "Pol Espargaró (es)", "250": "Marco Simoncelli (it)", "MotoGP": "Jorge Lorenzo (es)"}},
+{"id": "2009-13-san-marino", "data": "2009-09-06", "nome": "GP di San Marino", "circuito": "Misano", "paese": "it", "classi": {"125": "Julián Simón (es)", "250": "Héctor Barberá (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2009-14-portogallo", "data": "2009-10-04", "nome": "GP del Portogallo", "circuito": "Estoril", "paese": "pt", "classi": {"125": "Pol Espargaró (es)", "250": "Marco Simoncelli (it)", "MotoGP": "Jorge Lorenzo (es)"}},
+{"id": "2009-15-australia", "data": "2009-10-18", "nome": "GP d'Australia", "circuito": "Phillip Island", "paese": "au", "classi": {"125": "Julián Simón (es)", "250": "Marco Simoncelli (it)", "MotoGP": "Casey Stoner (au)"}},
+{"id": "2009-16-malesia", "data": "2009-10-25", "nome": "GP della Malesia", "circuito": "Sepang", "paese": "my", "classi": {"125": "Julián Simón (es)", "250": "Hiroshi Aoyama (jp)", "MotoGP": "Casey Stoner (au)"}},
+{"id": "2009-17-valencia", "data": "2009-11-08", "nome": "GP della Comunità Valenciana", "circuito": "Valencia", "paese": "es", "classi": {"125": "Julián Simón (es)", "250": "Héctor Barberá (es)", "MotoGP": "Dani Pedrosa (es)"}}
+]}

@@ -1,0 +1,19 @@
+{"anno": 2000, "fonte": {"url": "https://en.wikipedia.org/wiki/2000_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "2000-01-sudafrica", "data": "2000-03-19", "nome": "GP del Sudafrica", "circuito": "Welkom", "paese": "za", "classi": {"125": "Arnaud Vincent (fr)", "250": "Shinya Nakano (jp)", "500": "Garry McCoy (au)"}},
+{"id": "2000-02-malesia", "data": "2000-04-02", "nome": "GP della Malesia", "circuito": "Sepang", "paese": "my", "classi": {"125": "Roberto Locatelli (it)", "250": "Shinya Nakano (jp)", "500": "Kenny Roberts Jr. (us)"}},
+{"id": "2000-03-giappone", "data": "2000-04-09", "nome": "GP del Giappone", "circuito": "Suzuka", "paese": "jp", "classi": {"125": "Youichi Ui (jp)", "250": "Daijiro Kato (jp)", "500": "Norick Abe (jp)"}},
+{"id": "2000-04-spagna", "data": "2000-04-30", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"125": "Emilio Alzamora (es)", "250": "Ralf Waldmann (de)", "500": "Kenny Roberts Jr. (us)"}},
+{"id": "2000-05-francia", "data": "2000-05-14", "nome": "GP di Francia", "circuito": "Le Mans", "paese": "fr", "classi": {"125": "Youichi Ui (jp)", "250": "Tohru Ukawa (jp)", "500": "Àlex Crivillé (es)"}},
+{"id": "2000-06-italia", "data": "2000-05-28", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"125": "Roberto Locatelli (it)", "250": "Shinya Nakano (jp)", "500": "Loris Capirossi (it)"}},
+{"id": "2000-07-catalogna", "data": "2000-06-11", "nome": "GP di Catalogna", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"125": "Simone Sanna (it)", "250": "Olivier Jacque (fr)", "500": "Kenny Roberts Jr. (us)"}},
+{"id": "2000-08-olanda", "data": "2000-06-24", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Youichi Ui (jp)", "250": "Tohru Ukawa (jp)", "500": "Alex Barros (br)"}},
+{"id": "2000-09-gran-bretagna", "data": "2000-07-09", "nome": "GP di Gran Bretagna", "circuito": "Donington Park", "paese": "gb", "classi": {"125": "Youichi Ui (jp)", "250": "Ralf Waldmann (de)", "500": "Valentino Rossi (it)"}},
+{"id": "2000-10-germania", "data": "2000-07-23", "nome": "GP di Germania", "circuito": "Sachsenring", "paese": "de", "classi": {"125": "Youichi Ui (jp)", "250": "Olivier Jacque (fr)", "500": "Alex Barros (br)"}},
+{"id": "2000-11-rep-ceca", "data": "2000-08-20", "nome": "GP della Repubblica Ceca", "circuito": "Brno", "paese": "cz", "classi": {"125": "Roberto Locatelli (it)", "250": "Shinya Nakano (jp)", "500": "Max Biaggi (it)"}},
+{"id": "2000-12-portogallo", "data": "2000-09-03", "nome": "GP del Portogallo", "circuito": "Estoril", "paese": "pt", "classi": {"125": "Emilio Alzamora (es)", "250": "Daijiro Kato (jp)", "500": "Garry McCoy (au)"}},
+{"id": "2000-13-valencia", "data": "2000-09-17", "nome": "GP della Comunità Valenciana", "circuito": "Valencia", "paese": "es", "classi": {"125": "Roberto Locatelli (it)", "250": "Shinya Nakano (jp)", "500": "Garry McCoy (au)"}},
+{"id": "2000-14-rio", "data": "2000-10-07", "nome": "GP di Rio de Janeiro", "circuito": "Rio de Janeiro (Jacarepaguá)", "paese": "br", "classi": {"125": "Simone Sanna (it)", "250": "Daijiro Kato (jp)", "500": "Valentino Rossi (it)"}},
+{"id": "2000-15-pacifico", "data": "2000-10-15", "nome": "GP del Pacifico", "circuito": "Motegi", "paese": "jp", "classi": {"125": "Roberto Locatelli (it)", "250": "Daijiro Kato (jp)", "500": "Kenny Roberts Jr. (us)"}},
+{"id": "2000-16-australia", "data": "2000-10-29", "nome": "GP d'Australia", "circuito": "Phillip Island", "paese": "au", "classi": {"125": "Masao Azuma (jp)", "250": "Olivier Jacque (fr)", "500": "Max Biaggi (it)"}}
+]}

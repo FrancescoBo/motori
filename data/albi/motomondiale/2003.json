@@ -1,0 +1,19 @@
+{"anno": 2003, "fonte": {"url": "https://en.wikipedia.org/wiki/2003_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "2003-01-giappone", "data": "2003-04-06", "nome": "GP del Giappone", "circuito": "Suzuka", "paese": "jp", "classi": {"125": "Stefano Perugini (it)", "250": "Manuel Poggiali (sm)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2003-02-sudafrica", "data": "2003-04-27", "nome": "GP del Sudafrica", "circuito": "Welkom", "paese": "za", "classi": {"125": "Dani Pedrosa (es)", "250": "Manuel Poggiali (sm)", "MotoGP": "Sete Gibernau (es)"}},
+{"id": "2003-03-spagna", "data": "2003-05-11", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"125": "Lucio Cecchinello (it)", "250": "Toni Elías (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2003-04-francia", "data": "2003-05-25", "nome": "GP di Francia", "circuito": "Le Mans", "paese": "fr", "classi": {"125": "Dani Pedrosa (es)", "250": "Toni Elías (es)", "MotoGP": "Sete Gibernau (es)"}},
+{"id": "2003-05-italia", "data": "2003-06-08", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"125": "Lucio Cecchinello (it)", "250": "Manuel Poggiali (sm)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2003-06-catalogna", "data": "2003-06-15", "nome": "GP di Catalogna", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"125": "Dani Pedrosa (es)", "250": "Randy de Puniet (fr)", "MotoGP": "Loris Capirossi (it)"}},
+{"id": "2003-07-olanda", "data": "2003-06-28", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Steve Jenkner (de)", "250": "Anthony West (au)", "MotoGP": "Sete Gibernau (es)"}},
+{"id": "2003-08-gran-bretagna", "data": "2003-07-13", "nome": "GP di Gran Bretagna", "circuito": "Donington Park", "paese": "gb", "classi": {"125": "Héctor Barberá (es)", "250": "Fonsi Nieto (es)", "MotoGP": "Max Biaggi (it)"}},
+{"id": "2003-09-germania", "data": "2003-07-27", "nome": "GP di Germania", "circuito": "Sachsenring", "paese": "de", "classi": {"125": "Stefano Perugini (it)", "250": "Roberto Rolfo (it)", "MotoGP": "Sete Gibernau (es)"}},
+{"id": "2003-10-rep-ceca", "data": "2003-08-17", "nome": "GP della Repubblica Ceca", "circuito": "Brno", "paese": "cz", "classi": {"125": "Dani Pedrosa (es)", "250": "Randy de Puniet (fr)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2003-11-portogallo", "data": "2003-09-07", "nome": "GP del Portogallo", "circuito": "Estoril", "paese": "pt", "classi": {"125": "Pablo Nieto (es)", "250": "Toni Elías (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2003-12-rio", "data": "2003-09-20", "nome": "GP di Rio de Janeiro", "circuito": "Rio de Janeiro (Jacarepaguá)", "paese": "br", "classi": {"125": "Jorge Lorenzo (es)", "250": "Manuel Poggiali (sm)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2003-13-pacifico", "data": "2003-10-05", "nome": "GP del Pacifico", "circuito": "Motegi", "paese": "jp", "classi": {"125": "Héctor Barberá (es)", "250": "Toni Elías (es)", "MotoGP": "Max Biaggi (it)"}},
+{"id": "2003-14-malesia", "data": "2003-10-12", "nome": "GP della Malesia", "circuito": "Sepang", "paese": "my", "classi": {"125": "Dani Pedrosa (es)", "250": "Toni Elías (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2003-15-australia", "data": "2003-10-19", "nome": "GP d'Australia", "circuito": "Phillip Island", "paese": "au", "classi": {"125": "Andrea Ballerini (it)", "250": "Roberto Rolfo (it)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2003-16-valencia", "data": "2003-11-02", "nome": "GP della Comunità Valenciana", "circuito": "Valencia", "paese": "es", "classi": {"125": "Casey Stoner (au)", "250": "Randy de Puniet (fr)", "MotoGP": "Valentino Rossi (it)"}}
+]}

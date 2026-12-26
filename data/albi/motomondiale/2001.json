@@ -1,0 +1,19 @@
+{"anno": 2001, "fonte": {"url": "https://en.wikipedia.org/wiki/2001_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "2001-01-giappone", "data": "2001-04-08", "nome": "GP del Giappone", "circuito": "Suzuka", "paese": "jp", "classi": {"125": "Masao Azuma (jp)", "250": "Daijiro Kato (jp)", "500": "Valentino Rossi (it)"}},
+{"id": "2001-02-sudafrica", "data": "2001-04-22", "nome": "GP del Sudafrica", "circuito": "Welkom", "paese": "za", "classi": {"125": "Youichi Ui (jp)", "250": "Daijiro Kato (jp)", "500": "Valentino Rossi (it)"}},
+{"id": "2001-03-spagna", "data": "2001-05-06", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"125": "Masao Azuma (jp)", "250": "Daijiro Kato (jp)", "500": "Valentino Rossi (it)"}},
+{"id": "2001-04-francia", "data": "2001-05-20", "nome": "GP di Francia", "circuito": "Le Mans", "paese": "fr", "classi": {"125": "Manuel Poggiali (sm)", "250": "Daijiro Kato (jp)", "500": "Max Biaggi (it)"}},
+{"id": "2001-05-italia", "data": "2001-06-03", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"125": "Noboru Ueda (jp)", "250": "Tetsuya Harada (jp)", "500": "Alex Barros (br)"}},
+{"id": "2001-06-catalogna", "data": "2001-06-17", "nome": "GP di Catalogna", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"125": "Lucio Cecchinello (it)", "250": "Daijiro Kato (jp)", "500": "Valentino Rossi (it)"}},
+{"id": "2001-07-olanda", "data": "2001-06-30", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Toni Elías (es)", "250": "Jeremy McWilliams (gb)", "500": "Max Biaggi (it)"}},
+{"id": "2001-08-gran-bretagna", "data": "2001-07-08", "nome": "GP di Gran Bretagna", "circuito": "Donington Park", "paese": "gb", "classi": {"125": "Youichi Ui (jp)", "250": "Daijiro Kato (jp)", "500": "Valentino Rossi (it)"}},
+{"id": "2001-09-germania", "data": "2001-07-22", "nome": "GP di Germania", "circuito": "Sachsenring", "paese": "de", "classi": {"125": "Simone Sanna (it)", "250": "Marco Melandri (it)", "500": "Max Biaggi (it)"}},
+{"id": "2001-10-rep-ceca", "data": "2001-08-26", "nome": "GP della Repubblica Ceca", "circuito": "Brno", "paese": "cz", "classi": {"125": "Toni Elías (es)", "250": "Tetsuya Harada (jp)", "500": "Valentino Rossi (it)"}},
+{"id": "2001-11-portogallo", "data": "2001-09-09", "nome": "GP del Portogallo", "circuito": "Estoril", "paese": "pt", "classi": {"125": "Manuel Poggiali (sm)", "250": "Daijiro Kato (jp)", "500": "Valentino Rossi (it)"}},
+{"id": "2001-12-valencia", "data": "2001-09-23", "nome": "GP della Comunità Valenciana", "circuito": "Valencia", "paese": "es", "classi": {"125": "Manuel Poggiali (sm)", "250": "Daijiro Kato (jp)", "500": "Sete Gibernau (es)"}},
+{"id": "2001-13-pacifico", "data": "2001-10-07", "nome": "GP del Pacifico", "circuito": "Motegi", "paese": "jp", "classi": {"125": "Youichi Ui (jp)", "250": "Tetsuya Harada (jp)", "500": "Valentino Rossi (it)"}},
+{"id": "2001-14-australia", "data": "2001-10-14", "nome": "GP d'Australia", "circuito": "Phillip Island", "paese": "au", "classi": {"125": "Youichi Ui (jp)", "250": "Daijiro Kato (jp)", "500": "Valentino Rossi (it)"}},
+{"id": "2001-15-malesia", "data": "2001-10-21", "nome": "GP della Malesia", "circuito": "Sepang", "paese": "my", "classi": {"125": "Youichi Ui (jp)", "250": "Daijiro Kato (jp)", "500": "Valentino Rossi (it)"}},
+{"id": "2001-16-rio", "data": "2001-11-03", "nome": "GP di Rio de Janeiro", "circuito": "Rio de Janeiro (Jacarepaguá)", "paese": "br", "classi": {"125": "Youichi Ui (jp)", "250": "Daijiro Kato (jp)", "500": "Valentino Rossi (it)"}}
+]}

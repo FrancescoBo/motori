@@ -1,0 +1,20 @@
+{"anno": 2005, "fonte": {"url": "https://en.wikipedia.org/wiki/2005_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "2005-01-spagna", "data": "2005-04-10", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"125": "Marco Simoncelli (it)", "250": "Dani Pedrosa (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2005-02-portogallo", "data": "2005-04-17", "nome": "GP del Portogallo", "circuito": "Estoril", "paese": "pt", "classi": {"125": "Mika Kallio (fi)", "250": "Casey Stoner (au)", "MotoGP": "Alex Barros (br)"}},
+{"id": "2005-03-cina", "data": "2005-05-01", "nome": "GP di Cina", "circuito": "Shanghai", "paese": "cn", "classi": {"125": "Mattia Pasini (it)", "250": "Casey Stoner (au)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2005-04-francia", "data": "2005-05-15", "nome": "GP di Francia", "circuito": "Le Mans", "paese": "fr", "classi": {"125": "Thomas Lüthi (ch)", "250": "Dani Pedrosa (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2005-05-italia", "data": "2005-06-05", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"125": "Gábor Talmácsi (hu)", "250": "Dani Pedrosa (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2005-06-catalogna", "data": "2005-06-12", "nome": "GP di Catalogna", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"125": "Mattia Pasini (it)", "250": "Dani Pedrosa (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2005-07-olanda", "data": "2005-06-25", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Gábor Talmácsi (hu)", "250": "Sebastián Porto (ar)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2005-08-stati-uniti", "data": "2005-07-10", "nome": "GP degli Stati Uniti", "circuito": "Laguna Seca", "paese": "us", "classi": {"MotoGP": "Nicky Hayden (us)"}},
+{"id": "2005-09-gran-bretagna", "data": "2005-07-24", "nome": "GP di Gran Bretagna", "circuito": "Donington Park", "paese": "gb", "classi": {"125": "Julián Simón (es)", "250": "Randy de Puniet (fr)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2005-10-germania", "data": "2005-07-31", "nome": "GP di Germania", "circuito": "Sachsenring", "paese": "de", "classi": {"125": "Mika Kallio (fi)", "250": "Dani Pedrosa (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2005-11-rep-ceca", "data": "2005-08-28", "nome": "GP della Repubblica Ceca", "circuito": "Brno", "paese": "cz", "classi": {"125": "Thomas Lüthi (ch)", "250": "Dani Pedrosa (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2005-12-giappone", "data": "2005-09-18", "nome": "GP del Giappone", "circuito": "Motegi", "paese": "jp", "classi": {"125": "Mika Kallio (fi)", "250": "Hiroshi Aoyama (jp)", "MotoGP": "Loris Capirossi (it)"}},
+{"id": "2005-13-malesia", "data": "2005-09-25", "nome": "GP della Malesia", "circuito": "Sepang", "paese": "my", "classi": {"125": "Thomas Lüthi (ch)", "250": "Casey Stoner (au)", "MotoGP": "Loris Capirossi (it)"}},
+{"id": "2005-14-qatar", "data": "2005-10-01", "nome": "GP del Qatar", "circuito": "Lusail", "paese": "qa", "classi": {"125": "Gábor Talmácsi (hu)", "250": "Casey Stoner (au)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2005-15-australia", "data": "2005-10-16", "nome": "GP d'Australia", "circuito": "Phillip Island", "paese": "au", "classi": {"125": "Thomas Lüthi (ch)", "250": "Dani Pedrosa (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2005-16-turchia", "data": "2005-10-23", "nome": "GP di Turchia", "circuito": "Istanbul", "paese": "tr", "classi": {"125": "Mike Di Meglio (fr)", "250": "Casey Stoner (au)", "MotoGP": "Marco Melandri (it)"}},
+{"id": "2005-17-valencia", "data": "2005-11-06", "nome": "GP della Comunità Valenciana", "circuito": "Valencia", "paese": "es", "classi": {"125": "Mika Kallio (fi)", "250": "Dani Pedrosa (es)", "MotoGP": "Marco Melandri (it)"}}
+]}

@@ -1,0 +1,19 @@
+{"anno": 2004, "fonte": {"url": "https://en.wikipedia.org/wiki/2004_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "2004-01-sudafrica", "data": "2004-04-18", "nome": "GP del Sudafrica", "circuito": "Welkom", "paese": "za", "classi": {"125": "Andrea Dovizioso (it)", "250": "Dani Pedrosa (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2004-02-spagna", "data": "2004-05-02", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"125": "Marco Simoncelli (it)", "250": "Roberto Rolfo (it)", "MotoGP": "Sete Gibernau (es)"}},
+{"id": "2004-03-francia", "data": "2004-05-16", "nome": "GP di Francia", "circuito": "Le Mans", "paese": "fr", "classi": {"125": "Andrea Dovizioso (it)", "250": "Dani Pedrosa (es)", "MotoGP": "Sete Gibernau (es)"}},
+{"id": "2004-04-italia", "data": "2004-06-06", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"125": "Roberto Locatelli (it)", "250": "Sebastián Porto (ar)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2004-05-catalogna", "data": "2004-06-13", "nome": "GP di Catalogna", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"125": "Héctor Barberá (es)", "250": "Randy de Puniet (fr)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2004-06-olanda", "data": "2004-06-26", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Jorge Lorenzo (es)", "250": "Sebastián Porto (ar)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2004-07-rio", "data": "2004-07-04", "nome": "GP di Rio de Janeiro", "circuito": "Rio de Janeiro (Jacarepaguá)", "paese": "br", "classi": {"125": "Héctor Barberá (es)", "250": "Manuel Poggiali (sm)", "MotoGP": "Makoto Tamada (jp)"}},
+{"id": "2004-08-germania", "data": "2004-07-18", "nome": "GP di Germania", "circuito": "Sachsenring", "paese": "de", "classi": {"125": "Roberto Locatelli (it)", "250": "Dani Pedrosa (es)", "MotoGP": "Max Biaggi (it)"}},
+{"id": "2004-09-gran-bretagna", "data": "2004-07-25", "nome": "GP di Gran Bretagna", "circuito": "Donington Park", "paese": "gb", "classi": {"125": "Andrea Dovizioso (it)", "250": "Dani Pedrosa (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2004-10-rep-ceca", "data": "2004-08-22", "nome": "GP della Repubblica Ceca", "circuito": "Brno", "paese": "cz", "classi": {"125": "Jorge Lorenzo (es)", "250": "Sebastián Porto (ar)", "MotoGP": "Sete Gibernau (es)"}},
+{"id": "2004-11-portogallo", "data": "2004-09-05", "nome": "GP del Portogallo", "circuito": "Estoril", "paese": "pt", "classi": {"125": "Héctor Barberá (es)", "250": "Toni Elías (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2004-12-giappone", "data": "2004-09-19", "nome": "GP del Giappone", "circuito": "Motegi", "paese": "jp", "classi": {"125": "Andrea Dovizioso (it)", "250": "Dani Pedrosa (es)", "MotoGP": "Makoto Tamada (jp)"}},
+{"id": "2004-13-qatar", "data": "2004-10-02", "nome": "GP del Qatar", "circuito": "Lusail", "paese": "qa", "classi": {"125": "Jorge Lorenzo (es)", "250": "Sebastián Porto (ar)", "MotoGP": "Sete Gibernau (es)"}},
+{"id": "2004-14-malesia", "data": "2004-10-10", "nome": "GP della Malesia", "circuito": "Sepang", "paese": "my", "classi": {"125": "Casey Stoner (au)", "250": "Dani Pedrosa (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2004-15-australia", "data": "2004-10-17", "nome": "GP d'Australia", "circuito": "Phillip Island", "paese": "au", "classi": {"125": "Andrea Dovizioso (it)", "250": "Sebastián Porto (ar)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2004-16-valencia", "data": "2004-10-31", "nome": "GP della Comunità Valenciana", "circuito": "Valencia", "paese": "es", "classi": {"125": "Héctor Barberá (es)", "250": "Dani Pedrosa (es)", "MotoGP": "Valentino Rossi (it)"}}
+]}

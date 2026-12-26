@@ -1,0 +1,21 @@
+{"anno": 2008, "fonte": {"url": "https://en.wikipedia.org/wiki/2008_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "2008-01-qatar", "data": "2008-03-09", "nome": "GP del Qatar", "circuito": "Lusail", "paese": "qa", "classi": {"125": "Sergio Gadea (es)", "250": "Mattia Pasini (it)", "MotoGP": "Casey Stoner (au)"}},
+{"id": "2008-02-spagna", "data": "2008-03-30", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"125": "Simone Corsi (it)", "250": "Mika Kallio (fi)", "MotoGP": "Dani Pedrosa (es)"}},
+{"id": "2008-03-portogallo", "data": "2008-04-13", "nome": "GP del Portogallo", "circuito": "Estoril", "paese": "pt", "classi": {"125": "Simone Corsi (it)", "250": "Álvaro Bautista (es)", "MotoGP": "Jorge Lorenzo (es)"}},
+{"id": "2008-04-cina", "data": "2008-05-04", "nome": "GP di Cina", "circuito": "Shanghai", "paese": "cn", "classi": {"125": "Andrea Iannone (it)", "250": "Mika Kallio (fi)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2008-05-francia", "data": "2008-05-18", "nome": "GP di Francia", "circuito": "Le Mans", "paese": "fr", "classi": {"125": "Mike Di Meglio (fr)", "250": "Alex Debón (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2008-06-italia", "data": "2008-06-01", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"125": "Simone Corsi (it)", "250": "Marco Simoncelli (it)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2008-07-catalogna", "data": "2008-06-08", "nome": "GP di Catalogna", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"125": "Mike Di Meglio (fr)", "250": "Marco Simoncelli (it)", "MotoGP": "Dani Pedrosa (es)"}},
+{"id": "2008-08-gran-bretagna", "data": "2008-06-22", "nome": "GP di Gran Bretagna", "circuito": "Donington Park", "paese": "gb", "classi": {"125": "Scott Redding (gb)", "250": "Mika Kallio (fi)", "MotoGP": "Casey Stoner (au)"}},
+{"id": "2008-09-olanda", "data": "2008-06-28", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Gábor Talmácsi (hu)", "250": "Álvaro Bautista (es)", "MotoGP": "Casey Stoner (au)"}},
+{"id": "2008-10-germania", "data": "2008-07-13", "nome": "GP di Germania", "circuito": "Sachsenring", "paese": "de", "classi": {"125": "Mike Di Meglio (fr)", "250": "Marco Simoncelli (it)", "MotoGP": "Casey Stoner (au)"}},
+{"id": "2008-11-stati-uniti", "data": "2008-07-20", "nome": "GP degli Stati Uniti", "circuito": "Laguna Seca", "paese": "us", "classi": {"MotoGP": "Valentino Rossi (it)"}},
+{"id": "2008-12-rep-ceca", "data": "2008-08-17", "nome": "GP della Repubblica Ceca", "circuito": "Brno", "paese": "cz", "classi": {"125": "Stefan Bradl (de)", "250": "Alex Debón (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2008-13-san-marino", "data": "2008-08-31", "nome": "GP di San Marino", "circuito": "Misano", "paese": "it", "classi": {"125": "Gábor Talmácsi (hu)", "250": "Álvaro Bautista (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2008-14-indianapolis", "data": "2008-09-14", "nome": "GP di Indianapolis", "circuito": "Indianapolis", "paese": "us", "classi": {"125": "Nicolás Terol (es)", "MotoGP": "Valentino Rossi (it)"}, "nota": "La gara della 250 fu annullata."},
+{"id": "2008-15-giappone", "data": "2008-09-28", "nome": "GP del Giappone", "circuito": "Motegi", "paese": "jp", "classi": {"125": "Stefan Bradl (de)", "250": "Marco Simoncelli (it)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2008-16-australia", "data": "2008-10-05", "nome": "GP d'Australia", "circuito": "Phillip Island", "paese": "au", "classi": {"125": "Mike Di Meglio (fr)", "250": "Marco Simoncelli (it)", "MotoGP": "Casey Stoner (au)"}},
+{"id": "2008-17-malesia", "data": "2008-10-19", "nome": "GP della Malesia", "circuito": "Sepang", "paese": "my", "classi": {"125": "Gábor Talmácsi (hu)", "250": "Álvaro Bautista (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2008-18-valencia", "data": "2008-10-26", "nome": "GP della Comunità Valenciana", "circuito": "Valencia", "paese": "es", "classi": {"125": "Simone Corsi (it)", "250": "Marco Simoncelli (it)", "MotoGP": "Casey Stoner (au)"}}
+]}

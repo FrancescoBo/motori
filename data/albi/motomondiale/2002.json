@@ -1,0 +1,19 @@
+{"anno": 2002, "fonte": {"url": "https://en.wikipedia.org/wiki/2002_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "2002-01-giappone", "data": "2002-04-07", "nome": "GP del Giappone", "circuito": "Suzuka", "paese": "jp", "classi": {"125": "Arnaud Vincent (fr)", "250": "Osamu Miyazaki (jp)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2002-02-sudafrica", "data": "2002-04-21", "nome": "GP del Sudafrica", "circuito": "Welkom", "paese": "za", "classi": {"125": "Manuel Poggiali (sm)", "250": "Marco Melandri (it)", "MotoGP": "Tohru Ukawa (jp)"}},
+{"id": "2002-03-spagna", "data": "2002-05-05", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"125": "Lucio Cecchinello (it)", "250": "Fonsi Nieto (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2002-04-francia", "data": "2002-05-19", "nome": "GP di Francia", "circuito": "Le Mans", "paese": "fr", "classi": {"125": "Lucio Cecchinello (it)", "250": "Fonsi Nieto (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2002-05-italia", "data": "2002-06-02", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"125": "Manuel Poggiali (sm)", "250": "Marco Melandri (it)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2002-06-catalogna", "data": "2002-06-16", "nome": "GP di Catalogna", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"125": "Manuel Poggiali (sm)", "250": "Marco Melandri (it)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2002-07-olanda", "data": "2002-06-29", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Dani Pedrosa (es)", "250": "Marco Melandri (it)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2002-08-gran-bretagna", "data": "2002-07-14", "nome": "GP di Gran Bretagna", "circuito": "Donington Park", "paese": "gb", "classi": {"125": "Arnaud Vincent (fr)", "250": "Marco Melandri (it)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2002-09-germania", "data": "2002-07-21", "nome": "GP di Germania", "circuito": "Sachsenring", "paese": "de", "classi": {"125": "Arnaud Vincent (fr)", "250": "Marco Melandri (it)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2002-10-rep-ceca", "data": "2002-08-25", "nome": "GP della Repubblica Ceca", "circuito": "Brno", "paese": "cz", "classi": {"125": "Lucio Cecchinello (it)", "250": "Marco Melandri (it)", "MotoGP": "Max Biaggi (it)"}},
+{"id": "2002-11-portogallo", "data": "2002-09-08", "nome": "GP del Portogallo", "circuito": "Estoril", "paese": "pt", "classi": {"125": "Arnaud Vincent (fr)", "250": "Fonsi Nieto (es)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2002-12-rio", "data": "2002-09-21", "nome": "GP di Rio de Janeiro", "circuito": "Rio de Janeiro (Jacarepaguá)", "paese": "br", "classi": {"125": "Masao Azuma (jp)", "250": "Sebastián Porto (ar)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2002-13-pacifico", "data": "2002-10-06", "nome": "GP del Pacifico", "circuito": "Motegi", "paese": "jp", "classi": {"125": "Dani Pedrosa (es)", "250": "Toni Elías (es)", "MotoGP": "Alex Barros (br)"}},
+{"id": "2002-14-malesia", "data": "2002-10-13", "nome": "GP della Malesia", "circuito": "Sepang", "paese": "my", "classi": {"125": "Arnaud Vincent (fr)", "250": "Fonsi Nieto (es)", "MotoGP": "Max Biaggi (it)"}},
+{"id": "2002-15-australia", "data": "2002-10-20", "nome": "GP d'Australia", "circuito": "Phillip Island", "paese": "au", "classi": {"125": "Manuel Poggiali (sm)", "250": "Marco Melandri (it)", "MotoGP": "Valentino Rossi (it)"}},
+{"id": "2002-16-valencia", "data": "2002-11-03", "nome": "GP della Comunità Valenciana", "circuito": "Valencia", "paese": "es", "classi": {"125": "Dani Pedrosa (es)", "250": "Marco Melandri (it)", "MotoGP": "Alex Barros (br)"}}
+]}
