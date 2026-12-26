@@ -1,0 +1,16 @@
+{"anno": 1995, "fonte": {"url": "https://en.wikipedia.org/wiki/1995_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1995-01-australia", "data": "1995-03-26", "nome": "GP d'Australia", "circuito": "Eastern Creek", "paese": "au", "classi": {"125": "Haruchika Aoki (jp)", "250": "Ralf Waldmann (de)", "500": "Mick Doohan (au)"}},
+{"id": "1995-02-malesia", "data": "1995-04-02", "nome": "GP della Malesia", "circuito": "Shah Alam", "paese": "my", "classi": {"125": "Garry McCoy (au)", "250": "Max Biaggi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1995-03-giappone", "data": "1995-04-23", "nome": "GP del Giappone", "circuito": "Suzuka", "paese": "jp", "classi": {"125": "Haruchika Aoki (jp)", "250": "Ralf Waldmann (de)", "500": "Daryl Beattie (au)"}},
+{"id": "1995-04-spagna", "data": "1995-05-07", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"125": "Haruchika Aoki (jp)", "250": "Tetsuya Harada (jp)", "500": "Alberto Puig (es)"}},
+{"id": "1995-05-germania", "data": "1995-05-21", "nome": "GP di Germania", "circuito": "Nürburgring", "paese": "de", "classi": {"125": "Haruchika Aoki (jp)", "250": "Max Biaggi (it)", "500": "Daryl Beattie (au)"}},
+{"id": "1995-06-italia", "data": "1995-06-11", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"125": "Haruchika Aoki (jp)", "250": "Max Biaggi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1995-07-olanda", "data": "1995-06-24", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Dirk Raudies (de)", "250": "Max Biaggi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1995-08-francia", "data": "1995-07-09", "nome": "GP di Francia", "circuito": "Le Mans", "paese": "fr", "classi": {"125": "Haruchika Aoki (jp)", "250": "Ralf Waldmann (de)", "500": "Mick Doohan (au)"}},
+{"id": "1995-09-gran-bretagna", "data": "1995-07-23", "nome": "GP di Gran Bretagna", "circuito": "Donington Park", "paese": "gb", "classi": {"125": "Kazuto Sakata (jp)", "250": "Max Biaggi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1995-10-rep-ceca", "data": "1995-08-20", "nome": "GP della Repubblica Ceca", "circuito": "Brno", "paese": "cz", "classi": {"125": "Kazuto Sakata (jp)", "250": "Max Biaggi (it)", "500": "Luca Cadalora (it)"}},
+{"id": "1995-11-rio", "data": "1995-09-17", "nome": "GP di Rio de Janeiro", "circuito": "Rio de Janeiro (Jacarepaguá)", "paese": "br", "classi": {"125": "Masaki Tokudome (jp)", "250": "Doriano Romboni (it)", "500": "Luca Cadalora (it)"}},
+{"id": "1995-12-argentina", "data": "1995-09-24", "nome": "GP d'Argentina", "circuito": "Buenos Aires", "paese": "ar", "classi": {"125": "Emilio Alzamora (es)", "250": "Max Biaggi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1995-13-europa", "data": "1995-10-08", "nome": "GP d'Europa", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"125": "Haruchika Aoki (jp)", "250": "Max Biaggi (it)", "500": "Àlex Crivillé (es)"}}
+]}

@@ -1,0 +1,17 @@
+{"anno": 1994, "fonte": {"url": "https://en.wikipedia.org/wiki/1994_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1994-01-australia", "data": "1994-03-27", "nome": "GP d'Australia", "circuito": "Eastern Creek", "paese": "au", "classi": {"125": "Kazuto Sakata (jp)", "250": "Max Biaggi (it)", "500": "John Kocinski (us)"}},
+{"id": "1994-02-malesia", "data": "1994-04-10", "nome": "GP della Malesia", "circuito": "Shah Alam", "paese": "my", "classi": {"125": "Noboru Ueda (jp)", "250": "Max Biaggi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1994-03-giappone", "data": "1994-04-24", "nome": "GP del Giappone", "circuito": "Suzuka", "paese": "jp", "classi": {"125": "Takeshi Tsujimura (jp)", "250": "Tadayuki Okada (jp)", "500": "Kevin Schwantz (us)"}},
+{"id": "1994-04-spagna", "data": "1994-05-08", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"125": "Kazuto Sakata (jp)", "250": "Jean-Philippe Ruggia (fr)", "500": "Mick Doohan (au)"}},
+{"id": "1994-05-austria", "data": "1994-05-22", "nome": "GP d'Austria", "circuito": "Salzburgring", "paese": "at", "classi": {"125": "Dirk Raudies (de)", "250": "Loris Capirossi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1994-06-germania", "data": "1994-06-12", "nome": "GP di Germania", "circuito": "Hockenheim", "paese": "de", "classi": {"125": "Dirk Raudies (de)", "250": "Loris Capirossi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1994-07-olanda", "data": "1994-06-25", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Takeshi Tsujimura (jp)", "250": "Max Biaggi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1994-08-italia", "data": "1994-07-03", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"125": "Noboru Ueda (jp)", "250": "Ralf Waldmann (de)", "500": "Mick Doohan (au)"}},
+{"id": "1994-09-francia", "data": "1994-07-17", "nome": "GP di Francia", "circuito": "Le Mans", "paese": "fr", "classi": {"125": "Noboru Ueda (jp)", "250": "Loris Capirossi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1994-10-gran-bretagna", "data": "1994-07-24", "nome": "GP di Gran Bretagna", "circuito": "Donington Park", "paese": "gb", "classi": {"125": "Takeshi Tsujimura (jp)", "250": "Loris Capirossi (it)", "500": "Kevin Schwantz (us)"}},
+{"id": "1994-11-rep-ceca", "data": "1994-08-21", "nome": "GP della Repubblica Ceca", "circuito": "Brno", "paese": "cz", "classi": {"125": "Kazuto Sakata (jp)", "250": "Max Biaggi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1994-12-stati-uniti", "data": "1994-09-11", "nome": "GP degli Stati Uniti", "circuito": "Laguna Seca", "paese": "us", "classi": {"125": "Takeshi Tsujimura (jp)", "250": "Doriano Romboni (it)", "500": "Luca Cadalora (it)"}},
+{"id": "1994-13-argentina", "data": "1994-09-25", "nome": "GP d'Argentina", "circuito": "Buenos Aires", "paese": "ar", "classi": {"125": "Jorge Martínez (es)", "250": "Tadayuki Okada (jp)", "500": "Mick Doohan (au)"}},
+{"id": "1994-14-europa", "data": "1994-10-09", "nome": "GP d'Europa", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"125": "Dirk Raudies (de)", "250": "Max Biaggi (it)", "500": "Luca Cadalora (it)"}}
+]}

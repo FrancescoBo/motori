@@ -1,0 +1,18 @@
+{"anno": 1991, "fonte": {"url": "https://en.wikipedia.org/wiki/1991_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1991-01-giappone", "data": "1991-03-24", "nome": "GP del Giappone", "circuito": "Suzuka", "paese": "jp", "classi": {"125": "Noboru Ueda (jp)", "250": "Luca Cadalora (it)", "500": "Kevin Schwantz (us)"}},
+{"id": "1991-02-australia", "data": "1991-04-07", "nome": "GP d'Australia", "circuito": "Eastern Creek", "paese": "au", "classi": {"125": "Loris Capirossi (it)", "250": "Luca Cadalora (it)", "500": "Wayne Rainey (us)"}},
+{"id": "1991-03-stati-uniti", "data": "1991-04-21", "nome": "GP degli Stati Uniti", "circuito": "Laguna Seca", "paese": "us", "classi": {"250": "Luca Cadalora (it)", "500": "Wayne Rainey (us)"}},
+{"id": "1991-04-spagna", "data": "1991-05-12", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"125": "Noboru Ueda (jp)", "250": "Helmut Bradl (de)", "500": "Mick Doohan (au)"}},
+{"id": "1991-05-italia", "data": "1991-05-19", "nome": "GP d'Italia", "circuito": "Misano", "paese": "it", "classi": {"125": "Fausto Gresini (it)", "250": "Luca Cadalora (it)", "500": "Mick Doohan (au)"}},
+{"id": "1991-06-germania", "data": "1991-05-26", "nome": "GP di Germania", "circuito": "Hockenheim", "paese": "de", "classi": {"125": "Ralf Waldmann (de)", "250": "Helmut Bradl (de)", "500": "Kevin Schwantz (us)"}},
+{"id": "1991-07-austria", "data": "1991-06-09", "nome": "GP d'Austria", "circuito": "Salzburgring", "paese": "at", "classi": {"125": "Fausto Gresini (it)", "250": "Helmut Bradl (de)", "500": "Mick Doohan (au)"}},
+{"id": "1991-08-europa", "data": "1991-06-16", "nome": "GP d'Europa", "circuito": "Jarama", "paese": "es", "classi": {"125": "Loris Capirossi (it)", "250": "Luca Cadalora (it)", "500": "Wayne Rainey (us)"}},
+{"id": "1991-09-olanda", "data": "1991-06-29", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Ralf Waldmann (de)", "250": "Pierfrancesco Chili (it)", "500": "Kevin Schwantz (us)"}},
+{"id": "1991-10-francia", "data": "1991-07-21", "nome": "GP di Francia", "circuito": "Paul Ricard", "paese": "fr", "classi": {"125": "Loris Capirossi (it)", "250": "Loris Reggiani (it)", "500": "Wayne Rainey (us)"}},
+{"id": "1991-11-gran-bretagna", "data": "1991-08-04", "nome": "GP di Gran Bretagna", "circuito": "Donington Park", "paese": "gb", "classi": {"125": "Loris Capirossi (it)", "250": "Luca Cadalora (it)", "500": "Kevin Schwantz (us)"}},
+{"id": "1991-12-san-marino", "data": "1991-08-18", "nome": "GP di San Marino", "circuito": "Mugello", "paese": "it", "classi": {"125": "Peter Öttl (de)", "250": "Luca Cadalora (it)", "500": "Wayne Rainey (us)"}},
+{"id": "1991-13-cecoslovacchia", "data": "1991-08-25", "nome": "GP di Cecoslovacchia", "circuito": "Brno", "paese": "cz", "classi": {"125": "Alessandro Gramigni (it)", "250": "Helmut Bradl (de)", "500": "Wayne Rainey (us)"}},
+{"id": "1991-14-vitesse", "data": "1991-09-08", "nome": "GP Vitesse du Mans", "circuito": "Le Mans", "paese": "fr", "classi": {"250": "Helmut Bradl (de)", "500": "Kevin Schwantz (us)"}},
+{"id": "1991-15-malesia", "data": "1991-09-29", "nome": "GP della Malesia", "circuito": "Shah Alam", "paese": "my", "classi": {"125": "Loris Capirossi (it)", "250": "Luca Cadalora (it)", "500": "John Kocinski (us)"}}
+]}

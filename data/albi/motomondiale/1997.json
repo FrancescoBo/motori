@@ -1,0 +1,18 @@
+{"anno": 1997, "fonte": {"url": "https://en.wikipedia.org/wiki/1997_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1997-01-malesia", "data": "1997-04-13", "nome": "GP della Malesia", "circuito": "Shah Alam", "paese": "my", "classi": {"125": "Valentino Rossi (it)", "250": "Max Biaggi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1997-02-giappone", "data": "1997-04-20", "nome": "GP del Giappone", "circuito": "Suzuka", "paese": "jp", "classi": {"125": "Noboru Ueda (jp)", "250": "Daijiro Kato (jp)", "500": "Mick Doohan (au)"}},
+{"id": "1997-03-spagna", "data": "1997-05-04", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"125": "Valentino Rossi (it)", "250": "Ralf Waldmann (de)", "500": "Àlex Crivillé (es)"}},
+{"id": "1997-04-italia", "data": "1997-05-18", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"125": "Valentino Rossi (it)", "250": "Max Biaggi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1997-05-austria", "data": "1997-06-01", "nome": "GP d'Austria", "circuito": "A1-Ring", "paese": "at", "classi": {"125": "Noboru Ueda (jp)", "250": "Olivier Jacque (fr)", "500": "Mick Doohan (au)"}},
+{"id": "1997-06-francia", "data": "1997-06-08", "nome": "GP di Francia", "circuito": "Paul Ricard", "paese": "fr", "classi": {"125": "Valentino Rossi (it)", "250": "Tetsuya Harada (jp)", "500": "Mick Doohan (au)"}},
+{"id": "1997-07-olanda", "data": "1997-06-28", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Valentino Rossi (it)", "250": "Tetsuya Harada (jp)", "500": "Mick Doohan (au)"}},
+{"id": "1997-08-imola", "data": "1997-07-06", "nome": "GP Città di Imola", "circuito": "Imola", "paese": "it", "classi": {"125": "Valentino Rossi (it)", "250": "Max Biaggi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1997-09-germania", "data": "1997-07-20", "nome": "GP di Germania", "circuito": "Nürburgring", "paese": "de", "classi": {"125": "Valentino Rossi (it)", "250": "Tetsuya Harada (jp)", "500": "Mick Doohan (au)"}},
+{"id": "1997-10-rio", "data": "1997-08-03", "nome": "GP di Rio de Janeiro", "circuito": "Rio de Janeiro (Jacarepaguá)", "paese": "br", "classi": {"125": "Valentino Rossi (it)", "250": "Olivier Jacque (fr)", "500": "Mick Doohan (au)"}},
+{"id": "1997-11-gran-bretagna", "data": "1997-08-17", "nome": "GP di Gran Bretagna", "circuito": "Donington Park", "paese": "gb", "classi": {"125": "Valentino Rossi (it)", "250": "Ralf Waldmann (de)", "500": "Mick Doohan (au)"}},
+{"id": "1997-12-rep-ceca", "data": "1997-08-31", "nome": "GP della Repubblica Ceca", "circuito": "Brno", "paese": "cz", "classi": {"125": "Noboru Ueda (jp)", "250": "Max Biaggi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1997-13-catalogna", "data": "1997-09-14", "nome": "GP di Catalogna", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"125": "Valentino Rossi (it)", "250": "Ralf Waldmann (de)", "500": "Mick Doohan (au)"}},
+{"id": "1997-14-indonesia", "data": "1997-09-28", "nome": "GP d'Indonesia", "circuito": "Sentul", "paese": "id", "classi": {"125": "Valentino Rossi (it)", "250": "Max Biaggi (it)", "500": "Tadayuki Okada (jp)"}},
+{"id": "1997-15-australia", "data": "1997-10-05", "nome": "GP d'Australia", "circuito": "Phillip Island", "paese": "au", "classi": {"125": "Noboru Ueda (jp)", "250": "Ralf Waldmann (de)", "500": "Àlex Crivillé (es)"}}
+]}

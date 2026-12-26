@@ -1,0 +1,18 @@
+{"anno": 1996, "fonte": {"url": "https://en.wikipedia.org/wiki/1996_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1996-01-malesia", "data": "1996-03-31", "nome": "GP della Malesia", "circuito": "Shah Alam", "paese": "my", "classi": {"125": "Stefano Perugini (it)", "250": "Max Biaggi (it)", "500": "Luca Cadalora (it)"}},
+{"id": "1996-02-indonesia", "data": "1996-04-07", "nome": "GP d'Indonesia", "circuito": "Sentul", "paese": "id", "classi": {"125": "Masaki Tokudome (jp)", "250": "Tetsuya Harada (jp)", "500": "Mick Doohan (au)"}},
+{"id": "1996-03-giappone", "data": "1996-04-21", "nome": "GP del Giappone", "circuito": "Suzuka", "paese": "jp", "classi": {"125": "Masaki Tokudome (jp)", "250": "Max Biaggi (it)", "500": "Norick Abe (jp)"}},
+{"id": "1996-04-spagna", "data": "1996-05-12", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"125": "Haruchika Aoki (jp)", "250": "Max Biaggi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1996-05-italia", "data": "1996-05-26", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"125": "Peter Öttl (de)", "250": "Max Biaggi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1996-06-francia", "data": "1996-06-09", "nome": "GP di Francia", "circuito": "Paul Ricard", "paese": "fr", "classi": {"125": "Stefano Perugini (it)", "250": "Max Biaggi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1996-07-olanda", "data": "1996-06-29", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Emilio Alzamora (es)", "250": "Ralf Waldmann (de)", "500": "Mick Doohan (au)"}},
+{"id": "1996-08-germania", "data": "1996-07-07", "nome": "GP di Germania", "circuito": "Nürburgring", "paese": "de", "classi": {"125": "Masaki Tokudome (jp)", "250": "Ralf Waldmann (de)", "500": "Luca Cadalora (it)"}},
+{"id": "1996-09-gran-bretagna", "data": "1996-07-21", "nome": "GP di Gran Bretagna", "circuito": "Donington Park", "paese": "gb", "classi": {"125": "Stefano Perugini (it)", "250": "Max Biaggi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1996-10-austria", "data": "1996-08-04", "nome": "GP d'Austria", "circuito": "A1-Ring", "paese": "at", "classi": {"125": "Ivan Goi (it)", "250": "Ralf Waldmann (de)", "500": "Àlex Crivillé (es)"}},
+{"id": "1996-11-rep-ceca", "data": "1996-08-18", "nome": "GP della Repubblica Ceca", "circuito": "Brno", "paese": "cz", "classi": {"125": "Valentino Rossi (it)", "250": "Max Biaggi (it)", "500": "Àlex Crivillé (es)"}},
+{"id": "1996-12-imola", "data": "1996-09-01", "nome": "GP Città di Imola", "circuito": "Imola", "paese": "it", "classi": {"125": "Masaki Tokudome (jp)", "250": "Ralf Waldmann (de)", "500": "Mick Doohan (au)"}},
+{"id": "1996-13-catalogna", "data": "1996-09-15", "nome": "GP di Catalogna", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"125": "Tomomi Manako (jp)", "250": "Max Biaggi (it)", "500": "Carlos Checa (es)"}},
+{"id": "1996-14-rio", "data": "1996-10-06", "nome": "GP di Rio de Janeiro", "circuito": "Rio de Janeiro (Jacarepaguá)", "paese": "br", "classi": {"125": "Haruchika Aoki (jp)", "250": "Olivier Jacque (fr)", "500": "Mick Doohan (au)"}},
+{"id": "1996-15-australia", "data": "1996-10-20", "nome": "GP d'Australia", "circuito": "Eastern Creek", "paese": "au", "classi": {"125": "Garry McCoy (au)", "250": "Max Biaggi (it)", "500": "Loris Capirossi (it)"}}
+]}

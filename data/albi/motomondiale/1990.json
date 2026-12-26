@@ -1,0 +1,18 @@
+{"anno": 1990, "fonte": {"url": "https://en.wikipedia.org/wiki/1990_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1990-01-giappone", "data": "1990-03-25", "nome": "GP del Giappone", "circuito": "Suzuka", "paese": "jp", "classi": {"125": "Hans Spaan (nl)", "250": "Luca Cadalora (it)", "500": "Wayne Rainey (us)"}},
+{"id": "1990-02-stati-uniti", "data": "1990-04-08", "nome": "GP degli Stati Uniti", "circuito": "Laguna Seca", "paese": "us", "classi": {"250": "John Kocinski (us)", "500": "Wayne Rainey (us)"}},
+{"id": "1990-03-spagna", "data": "1990-05-06", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"125": "Jorge Martínez (es)", "250": "John Kocinski (us)", "500": "Wayne Gardner (au)"}},
+{"id": "1990-04-nazioni", "data": "1990-05-20", "nome": "GP delle Nazioni", "circuito": "Misano", "paese": "it", "classi": {"125": "Jorge Martínez (es)", "250": "John Kocinski (us)", "500": "Wayne Rainey (us)"}},
+{"id": "1990-05-germania", "data": "1990-05-27", "nome": "GP di Germania", "circuito": "Nürburgring", "paese": "de", "classi": {"125": "Doriano Romboni (it)", "250": "Wilco Zeelenberg (nl)", "500": "Kevin Schwantz (us)"}},
+{"id": "1990-06-austria", "data": "1990-06-10", "nome": "GP d'Austria", "circuito": "Salzburgring", "paese": "at", "classi": {"125": "Jorge Martínez (es)", "250": "Luca Cadalora (it)", "500": "Kevin Schwantz (us)"}},
+{"id": "1990-07-jugoslavia", "data": "1990-06-17", "nome": "GP di Jugoslavia", "circuito": "Rijeka", "paese": "hr", "classi": {"125": "Stefan Prein (de)", "250": "Carlos Cardús (es)", "500": "Wayne Rainey (us)"}},
+{"id": "1990-08-olanda", "data": "1990-06-30", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Doriano Romboni (it)", "250": "John Kocinski (us)", "500": "Kevin Schwantz (us)"}},
+{"id": "1990-09-belgio", "data": "1990-07-07", "nome": "GP del Belgio", "circuito": "Spa-Francorchamps", "paese": "be", "classi": {"125": "Hans Spaan (nl)", "250": "John Kocinski (us)", "500": "Wayne Rainey (us)"}},
+{"id": "1990-10-francia", "data": "1990-07-22", "nome": "GP di Francia", "circuito": "Le Mans", "paese": "fr", "classi": {"125": "Hans Spaan (nl)", "250": "Carlos Cardús (es)", "500": "Kevin Schwantz (us)"}},
+{"id": "1990-11-gran-bretagna", "data": "1990-08-05", "nome": "GP di Gran Bretagna", "circuito": "Donington Park", "paese": "gb", "classi": {"125": "Loris Capirossi (it)", "250": "Luca Cadalora (it)", "500": "Kevin Schwantz (us)"}},
+{"id": "1990-12-svezia", "data": "1990-08-12", "nome": "GP di Svezia", "circuito": "Anderstorp", "paese": "se", "classi": {"125": "Hans Spaan (nl)", "250": "Carlos Cardús (es)", "500": "Wayne Rainey (us)"}},
+{"id": "1990-13-cecoslovacchia", "data": "1990-08-26", "nome": "GP di Cecoslovacchia", "circuito": "Brno", "paese": "cz", "classi": {"125": "Hans Spaan (nl)", "250": "Carlos Cardús (es)", "500": "Wayne Rainey (us)"}},
+{"id": "1990-14-ungheria", "data": "1990-09-02", "nome": "GP d'Ungheria", "circuito": "Hungaroring", "paese": "hu", "classi": {"125": "Loris Capirossi (it)", "250": "John Kocinski (us)", "500": "Mick Doohan (au)"}},
+{"id": "1990-15-australia", "data": "1990-09-16", "nome": "GP d'Australia", "circuito": "Phillip Island", "paese": "au", "classi": {"125": "Loris Capirossi (it)", "250": "John Kocinski (us)", "500": "Wayne Gardner (au)"}}
+]}

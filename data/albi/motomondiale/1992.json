@@ -1,0 +1,16 @@
+{"anno": 1992, "fonte": {"url": "https://en.wikipedia.org/wiki/1992_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1992-01-giappone", "data": "1992-03-29", "nome": "GP del Giappone", "circuito": "Suzuka", "paese": "jp", "classi": {"125": "Ralf Waldmann (de)", "250": "Luca Cadalora (it)", "500": "Mick Doohan (au)"}},
+{"id": "1992-02-australia", "data": "1992-04-12", "nome": "GP d'Australia", "circuito": "Eastern Creek", "paese": "au", "classi": {"125": "Ralf Waldmann (de)", "250": "Luca Cadalora (it)", "500": "Mick Doohan (au)"}},
+{"id": "1992-03-malesia", "data": "1992-04-19", "nome": "GP della Malesia", "circuito": "Shah Alam", "paese": "my", "classi": {"125": "Alessandro Gramigni (it)", "250": "Luca Cadalora (it)", "500": "Mick Doohan (au)"}},
+{"id": "1992-04-spagna", "data": "1992-05-10", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"125": "Ralf Waldmann (de)", "250": "Loris Reggiani (it)", "500": "Mick Doohan (au)"}},
+{"id": "1992-05-italia", "data": "1992-05-24", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"125": "Ezio Gianola (it)", "250": "Luca Cadalora (it)", "500": "Kevin Schwantz (us)"}},
+{"id": "1992-06-europa", "data": "1992-05-31", "nome": "GP d'Europa", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"125": "Ezio Gianola (it)", "250": "Luca Cadalora (it)", "500": "Wayne Rainey (us)"}},
+{"id": "1992-07-germania", "data": "1992-06-14", "nome": "GP di Germania", "circuito": "Hockenheim", "paese": "de", "classi": {"125": "Bruno Casanova (it)", "250": "Pierfrancesco Chili (it)", "500": "Mick Doohan (au)"}},
+{"id": "1992-08-olanda", "data": "1992-06-27", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Ezio Gianola (it)", "250": "Pierfrancesco Chili (it)", "500": "Àlex Crivillé (es)"}},
+{"id": "1992-09-ungheria", "data": "1992-07-12", "nome": "GP d'Ungheria", "circuito": "Hungaroring", "paese": "hu", "classi": {"125": "Alessandro Gramigni (it)", "250": "Luca Cadalora (it)", "500": "Eddie Lawson (us)"}},
+{"id": "1992-10-francia", "data": "1992-07-19", "nome": "GP di Francia", "circuito": "Magny-Cours", "paese": "fr", "classi": {"125": "Ezio Gianola (it)", "250": "Loris Reggiani (it)", "500": "Wayne Rainey (us)"}},
+{"id": "1992-11-gran-bretagna", "data": "1992-08-02", "nome": "GP di Gran Bretagna", "circuito": "Donington Park", "paese": "gb", "classi": {"125": "Fausto Gresini (it)", "250": "Pierfrancesco Chili (it)", "500": "Wayne Gardner (au)"}},
+{"id": "1992-12-brasile", "data": "1992-08-23", "nome": "GP del Brasile", "circuito": "Interlagos", "paese": "br", "classi": {"125": "Dirk Raudies (de)", "250": "Luca Cadalora (it)", "500": "Wayne Rainey (us)"}},
+{"id": "1992-13-sudafrica", "data": "1992-09-06", "nome": "GP del Sudafrica", "circuito": "Kyalami", "paese": "za", "classi": {"125": "Jorge Martínez (es)", "250": "Max Biaggi (it)", "500": "John Kocinski (us)"}}
+]}

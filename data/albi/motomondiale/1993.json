@@ -1,0 +1,17 @@
+{"anno": 1993, "fonte": {"url": "https://en.wikipedia.org/wiki/1993_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1993-01-australia", "data": "1993-03-28", "nome": "GP d'Australia", "circuito": "Eastern Creek", "paese": "au", "classi": {"125": "Dirk Raudies (de)", "250": "Tetsuya Harada (jp)", "500": "Kevin Schwantz (us)"}},
+{"id": "1993-02-malesia", "data": "1993-04-04", "nome": "GP della Malesia", "circuito": "Shah Alam", "paese": "my", "classi": {"125": "Dirk Raudies (de)", "250": "Nobuatsu Aoki (jp)", "500": "Wayne Rainey (us)"}},
+{"id": "1993-03-giappone", "data": "1993-04-18", "nome": "GP del Giappone", "circuito": "Suzuka", "paese": "jp", "classi": {"125": "Dirk Raudies (de)", "250": "Tetsuya Harada (jp)", "500": "Wayne Rainey (us)"}},
+{"id": "1993-04-spagna", "data": "1993-05-02", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"125": "Kazuto Sakata (jp)", "250": "Tetsuya Harada (jp)", "500": "Kevin Schwantz (us)"}},
+{"id": "1993-05-austria", "data": "1993-05-16", "nome": "GP d'Austria", "circuito": "Salzburgring", "paese": "at", "classi": {"125": "Takeshi Tsujimura (jp)", "250": "Doriano Romboni (it)", "500": "Kevin Schwantz (us)"}},
+{"id": "1993-06-germania", "data": "1993-06-13", "nome": "GP di Germania", "circuito": "Hockenheim", "paese": "de", "classi": {"125": "Dirk Raudies (de)", "250": "Doriano Romboni (it)", "500": "Daryl Beattie (au)"}},
+{"id": "1993-07-olanda", "data": "1993-06-26", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Dirk Raudies (de)", "250": "Loris Capirossi (it)", "500": "Kevin Schwantz (us)"}},
+{"id": "1993-08-europa", "data": "1993-07-04", "nome": "GP d'Europa", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"125": "Noboru Ueda (jp)", "250": "Max Biaggi (it)", "500": "Wayne Rainey (us)"}},
+{"id": "1993-09-san-marino", "data": "1993-07-18", "nome": "GP di San Marino", "circuito": "Mugello", "paese": "it", "classi": {"125": "Dirk Raudies (de)", "250": "Loris Capirossi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1993-10-gran-bretagna", "data": "1993-08-01", "nome": "GP di Gran Bretagna", "circuito": "Donington Park", "paese": "gb", "classi": {"125": "Dirk Raudies (de)", "250": "Jean-Philippe Ruggia (fr)", "500": "Luca Cadalora (it)"}},
+{"id": "1993-11-rep-ceca", "data": "1993-08-22", "nome": "GP della Repubblica Ceca", "circuito": "Brno", "paese": "cz", "classi": {"125": "Kazuto Sakata (jp)", "250": "Loris Reggiani (it)", "500": "Wayne Rainey (us)"}},
+{"id": "1993-12-italia", "data": "1993-09-05", "nome": "GP d'Italia", "circuito": "Misano", "paese": "it", "classi": {"125": "Dirk Raudies (de)", "250": "Jean-Philippe Ruggia (fr)", "500": "Luca Cadalora (it)"}},
+{"id": "1993-13-stati-uniti", "data": "1993-09-12", "nome": "GP degli Stati Uniti", "circuito": "Laguna Seca", "paese": "us", "classi": {"125": "Dirk Raudies (de)", "250": "Loris Capirossi (it)", "500": "John Kocinski (us)"}},
+{"id": "1993-14-fim", "data": "1993-09-26", "nome": "GP FIM", "circuito": "Jarama", "paese": "es", "classi": {"125": "Ralf Waldmann (de)", "250": "Tetsuya Harada (jp)", "500": "Alex Barros (br)"}}
+]}

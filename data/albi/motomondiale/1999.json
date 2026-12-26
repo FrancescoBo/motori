@@ -1,0 +1,19 @@
+{"anno": 1999, "fonte": {"url": "https://en.wikipedia.org/wiki/1999_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1999-01-malesia", "data": "1999-04-18", "nome": "GP della Malesia", "circuito": "Sepang", "paese": "my", "classi": {"125": "Masao Azuma (jp)", "250": "Loris Capirossi (it)", "500": "Kenny Roberts Jr. (us)"}},
+{"id": "1999-02-giappone", "data": "1999-04-25", "nome": "GP del Giappone", "circuito": "Motegi", "paese": "jp", "classi": {"125": "Masao Azuma (jp)", "250": "Shinya Nakano (jp)", "500": "Kenny Roberts Jr. (us)"}},
+{"id": "1999-03-spagna", "data": "1999-05-09", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"125": "Masao Azuma (jp)", "250": "Valentino Rossi (it)", "500": "Àlex Crivillé (es)"}},
+{"id": "1999-04-francia", "data": "1999-05-23", "nome": "GP di Francia", "circuito": "Paul Ricard", "paese": "fr", "classi": {"125": "Roberto Locatelli (it)", "250": "Tohru Ukawa (jp)", "500": "Àlex Crivillé (es)"}},
+{"id": "1999-05-italia", "data": "1999-06-06", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"125": "Roberto Locatelli (it)", "250": "Valentino Rossi (it)", "500": "Àlex Crivillé (es)"}},
+{"id": "1999-06-catalogna", "data": "1999-06-20", "nome": "GP di Catalogna", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"125": "Arnaud Vincent (fr)", "250": "Valentino Rossi (it)", "500": "Àlex Crivillé (es)"}},
+{"id": "1999-07-olanda", "data": "1999-06-26", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Masao Azuma (jp)", "250": "Loris Capirossi (it)", "500": "Tadayuki Okada (jp)"}},
+{"id": "1999-08-gran-bretagna", "data": "1999-07-04", "nome": "GP di Gran Bretagna", "circuito": "Donington Park", "paese": "gb", "classi": {"125": "Masao Azuma (jp)", "250": "Valentino Rossi (it)", "500": "Àlex Crivillé (es)"}},
+{"id": "1999-09-germania", "data": "1999-07-18", "nome": "GP di Germania", "circuito": "Sachsenring", "paese": "de", "classi": {"125": "Marco Melandri (it)", "250": "Valentino Rossi (it)", "500": "Kenny Roberts Jr. (us)"}},
+{"id": "1999-10-rep-ceca", "data": "1999-08-22", "nome": "GP della Repubblica Ceca", "circuito": "Brno", "paese": "cz", "classi": {"125": "Marco Melandri (it)", "250": "Valentino Rossi (it)", "500": "Tadayuki Okada (jp)"}},
+{"id": "1999-11-imola", "data": "1999-09-05", "nome": "GP Città di Imola", "circuito": "Imola", "paese": "it", "classi": {"125": "Marco Melandri (it)", "250": "Loris Capirossi (it)", "500": "Àlex Crivillé (es)"}},
+{"id": "1999-12-valencia", "data": "1999-09-19", "nome": "GP della Comunità Valenciana", "circuito": "Valencia", "paese": "es", "classi": {"125": "Gianluigi Scalvini (it)", "250": "Tohru Ukawa (jp)", "500": "Régis Laconi (fr)"}},
+{"id": "1999-13-australia", "data": "1999-10-03", "nome": "GP d'Australia", "circuito": "Phillip Island", "paese": "au", "classi": {"125": "Marco Melandri (it)", "250": "Valentino Rossi (it)", "500": "Tadayuki Okada (jp)"}},
+{"id": "1999-14-sudafrica", "data": "1999-10-10", "nome": "GP del Sudafrica", "circuito": "Welkom", "paese": "za", "classi": {"125": "Gianluigi Scalvini (it)", "250": "Valentino Rossi (it)", "500": "Max Biaggi (it)"}},
+{"id": "1999-15-rio", "data": "1999-10-24", "nome": "GP di Rio de Janeiro", "circuito": "Rio de Janeiro (Jacarepaguá)", "paese": "br", "classi": {"125": "Noboru Ueda (jp)", "250": "Valentino Rossi (it)", "500": "Norick Abe (jp)"}},
+{"id": "1999-16-argentina", "data": "1999-10-31", "nome": "GP d'Argentina", "circuito": "Buenos Aires", "paese": "ar", "classi": {"125": "Marco Melandri (it)", "250": "Olivier Jacque (fr)", "500": "Kenny Roberts Jr. (us)"}}
+]}

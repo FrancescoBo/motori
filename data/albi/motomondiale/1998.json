@@ -1,0 +1,17 @@
+{"anno": 1998, "fonte": {"url": "https://en.wikipedia.org/wiki/1998_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1998-01-giappone", "data": "1998-04-05", "nome": "GP del Giappone", "circuito": "Suzuka", "paese": "jp", "classi": {"125": "Kazuto Sakata (jp)", "250": "Daijiro Kato (jp)", "500": "Max Biaggi (it)"}},
+{"id": "1998-02-malesia", "data": "1998-04-19", "nome": "GP della Malesia", "circuito": "Johor", "paese": "my", "classi": {"125": "Noboru Ueda (jp)", "250": "Tetsuya Harada (jp)", "500": "Mick Doohan (au)"}},
+{"id": "1998-03-spagna", "data": "1998-05-03", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"125": "Kazuto Sakata (jp)", "250": "Loris Capirossi (it)", "500": "Àlex Crivillé (es)"}},
+{"id": "1998-04-italia", "data": "1998-05-17", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"125": "Tomomi Manako (jp)", "250": "Marcellino Lucchi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1998-05-francia", "data": "1998-05-31", "nome": "GP di Francia", "circuito": "Paul Ricard", "paese": "fr", "classi": {"125": "Kazuto Sakata (jp)", "250": "Tetsuya Harada (jp)", "500": "Àlex Crivillé (es)"}},
+{"id": "1998-06-madrid", "data": "1998-06-14", "nome": "GP di Madrid", "circuito": "Jarama", "paese": "es", "classi": {"125": "Lucio Cecchinello (it)", "250": "Tetsuya Harada (jp)", "500": "Carlos Checa (es)"}},
+{"id": "1998-07-olanda", "data": "1998-06-27", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Marco Melandri (it)", "250": "Valentino Rossi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1998-08-gran-bretagna", "data": "1998-07-05", "nome": "GP di Gran Bretagna", "circuito": "Donington Park", "paese": "gb", "classi": {"125": "Kazuto Sakata (jp)", "250": "Loris Capirossi (it)", "500": "Simon Crafar (nz)"}},
+{"id": "1998-09-germania", "data": "1998-07-19", "nome": "GP di Germania", "circuito": "Sachsenring", "paese": "de", "classi": {"125": "Tomomi Manako (jp)", "250": "Tetsuya Harada (jp)", "500": "Mick Doohan (au)"}},
+{"id": "1998-10-rep-ceca", "data": "1998-08-23", "nome": "GP della Repubblica Ceca", "circuito": "Brno", "paese": "cz", "classi": {"125": "Marco Melandri (it)", "250": "Tetsuya Harada (jp)", "500": "Max Biaggi (it)"}},
+{"id": "1998-11-imola", "data": "1998-09-06", "nome": "GP Città di Imola", "circuito": "Imola", "paese": "it", "classi": {"125": "Tomomi Manako (jp)", "250": "Valentino Rossi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1998-12-catalogna", "data": "1998-09-20", "nome": "GP di Catalogna", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"125": "Tomomi Manako (jp)", "250": "Valentino Rossi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1998-13-australia", "data": "1998-10-04", "nome": "GP d'Australia", "circuito": "Phillip Island", "paese": "au", "classi": {"125": "Masao Azuma (jp)", "250": "Valentino Rossi (it)", "500": "Mick Doohan (au)"}},
+{"id": "1998-14-argentina", "data": "1998-10-25", "nome": "GP d'Argentina", "circuito": "Buenos Aires", "paese": "ar", "classi": {"125": "Tomomi Manako (jp)", "250": "Valentino Rossi (it)", "500": "Mick Doohan (au)"}}
+]}
