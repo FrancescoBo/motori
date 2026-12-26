@@ -16,5 +16,6 @@
 {"id": "mv-agusta", "nome": "MV Agusta", "nazione": "it"},
 {"id": "firestone", "nome": "Firestone", "nazione": "us"},
 {"id": "mitsubishi", "nome": "Mitsubishi", "nazione": "jp"},
-{"id": "rondeau", "nome": "Rondeau", "nazione": "fr"}
+{"id": "rondeau", "nome": "Rondeau", "nazione": "fr"},
+{"id": "piaggio", "nome": "Piaggio", "nazione": "it"}
 ]

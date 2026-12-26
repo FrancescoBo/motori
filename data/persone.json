@@ -67,5 +67,16 @@
 {"id": "joginder-singh", "nome": "Joginder", "cognome": "Singh", "nazione": "ke", "nascita": "1932-02-09", "morte": "2013-10-20"},
 {"id": "henry-ford-ii", "nome": "Henry", "cognome": "Ford II", "nazione": "us"},
 {"id": "danica-patrick", "nome": "Danica", "cognome": "Patrick", "nazione": "us", "nascita": "1982-03-25"},
-{"id": "gian-battista-guidotti", "nome": "Gian Battista", "cognome": "Guidotti", "nazione": "it"}
+{"id": "gian-battista-guidotti", "nome": "Gian Battista", "cognome": "Guidotti", "nazione": "it"},
+{"id": "raymond-sommer", "nome": "Raymond", "cognome": "Sommer", "nazione": "fr"},
+{"id": "corradino-d-ascanio", "nome": "Corradino", "cognome": "D'Ascanio", "nazione": "it"},
+{"id": "enrico-piaggio", "nome": "Enrico", "cognome": "Piaggio", "nazione": "it"},
+{"id": "paul-smart", "nome": "Paul", "cognome": "Smart", "nazione": "gb"},
+{"id": "bruno-spaggiari", "nome": "Bruno", "cognome": "Spaggiari", "nazione": "it"},
+{"id": "antonio-pucci", "nome": "Antonio", "cognome": "Pucci", "nazione": "it"},
+{"id": "colin-davis", "nome": "Colin", "cognome": "Davis", "nazione": "gb"},
+{"id": "ferruccio-lamborghini", "nome": "Ferruccio", "cognome": "Lamborghini", "nazione": "it", "nascita": "1916-04-28", "morte": "1993-02-20"},
+{"id": "john-parry-thomas", "nome": "John Godfrey", "cognome": "Parry-Thomas", "nazione": "gb"},
+{"id": "camille-jenatzy", "nome": "Camille", "cognome": "Jenatzy", "nazione": "be"},
+{"id": "phil-read", "nome": "Phil", "cognome": "Read", "nazione": "gb"}
 ]
