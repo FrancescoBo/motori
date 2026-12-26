@@ -112,3 +112,13 @@ Controlli indipendenti (date su racingsportscars): 1975, 1978, 1995, 1998, 2020.
 Vincitori, vetture e date: [Wikipedia inglese](https://en.wikipedia.org/wiki/24_Hours_of_Daytona). Comprese le edizioni brevi 1962-1965 e 1972. Date confrontate con [racingsportscars.com](https://www.racingsportscars.com/track/archive/Daytona.html): 1969, 1970, 1971, 1973, 1975, 1976. Nessuna data mancante.
 
 - 1973: Wikipedia dà 2-3 febbraio, racingsportscars l'arrivo il 4; usato il 4.
+
+## 1000 km di Monza (43 edizioni, 1965-2026)
+
+Vincitori e vetture: [Wikipedia inglese](https://en.wikipedia.org/wiki/1000_km_of_Monza); 2026 da [Motorsport Week](https://www.motorsportweek.com/2026/11/08/wec-6-hours-of-monza-hypercar-results/). Date: [racingsportscars.com](https://www.racingsportscars.com/track/archive/Monza.html) e pagine del Mondiale Sportprototipi di Wikipedia.
+
+Sono incluse le edizioni dal 1965, anche quelle più corte e le 6 Ore del Mondiale Endurance (con nota). Escluse le gare 1949-1964 (Coppa Intereuropa, GT e le 1000 km Supercortemaggiore del 1954-1956): se la serie va fatta partire prima, vanno aggiunte.
+
+Controlli indipendenti: 1973, 1974, 1975, 1978, 1979 (racingsportscars e Motor Sport). Nessuna data mancante. Il 25 aprile spiega molte date non di domenica.
+
+- La tabella di Wikipedia non riporta ancora la 6 Ore dell'8 novembre 2026: aggiunta da fonte di stampa.
