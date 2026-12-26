@@ -1,6 +1,6 @@
 {"anno": 1949, "fonte": {"url": "https://en.wikipedia.org/wiki/1949_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
 "gare": [
-{"id": "1949-01-tt", "data": "1949-06-17", "nome": "Tourist Trophy", "circuito": "Isola di Man", "paese": "gb", "classi": {"250": "Manliff Barrington (ie)", "350": "Freddie Frith (gb)", "500": "Harold Daniell (gb)"}, "nota": "Al TT le classi corrono in giorni diversi: la data è quella riportata per il GP e vale solo per una parte delle gare, da verificare prima dell'uso."},
+{"id": "1949-01-tt", "data": "1949-06-17", "nome": "Tourist Trophy", "circuito": "Isola di Man", "paese": "gb", "classi": {"250": "Manliffe Barrington (ie)", "350": "Freddie Frith (gb)", "500": "Harold Daniell (gb)"}, "nota": "Al TT le classi corrono in giorni diversi: la data è quella riportata per il GP e vale solo per una parte delle gare, da verificare prima dell'uso."},
 {"id": "1949-02-svizzera", "data": "1949-07-03", "nome": "GP di Svizzera", "circuito": "Bremgarten", "paese": "ch", "classi": {"125": "Nello Pagani (it)", "250": "Bruno Ruffo (it)", "350": "Freddie Frith (gb)", "500": "Leslie Graham (gb)"}},
 {"id": "1949-03-olanda", "data": "1949-07-09", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Nello Pagani (it)", "350": "Freddie Frith (gb)", "500": "Nello Pagani (it)"}},
 {"id": "1949-04-belgio", "data": "1949-07-17", "nome": "GP del Belgio", "circuito": "Spa-Francorchamps", "paese": "be", "classi": {"350": "Freddie Frith (gb)", "500": "Bill Doran (gb)"}},
