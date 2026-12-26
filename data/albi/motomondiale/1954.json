@@ -1,0 +1,12 @@
+{"anno": 1954, "fonte": {"url": "https://en.wikipedia.org/wiki/1954_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1954-01-francia", "data": "1954-05-30", "nome": "GP di Francia", "circuito": "Reims", "paese": "fr", "classi": {"250": "Werner Haas (de)", "350": "Pierre Monneret (fr)", "500": "Pierre Monneret (fr)"}},
+{"id": "1954-02-tt", "data": "1954-06-18", "nome": "Tourist Trophy", "circuito": "Isola di Man", "paese": "gb", "classi": {"125": "Rupert Hollaus (at)", "250": "Werner Haas (de)", "350": "Rod Coleman (nz)", "500": "Ray Amm (zw)"}, "nota": "Al TT le classi corrono in giorni diversi: la data vale solo per una parte delle gare, da verificare prima dell'uso."},
+{"id": "1954-03-ulster", "data": "1954-06-26", "nome": "GP dell'Ulster", "circuito": "Dundrod", "paese": "gb", "classi": {"125": "Rupert Hollaus (at)", "250": "Werner Haas (de)", "350": "Ray Amm (zw)"}, "nota": "La gara della 500, vinta da Ray Amm, fu fermata per il maltempo ed esclusa dal Mondiale."},
+{"id": "1954-04-belgio", "data": "1954-07-04", "nome": "GP del Belgio", "circuito": "Spa-Francorchamps", "paese": "be", "classi": {"350": "Ken Kavanagh (au)", "500": "Geoff Duke (gb)"}},
+{"id": "1954-05-olanda", "data": "1954-07-10", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Rupert Hollaus (at)", "250": "Werner Haas (de)", "350": "Fergus Anderson (gb)", "500": "Geoff Duke (gb)"}},
+{"id": "1954-06-germania", "data": "1954-07-25", "nome": "GP di Germania", "circuito": "Solitude", "paese": "de", "classi": {"125": "Rupert Hollaus (at)", "250": "Werner Haas (de)", "350": "Ray Amm (zw)", "500": "Geoff Duke (gb)"}},
+{"id": "1954-07-svizzera", "data": "1954-08-22", "nome": "GP di Svizzera", "circuito": "Bremgarten", "paese": "ch", "classi": {"250": "Rupert Hollaus (at)", "350": "Fergus Anderson (gb)", "500": "Geoff Duke (gb)"}},
+{"id": "1954-08-nazioni", "data": "1954-09-12", "nome": "GP delle Nazioni", "circuito": "Monza", "paese": "it", "classi": {"125": "Guido Sala (it)", "250": "Arthur Wheeler (gb)", "350": "Fergus Anderson (gb)", "500": "Geoff Duke (gb)"}},
+{"id": "1954-09-spagna", "data": "1954-10-03", "nome": "GP di Spagna", "circuito": "Montjuïc", "paese": "es", "classi": {"125": "Tarquinio Provini (it)", "350": "Fergus Anderson (gb)", "500": "Dickie Dale (gb)"}}
+]}

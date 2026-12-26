@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motori · Archivio dei fatti</title>
+<style>
+@font-face{font-family:'Roboto Condensed';font-weight:400;font-display:swap;src:url(assets/fonts/roboto-condensed-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Roboto Condensed';font-weight:700;font-display:swap;src:url(assets/fonts/roboto-condensed-latin-700-normal.woff2) format('woff2')}
+:root{
+  --bg:#e9e8e4; --surface:#fff; --surface2:#f1f0ec; --text:#1b1d21; --text2:#5d626b; --line:#d8d6cf; --hover:#f6f1ec;
+  --asfalto:#1b1d21; --rosso:#b3131f; --rosso-testo:#a5111c; --on:#1b1d21; --on-text:#fff;
+  --h0:#f1f0ec; --h1:#f0cfc9; --h2:#d97a72; --h3:#a5111c; --h3-text:#fff; --h2-text:#1b1d21;
+  --F1:#b3131f; --Moto:#1f5fa8; --Rally:#9a5b00; --Endurance:#14755a; --Storiche:#74522f; --America:#6245a8; --Industria:#4f5966;
+  --ok:#1b7a35; --avv-bg:#fff3d1; --avv-line:#e2c66e; --avv-text:#584300; color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --bg:#121317; --surface:#1c1e23; --surface2:#26292f; --text:#eeede9; --text2:#a3a7af; --line:#33363d; --hover:#272a30;
+  --asfalto:#0b0c0e; --rosso:#e04a4f; --rosso-testo:#ff8a86; --on:#eeede9; --on-text:#1b1d21;
+  --h0:#26292f; --h1:#54302f; --h2:#a03a3c; --h3:#f07a74; --h3-text:#1b1d21; --h2-text:#fff;
+  --F1:#ff8a86; --Moto:#7fb0ec; --Rally:#e8ac52; --Endurance:#5fc9a6; --Storiche:#cfa679; --America:#b3a0f0; --Industria:#aab4c1;
+  --ok:#63c47d; --avv-bg:#352c12; --avv-line:#66561f; --avv-text:#efdc9c; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16.5px/1.45 "Roboto Condensed","Arial Narrow",system-ui,sans-serif}
+header{background:var(--asfalto);color:#fff}
+header::after{content:"";display:block;height:8px;background:repeating-conic-gradient(#fff 0 25%,#1b1d21 0 50%) 0 0/8px 8px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:16px}
+h1{margin:0;font-size:26px;line-height:1.1;letter-spacing:.2px}
+.sub{color:#c4c6ca;font-size:14.5px;margin-top:3px}
+button,select,input{font:inherit;color:inherit}
+.btn{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:6px 12px;cursor:pointer;color:var(--text)}
+.btn:hover{background:var(--hover)}
+.btn[aria-pressed="true"]{background:var(--on);color:var(--on-text);border-color:var(--on)}
+header .btn{background:transparent;color:#fff;border-color:#5d626b;font-size:14px;white-space:nowrap}
+header .btn:hover{background:#33363d}
+:focus-visible{outline:3px solid var(--Moto);outline-offset:2px}
+nav{display:flex;gap:2px;overflow-x:auto;border-bottom:1px solid var(--line);margin:14px 0 18px}
+nav button{border:0;background:none;padding:10px 15px;color:var(--text2);cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap}
+nav button:hover{color:var(--text)}
+nav button[aria-selected="true"]{color:var(--text);border-bottom-color:var(--rosso);font-weight:700}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;min-width:0}
+.card+.card{margin-top:16px}
+h2{margin:0 0 4px;font-size:18px}
+.nota{color:var(--text2);font-size:14.5px;margin:0 0 12px;max-width:80ch}
+.row{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.due{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,3fr);gap:18px;align-items:start}
+@media(max-width:900px){.due{grid-template-columns:minmax(0,1fr)}}
+.giorno{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:16px}
+.giorno .d{font-size:38px;font-weight:700;line-height:1;min-width:230px}
+.giorno .frec{font-size:20px;line-height:1;padding:8px 13px}
+.giorno .tot{color:var(--text2);margin-left:auto}
+.fatto{display:grid;grid-template-columns:74px minmax(0,1fr);gap:0 16px;padding:15px 0;border-top:1px solid var(--line)}
+.fatto:first-child{border-top:0;padding-top:0}.fatto:last-child{padding-bottom:0}
+.fatto .a{font-size:27px;font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}
+.fatto .af{color:var(--text2);font-size:13.5px}
+.fatto h3{margin:0;font-size:20px;line-height:1.2}
+.fatto p{margin:5px 0 8px;max-width:68ch}
+.f1 .a{font-size:20px;color:var(--text2)}.f1 h3{font-size:17px;font-weight:400}
+.tag{display:inline-flex;align-items:center;gap:5px;font-size:13.5px;color:var(--text2);white-space:nowrap}
+.amb{font-weight:700}
+.tags{display:flex;flex-wrap:wrap;gap:3px 14px;align-items:center}
+.pt{display:inline-flex;gap:3px}.pt i{width:8px;height:8px;border-radius:50%;border:1.5px solid var(--text2)}.pt i.p{background:var(--rosso);border-color:var(--rosso)}
+.flag{width:19px;height:14px;border-radius:2px;vertical-align:-2px;box-shadow:0 0 0 1px rgba(0,0,0,.16);margin-right:5px;object-fit:cover}
+.avv{background:var(--avv-bg);border:1px solid var(--avv-line);color:var(--avv-text);border-radius:6px;padding:6px 10px;font-size:14.5px;margin:4px 0 8px}
+a{color:var(--rosso-testo);text-underline-offset:3px}
+.ln{background:none;border:0;padding:0;cursor:pointer;color:var(--rosso-testo);text-decoration:underline;text-underline-offset:3px}
+td .bar{margin-top:7px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:7px 9px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--text2);font-size:14px;font-weight:400;white-space:nowrap}
+.n{text-align:right}.tw{overflow-x:auto}
+tr.clk{cursor:pointer}tr.clk:hover td{background:var(--hover)}
+tr.det td{background:var(--surface2)}
+.mt{display:grid;grid-template-columns:34px repeat(31,minmax(0,1fr));gap:3px;font-size:12.5px}
+.mt .m{align-self:center;color:var(--text2);font-size:14px}
+.mt button{border:0;border-radius:3px;aspect-ratio:1;min-width:0;padding:0;cursor:pointer;background:var(--h0);color:var(--text2);font-size:12.5px;line-height:1}
+.mt button:hover{outline:2px solid var(--text)}
+.mt .v1{background:var(--h1);color:var(--text)}.mt .v2{background:var(--h2);color:var(--h2-text)}.mt .v3{background:var(--h3);color:var(--h3-text)}
+@media(max-width:700px){.mt{gap:2px;grid-template-columns:27px repeat(31,minmax(0,1fr))}.mt button{font-size:0;border-radius:2px;aspect-ratio:auto;height:26px}.mt .m{font-size:12.5px}.giorno .d{font-size:31px;min-width:0}.giorno .tot{margin-left:0;width:100%}.fatto{grid-template-columns:56px minmax(0,1fr);gap:0 12px}.fatto .a{font-size:22px}.wrap{padding-left:14px;padding-right:14px}}
+.leg{display:flex;flex-wrap:wrap;gap:4px 16px;color:var(--text2);font-size:14px;margin:12px 0 0}
+.leg i{display:inline-block;width:13px;height:13px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+select,input[type=search]{padding:6px 9px;border:1px solid var(--line);border-radius:6px;background:var(--surface);max-width:100%}
+input[type=search]{flex:1 1 220px}
+label{display:inline-flex;gap:6px;align-items:center}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:14px;margin-bottom:16px}
+.kpi .v{font-size:31px;font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}.kpi .l{color:var(--text2);font-size:14.5px}
+.kpi .card+.card{margin-top:0}
+.gg{display:flex;flex-wrap:wrap;gap:6px}.gg .btn{padding:3px 9px;font-size:14.5px}
+.bar{display:block;height:9px;border-radius:2px;background:var(--rosso)}
+.vuoto{color:var(--text2);padding:14px 0;margin:0}
+#tip{position:fixed;z-index:9;pointer-events:none;background:var(--on);color:var(--on-text);border-radius:6px;padding:6px 10px;font-size:14.5px;max-width:300px}
+footer{color:var(--text2);font-size:14px;padding:26px 0 40px;max-width:90ch}
+</style>
+</head>
+<body>
+<header><div class="wrap hd"><div><h1>Motori, archivio dei fatti</h1><div class="sub" id="sub"></div></div>
+<button class="btn" id="tema" type="button">Tema chiaro/scuro</button></div></header>
+<div class="wrap">
+<nav role="tablist" id="nav"></nav>
+<main id="main"></main>
+<footer>Sito non ufficiale, senza legami con le società della Formula 1, la FIA o le squadre. Dati di Formula 1: <a href="https://github.com/f1db/f1db">F1DB</a>, licenza CC BY 4.0, con nomi tradotti e testi rielaborati. I fatti candidati non sono ancora stati verificati.</footer>
+</div>
+<div id="tip" hidden></div>
+<script src="data/motori-data.js"></script>
+<script>
+const D=window.MOTORI,$=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const MESI=['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'],GM=[31,29,31,30,31,30,31,31,30,31,30,31];
+const AMB=['F1','Moto','Rally','Endurance','Corse storiche','America','Industria'],p2=n=>String(n).padStart(2,'0');
+const oggi=(()=>{const d=new Date();return p2(d.getMonth()+1)+'-'+p2(d.getDate())})(),ANNO=new Date().getFullYear();
+const F=D.fatti.filter(f=>f.stato!=='Scartato').map(f=>({...f,g:f.data.slice(5),a:+f.data.slice(0,4),it:f.italiano||[]}));
+const PUB=new Map((D.pubblicati||[]).map(p=>[p.id,p]));
+const perG={};for(const f of F)(perG[f.g]??=[]).push(f);
+for(const k in perG)perG[k].sort((x,y)=>y.forza-x.forza||(y.stato==='Verificato')-(x.stato==='Verificato')||y.it.length-x.it.length||y.peso-x.peso||x.a-y.a);
+const gpG={};for(const g of D.gp)(gpG[g[1].slice(5)]??=[]).push(g);
+const natG={},morG={};for(const[i,p]of Object.entries(D.persone)){if(p[3])(natG[p[3].slice(5)]??=[]).push([+p[3].slice(0,4),i]);if(p[4])(morG[p[4].slice(5)]??=[]).push([+p[4].slice(0,4),i])}
+const flag=c=>c?`<img class="flag" src="assets/flags/${esc(c)}.svg" alt="${esc(D.paesi[c]||c)}" title="${esc(D.paesi[c]||c)}" loading="lazy">`:'';
+const nomeP=i=>{const p=D.persone[i];return p?`${flag(p[2])}${esc(p[0])} <b>${esc(p[1])}</b>`:D.squadre[i]?`${flag(D.squadre[i][1])}${esc(D.squadre[i][0])}`:esc(i)};
+const gl=k=>`${+k.slice(3)} ${MESI[+k.slice(0,2)-1]}`,col=a=>`var(--${a==='Corse storiche'?'Storiche':a})`;
+const FZ=['','Riserva','Post breve','Carosello'];
+const punti=n=>`<span class="tag" title="Forza ${n} su 3"><span class="pt">${[1,2,3].map(i=>`<i class="${i<=n?'p':''}"></i>`).join('')}</span>${FZ[n]}</span>`;
+const S={cal:'tutti',solo:false,f:{q:'',amb:'',tipo:'',dec:'',stato:'',ori:'',forza:'2',it:false,mese:'',ord:'giorno'},lim:100,ap:new Set()};
+function piu(k,n){let m=+k.slice(0,2),d=+k.slice(3)+n;if(d<1){m=m===1?12:m-1;d=GM[m-1]}else if(d>GM[m-1]){d=1;m=m===12?1:m+1}return p2(m)+'-'+p2(d)}
+const tutti=[];for(let m=1;m<=12;m++)for(let d=1;d<=GM[m-1];d++)tutti.push(p2(m)+'-'+p2(d));
+function fonti(f){return (f.fonti||[]).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.nome||s.url)}</a>`).join(', ')}
+function tags(f){const st=f.stato==='Verificato'?`<span class="tag" style="color:var(--ok)"><b>Verificato</b></span>`:`<span class="tag">${esc(f.stato)}</span>`;
+ return `<div class="tags">${punti(f.forza)}<span class="tag amb" style="color:${col(f.ambito)}">${esc(f.ambito)}${f.classe?' '+esc(f.classe):''}</span><span class="tag">${esc(f.tipo)}</span>${f.it.length?`<span class="tag">${flag('it')}${esc(f.it.join(', '))}</span>`:''}${st}${PUB.has(f.id)?`<span class="tag"><b>Uscito il ${esc(PUB.get(f.id).uscita)}</b></span>`:''}</div>`}
+function corpo(f){return `<p>${esc(f.cosa)}</p>${f.avviso?`<div class="avv">${esc(f.avviso)}</div>`:''}${f.note?`<div class="avv">${esc(f.note)}</div>`:''}<div class="tags" style="margin-bottom:6px">${(f.protagonisti||[]).map(i=>`<span class="tag" style="color:var(--text)">${nomeP(i)}</span>`).join('')}</div>`}
+function scheda(f){const n=ANNO-f.a;return `<article class="fatto f${f.forza}"><div><div class="a">${f.a}</div><div class="af">${n>0?n+(n>1?' anni fa':' anno fa'):'quest’anno'}</div></div><div><h3>${esc(f.titolo)}</h3>${corpo(f)}${tags(f)}<div class="tag" style="margin-top:4px">Fonti: ${fonti(f)}</div></div></article>`}
+function vOggi(k){const xs=(perG[k]||[]).filter(f=>!S.solo||f.it.length),forti=xs.filter(f=>f.forza>1),ris=xs.filter(f=>f.forza<2),gs=gpG[k]||[];
+ const ps=(o,v)=>(o[k]||[]).sort((a,b)=>a[0]-b[0]).map(([a,i])=>`<tr><td class="n">${a}</td><td>${nomeP(i)}</td></tr>`).join('');
+ const n=ps(natG),m=ps(morG);
+ return `<div class="giorno"><button class="btn frec" data-g="${piu(k,-1)}" aria-label="Giorno precedente">‹</button><div class="d">${gl(k)}</div><button class="btn frec" data-g="${piu(k,1)}" aria-label="Giorno successivo">›</button>
+ <button class="btn" data-g="${oggi}">Oggi</button><select id="gm" aria-label="Mese">${MESI.map((x,i)=>`<option value="${p2(i+1)}" ${k.slice(0,2)===p2(i+1)?'selected':''}>${x}</option>`).join('')}</select><select id="gd" aria-label="Giorno">${Array.from({length:GM[+k.slice(0,2)-1]},(_,i)=>`<option value="${p2(i+1)}" ${k.slice(3)===p2(i+1)?'selected':''}>${i+1}</option>`).join('')}</select>
+ <label><input type="checkbox" id="solo" ${S.solo?'checked':''}>Solo occhio italiano</label><span class="tot">${forti.length} ${forti.length===1?'fatto forte':'fatti forti'}, ${ris.length} di riserva</span></div>
+ <div class="due"><div><section class="card">${forti.length?forti.map(scheda).join(''):`<p class="vuoto">Nessun fatto forte per questo giorno. ${ris.length?'Restano quelli di riserva qui sotto.':'È uno dei giorni da coprire con la raccolta.'}</p>`}</section>
+ ${ris.length?`<section class="card"><h2>Di riserva</h2>${ris.map(scheda).join('')}</section>`:''}</div>
+ <aside><section class="card"><h2>Gran Premi di Formula 1</h2>${gs.length?`<div class="tw"><table><thead><tr><th class="n">Anno</th><th>Gara</th><th>Vincitore</th></tr></thead><tbody>${gs.map(g=>`<tr><td class="n">${g[1].slice(0,4)}</td><td>${flag(g[4])}${esc(g[2])}</td><td>${g[5].filter(p=>p[0]===1).map(p=>nomeP(p[1])).join('<br>')}<br><span class="tag">${esc(D.squadre[g[5][0][2]][0])}</span></td></tr>`).join('')}</tbody></table></div>`:'<p class="vuoto">Nessun GP in questa data.</p>'}</section>
+ ${n?`<section class="card"><h2>Nati oggi</h2><table><tbody>${n}</tbody></table></section>`:''}${m?`<section class="card"><h2>Scomparsi oggi</h2><table><tbody>${m}</tbody></table></section>`:''}</aside></div>`}
+const MODI={tutti:['Tutti i fatti',f=>true],italia:['Occhio italiano',f=>f.it.length],nof1:['Senza Formula 1',f=>f.ambito!=='F1'],ver:['Solo verificati',f=>f.stato==='Verificato']};
+const max=(k,t)=>Math.max(0,...(perG[k]||[]).filter(t).map(f=>f.forza));
+function vCal(){const t=MODI[S.cal][1];let c='';for(let m=1;m<=12;m++){c+=`<span class="m">${MESI[m-1].slice(0,3)}</span>`;for(let d=1;d<=31;d++){if(d>GM[m-1]){c+='<span></span>';continue}const k=p2(m)+'-'+p2(d),v=max(k,t);c+=`<button class="v${v}" data-g="${k}" data-t="1" aria-label="${gl(k)}: ${v?FZ[v]:'scoperto'}">${d}</button>`}}
+ const r=MESI.map((x,i)=>{const ks=tutti.filter(k=>+k.slice(0,2)===i+1),fs=ks.flatMap(k=>perG[k]||[]);return[x,ks.length,ks.filter(k=>max(k,()=>1)===3).length,ks.filter(k=>max(k,()=>1)>1).length,ks.filter(k=>max(k,f=>f.it.length)>1).length,ks.filter(k=>max(k,()=>1)<2).length,fs.filter(f=>f.stato==='Verificato').length]});
+ return `<section class="card"><h2>Copertura dell’anno</h2><p class="nota">Ogni casella mostra il fatto più forte del giorno. Un clic apre il giorno.</p><div class="row" style="margin-bottom:14px">${Object.entries(MODI).map(([k,v])=>`<button class="btn" data-cal="${k}" aria-pressed="${S.cal===k}">${v[0]}</button>`).join('')}</div>
+ <div class="mt">${c}</div><div class="leg"><span><i style="background:var(--h3)"></i>Da carosello</span><span><i style="background:var(--h2)"></i>Da post breve</span><span><i style="background:var(--h1)"></i>Solo riserva</span><span><i style="background:var(--h0);box-shadow:0 0 0 1px var(--line)"></i>Scoperto</span></div></section>
+ <section class="card"><h2>Mese per mese</h2><div class="tw"><table><thead><tr><th>Mese</th><th class="n">Giorni</th><th class="n">Con un carosello</th><th class="n">Con un fatto forte</th><th class="n">Di cui italiani</th><th class="n">Da coprire</th><th class="n">Fatti verificati</th></tr></thead><tbody>${r.map(x=>`<tr>${x.map((y,i)=>`<td class="${i?'n':''}">${y}</td>`).join('')}</tr>`).join('')}<tr>${['<b>Totale</b>',...[1,2,3,4,5,6].map(i=>`<b>${r.reduce((s,x)=>s+x[i],0)}</b>`)].map((y,i)=>`<td class="${i?'n':''}">${y}</td>`).join('')}</tr></tbody></table></div></section>`}
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+for(const f of F)f.t=norm([f.titolo,f.cosa,f.a,...(f.protagonisti||[]).map(i=>(D.persone[i]||[]).slice(0,2).join(' ')||(D.squadre[i]||[])[0]||i)].join(' '));
+function lista(){const o=S.f,q=norm(o.q).split(/\s+/).filter(Boolean);const r=F.filter(f=>q.every(w=>f.t.includes(w))&&(!o.amb||f.ambito===o.amb)&&(!o.tipo||f.tipo===o.tipo)&&(!o.dec||Math.floor(f.a/10)*10==o.dec)&&(!o.stato||f.stato===o.stato)&&(!o.ori||(o.ori==='x'?f.origine!=='Script':f.origine==='Script'))&&f.forza>=+o.forza&&(!o.it||f.it.length)&&(!o.mese||f.g.startsWith(o.mese)));
+ const c={giorno:(a,b)=>a.g<b.g?-1:a.g>b.g?1:a.a-b.a,anno:(a,b)=>a.data<b.data?-1:1,forza:(a,b)=>b.forza-a.forza||b.peso-a.peso}[o.ord];return r.sort(c)}
+function righe(){const r=lista();return `<p class="nota" style="margin-top:12px">${r.length} fatti</p><div class="tw"><table><thead><tr><th>Data</th><th>Fatto</th><th>Ambito</th><th>Tipo</th><th>Forza</th><th>Stato</th></tr></thead><tbody>${r.slice(0,S.lim).map(f=>`<tr class="clk" data-id="${esc(f.id)}"><td style="white-space:nowrap">${gl(f.g)} <b>${f.a}</b></td><td><button class="ln" style="color:inherit;text-align:left;text-decoration:none" aria-expanded="${S.ap.has(f.id)}">${f.it.length?flag('it'):''}${esc(f.titolo)}</button></td><td class="amb" style="color:${col(f.ambito)}">${esc(f.ambito)}</td><td>${esc(f.tipo)}</td><td>${punti(f.forza)}</td><td>${esc(f.stato)}</td></tr>${S.ap.has(f.id)?`<tr class="det"><td></td><td colspan="5">${corpo(f)}<span class="tag">Fonti: ${fonti(f)}</span> &nbsp; <button class="ln" data-g="${f.g}">Apri il ${gl(f.g)}</button><br><span class="tag">${esc(f.id)}</span></td></tr>`:''}`).join('')}</tbody></table></div>${r.length>S.lim?`<p><button class="btn" id="altri">Mostra altri ${Math.min(100,r.length-S.lim)}</button></p>`:''}`}
+function vFatti(){const o=S.f,sel=(k,v,l)=>`<select data-f="${k}" aria-label="${l}"><option value="">${l}</option>${v.map(x=>Array.isArray(x)?x:[x,x]).map(([a,b])=>`<option value="${a}" ${String(o[k])===String(a)?'selected':''}>${b}</option>`).join('')}</select>`;
+ const dec=[...new Set(F.map(f=>Math.floor(f.a/10)*10))].sort((a,b)=>a-b),un=k=>[...new Set(F.map(f=>f[k]))].sort();
+ return `<section class="card"><div class="row"><input type="search" data-f="q" placeholder="Cerca pilota, squadra, gara, anno" value="${esc(o.q)}" aria-label="Cerca">${sel('mese',MESI.map((m,i)=>[p2(i+1),m]),'Tutti i mesi')}${sel('amb',AMB.filter(a=>F.some(f=>f.ambito===a)),'Tutti gli ambiti')}${sel('tipo',un('tipo'),'Tutti i tipi')}${sel('dec',dec.map(d=>[d,'Anni '+d]),'Tutti i decenni')}${sel('stato',un('stato'),'Tutti gli stati')}${sel('ori',[['x','Raccolti'],['s','Automatici']],'Tutte le origini')}
+ <select data-f="forza" aria-label="Forza">${[['1','Ogni forza'],['2','Da post breve in su'],['3','Solo da carosello']].map(([a,b])=>`<option value="${a}" ${o.forza===a?'selected':''}>${b}</option>`).join('')}</select><select data-f="ord" aria-label="Ordine">${[['giorno','Ordina per giorno'],['anno','Ordina per anno'],['forza','Ordina per forza']].map(([a,b])=>`<option value="${a}" ${o.ord===a?'selected':''}>${b}</option>`).join('')}</select><label><input type="checkbox" data-f="it" ${o.it?'checked':''}>Solo occhio italiano</label></div><div id="righe">${righe()}</div></section>`}
+function vQual(){const sc=tutti.filter(k=>max(k,()=>1)<2),rac=F.filter(f=>f.origine!=='Script'),rev=F.filter(f=>f.stato==='Da rivedere'),av=F.filter(f=>f.avviso),ver=F.filter(f=>f.stato==='Verificato');
+ const pm=MESI.map((m,i)=>[m,rac.filter(f=>+f.g.slice(0,2)===i+1).length]),mx=Math.max(1,...pm.map(x=>x[1]));const k=(v,l)=>`<div class="card"><div class="v">${v}</div><div class="l">${l}</div></div>`;
+ return `<div class="kpi">${k(F.length,'fatti in archivio')}${k(rac.length,'raccolti da fonti')}${k(ver.length,'verificati')}${k(rev.length,'da rivedere')}${k(sc.length,'giorni da coprire')}</div>
+ <div class="due"><div><section class="card"><h2>Giorni da coprire</h2><p class="nota">Nessun fatto da post breve o da carosello.</p>${MESI.map((m,i)=>{const x=sc.filter(k=>+k.slice(0,2)===i+1);return x.length?`<p style="margin:10px 0 5px"><b>${m[0].toUpperCase()+m.slice(1)}</b> <span class="tag">${x.length} giorni</span></p><div class="gg">${x.map(k=>`<button class="btn" data-g="${k}">${+k.slice(3)}</button>`).join('')}</div>`:''}).join('')}</section>
+ <section class="card"><h2>Fatti da rivedere</h2>${rev.length?rev.map(scheda).join(''):'<p class="vuoto">Nessuno per ora.</p>'}</section></div>
+ <aside><section class="card"><h2>Raccolta mese per mese</h2><p class="nota">Fatti trovati leggendo fonti, esclusi quelli calcolati dai dati F1.</p><table><tbody>${pm.map(([m,n])=>`<tr><td style="width:90px">${m}</td><td><span class="bar" style="width:${n/mx*100}%"></span></td><td class="n">${n}</td></tr>`).join('')}</tbody></table></section>
+ <section class="card"><h2>Gare con un lutto</h2><p class="nota">Il registro va scelto con cura, o si sceglie un altro fatto.</p><table><tbody>${av.map(f=>`<tr class="clk" data-g="${f.g}"><td style="white-space:nowrap">${gl(f.g)} <b>${f.a}</b></td><td>${esc(f.avviso.slice(f.avviso.indexOf(':')+2,f.avviso.indexOf('. Controllare')))}</td></tr>`).join('')}</tbody></table></section></aside></div>`}
+const T={oggi:['Oggi',()=>vOggi(S.g)],calendario:['Calendario',vCal],fatti:['Fatti',vFatti],qualita:['Qualità',vQual]};
+function via(){const[t,x]=(location.hash.slice(1)||'oggi').split('/');S.t=T[t]?t:'oggi';if(S.t==='oggi')S.g=tutti.includes(x)?x:oggi;disegna()}
+function disegna(){$('#nav').innerHTML=Object.entries(T).map(([k,v])=>`<button role="tab" data-tab="${k}" aria-selected="${S.t===k}">${v[0]}</button>`).join('');$('#main').innerHTML=T[S.t][1]();$('#tip').hidden=true}
+const vai=k=>{location.hash='oggi/'+k;scrollTo(0,0)};
+document.addEventListener('click',e=>{const c=s=>e.target.closest(s);let x;
+ if(x=c('[data-tab]'))location.hash=x.dataset.tab==='oggi'?'oggi/'+(S.g||oggi):x.dataset.tab;else if(x=c('[data-g]'))vai(x.dataset.g);else if(x=c('[data-cal]')){S.cal=x.dataset.cal;disegna()}
+ else if(c('#altri')){S.lim+=100;$('#righe').innerHTML=righe()}else if((x=c('tr[data-id]'))){const i=x.dataset.id;S.ap.has(i)?S.ap.delete(i):S.ap.add(i);$('#righe').innerHTML=righe()}
+ else if(c('#tema')){const n=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('tema',n)}catch{}}});
+const filtro=e=>{const t=e.target,k=t.dataset?.f;if(k){S.f[k]=t.type==='checkbox'?t.checked:t.value;S.lim=100;$('#righe').innerHTML=righe()}};
+document.addEventListener('input',e=>{if(e.target.type==='search')filtro(e)});
+document.addEventListener('change',e=>{const t=e.target;if(t.id==='solo'){S.solo=t.checked;disegna()}else if(t.id==='gm'||t.id==='gd'){const m=$('#gm').value,d=Math.min(+$('#gd').value,GM[+m-1]);vai(m+'-'+p2(d))}else if(t.type!=='search')filtro(e)});
+document.addEventListener('keydown',e=>{if(S.t!=='oggi'||/INPUT|SELECT/.test(e.target.tagName)||e.altKey||e.metaKey||e.ctrlKey)return;if(e.key==='ArrowLeft')vai(piu(S.g,-1));if(e.key==='ArrowRight')vai(piu(S.g,1))});
+document.addEventListener('mouseover',e=>{const b=e.target.closest('[data-t]'),t=$('#tip');if(!b){t.hidden=true;return}const f=(perG[b.dataset.g]||[]).filter(MODI[S.cal][1])[0];t.innerHTML=`<b>${gl(b.dataset.g)}</b><br>${f?`${esc(f.titolo)} (${f.a})`:'Scoperto'}`;t.hidden=false;const r=b.getBoundingClientRect();t.style.left=Math.max(8,Math.min(innerWidth-t.offsetWidth-8,r.left))+'px';t.style.top=(r.top-t.offsetHeight-8<0?r.bottom+8:r.top-t.offsetHeight-8)+'px'});
+try{const t=localStorage.getItem('tema');if(t)document.documentElement.dataset.theme=t}catch{}
+$('#sub').textContent=`${F.length.toLocaleString('it-IT')} fatti, ${D.gp.length.toLocaleString('it-IT')} Gran Premi. Aggiornato il ${D.meta.generato.split('-').reverse().join('/')}`;
+addEventListener('hashchange',via);via();
+</script>
+</body>
+</html>
