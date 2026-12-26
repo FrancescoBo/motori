@@ -17,5 +17,7 @@
 {"id": "firestone", "nome": "Firestone", "nazione": "us"},
 {"id": "mitsubishi", "nome": "Mitsubishi", "nazione": "jp"},
 {"id": "rondeau", "nome": "Rondeau", "nazione": "fr"},
-{"id": "piaggio", "nome": "Piaggio", "nazione": "it"}
+{"id": "piaggio", "nome": "Piaggio", "nazione": "it"},
+{"id": "rolls-royce", "nome": "Rolls-Royce", "nazione": "gb"},
+{"id": "itala", "nome": "Itala", "nazione": "it"}
 ]
