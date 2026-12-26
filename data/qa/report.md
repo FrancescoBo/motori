@@ -2,8 +2,8 @@
 
 Generato il 2026-12-26 da `tools/check_data.py`.
 
-- Fatti: 2235 (raccolti a mano o da modelli: 145; automatici: 2090)
-- Stato: Candidato 2206, Verificato 28, Da rivedere 1
+- Fatti: 2238 (raccolti a mano o da modelli: 148; automatici: 2090)
+- Stato: Candidato 2209, Verificato 28, Da rivedere 1
 - Giorni con un fatto di forza 2 o 3: 288 su 366
 - Errori: 0; avvisi: 12
 
@@ -30,7 +30,7 @@ Nessuno.
 
 - 03: 53 fatti; F1 36%, moto 26%; dal 2010 in poi 38% (obiettivo: massimo 25%); nascite e morti 26% (massimo 20%); italiani 49%
 - 04: 49 fatti; F1 29%, moto 20%; dal 2010 in poi 0% (obiettivo: massimo 25%); nascite e morti 18% (massimo 20%); italiani 53%
-- 05: 43 fatti; F1 28%, moto 16%; dal 2010 in poi 5% (obiettivo: massimo 25%); nascite e morti 9% (massimo 20%); italiani 70%
+- 05: 46 fatti; F1 28%, moto 15%; dal 2010 in poi 4% (obiettivo: massimo 25%); nascite e morti 11% (massimo 20%); italiani 67%
 
 ## Giorni scoperti
 
