@@ -18,5 +18,17 @@
 {"id": "casey-stoner", "nome": "Casey", "cognome": "Stoner", "nazione": "au"},
 {"id": "valentino-rossi", "nome": "Valentino", "cognome": "Rossi", "nazione": "it"},
 {"id": "giacomo-agostini", "nome": "Giacomo", "cognome": "Agostini", "nazione": "it"},
-{"id": "kenny-roberts", "nome": "Kenny", "cognome": "Roberts", "nazione": "us"}
+{"id": "kenny-roberts", "nome": "Kenny", "cognome": "Roberts", "nazione": "us"},
+{"id": "marcello-gandini", "nome": "Marcello", "cognome": "Gandini", "nazione": "it"},
+{"id": "jarno-saarinen", "nome": "Jarno", "cognome": "Saarinen", "nazione": "fi"},
+{"id": "kel-carruthers", "nome": "Kel", "cognome": "Carruthers", "nazione": "au"},
+{"id": "pier-paolo-bianchi", "nome": "Pier Paolo", "cognome": "Bianchi", "nazione": "it"},
+{"id": "murray-walker", "nome": "Murray", "cognome": "Walker", "nazione": "gb"},
+{"id": "charlie-whiting", "nome": "Charlie", "cognome": "Whiting", "nazione": "gb"},
+{"id": "carlo-guzzi", "nome": "Carlo", "cognome": "Guzzi", "nazione": "it"},
+{"id": "giorgio-parodi", "nome": "Giorgio", "cognome": "Parodi", "nazione": "it"},
+{"id": "louis-guillaume-perraux", "nome": "Louis-Guillaume", "cognome": "Perraux", "nazione": "fr"},
+{"id": "sabine-schmitz", "nome": "Sabine", "cognome": "Schmitz", "nazione": "de"},
+{"id": "andrea-dovizioso", "nome": "Andrea", "cognome": "Dovizioso", "nazione": "it"},
+{"id": "eddie-jordan", "nome": "Eddie", "cognome": "Jordan", "nazione": "ie"}
 ]

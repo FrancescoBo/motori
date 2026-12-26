@@ -5,5 +5,7 @@
 {"id": "gresini", "nome": "Gresini", "nazione": "it"},
 {"id": "suzuki", "nome": "Suzuki", "nazione": "jp"},
 {"id": "lamborghini", "nome": "Lamborghini", "nazione": "it"},
-{"id": "yamaha", "nome": "Yamaha", "nazione": "jp"}
+{"id": "yamaha", "nome": "Yamaha", "nazione": "jp"},
+{"id": "morbidelli", "nome": "Morbidelli", "nazione": "it"},
+{"id": "moto-guzzi", "nome": "Moto Guzzi", "nazione": "it"}
 ]
