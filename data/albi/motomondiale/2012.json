@@ -1,0 +1,21 @@
+{"anno": 2012, "fonte": {"url": "https://en.wikipedia.org/wiki/2012_MotoGP_World_Championship", "letta": "2026-12-26"}, "stato": "Candidato", "altre_fonti": ["https://en.wikipedia.org/wiki/2012_Moto2_World_Championship", "https://en.wikipedia.org/wiki/2012_Moto3_World_Championship"],
+"gare": [
+{"id": "2012-01-qatar", "data": "2012-04-08", "nome": "GP del Qatar", "circuito": "Lusail", "paese": "qa", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Marc Márquez (es)", "Moto3": "Maverick Viñales (es)"}},
+{"id": "2012-02-spagna", "data": "2012-04-29", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"MotoGP": "Casey Stoner (au)", "Moto2": "Pol Espargaró (es)", "Moto3": "Romano Fenati (it)"}},
+{"id": "2012-03-portogallo", "data": "2012-05-06", "nome": "GP del Portogallo", "circuito": "Estoril", "paese": "pt", "classi": {"MotoGP": "Casey Stoner (au)", "Moto2": "Marc Márquez (es)", "Moto3": "Sandro Cortese (de)"}},
+{"id": "2012-04-francia", "data": "2012-05-20", "nome": "GP di Francia", "circuito": "Le Mans", "paese": "fr", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Thomas Lüthi (ch)", "Moto3": "Louis Rossi (fr)"}},
+{"id": "2012-05-catalogna", "data": "2012-06-03", "nome": "GP di Catalogna", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Andrea Iannone (it)", "Moto3": "Maverick Viñales (es)"}},
+{"id": "2012-06-gran-bretagna", "data": "2012-06-17", "nome": "GP di Gran Bretagna", "circuito": "Silverstone", "paese": "gb", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Pol Espargaró (es)", "Moto3": "Maverick Viñales (es)"}},
+{"id": "2012-07-olanda", "data": "2012-06-30", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"MotoGP": "Casey Stoner (au)", "Moto2": "Marc Márquez (es)", "Moto3": "Maverick Viñales (es)"}},
+{"id": "2012-08-germania", "data": "2012-07-08", "nome": "GP di Germania", "circuito": "Sachsenring", "paese": "de", "classi": {"MotoGP": "Dani Pedrosa (es)", "Moto2": "Marc Márquez (es)", "Moto3": "Sandro Cortese (de)"}},
+{"id": "2012-09-italia", "data": "2012-07-15", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Andrea Iannone (it)", "Moto3": "Maverick Viñales (es)"}},
+{"id": "2012-10-stati-uniti", "data": "2012-07-29", "nome": "GP degli Stati Uniti", "circuito": "Laguna Seca", "paese": "us", "classi": {"MotoGP": "Casey Stoner (au)"}},
+{"id": "2012-11-indianapolis", "data": "2012-08-19", "nome": "GP di Indianapolis", "circuito": "Indianapolis", "paese": "us", "classi": {"MotoGP": "Dani Pedrosa (es)", "Moto2": "Marc Márquez (es)", "Moto3": "Luis Salom (es)"}},
+{"id": "2012-12-rep-ceca", "data": "2012-08-26", "nome": "GP della Repubblica Ceca", "circuito": "Brno", "paese": "cz", "classi": {"MotoGP": "Dani Pedrosa (es)", "Moto2": "Marc Márquez (es)", "Moto3": "Jonas Folger (de)"}},
+{"id": "2012-13-san-marino", "data": "2012-09-16", "nome": "GP di San Marino", "circuito": "Misano", "paese": "it", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Marc Márquez (es)", "Moto3": "Sandro Cortese (de)"}},
+{"id": "2012-14-aragona", "data": "2012-09-30", "nome": "GP d'Aragona", "circuito": "MotorLand Aragón", "paese": "es", "classi": {"MotoGP": "Dani Pedrosa (es)", "Moto2": "Pol Espargaró (es)", "Moto3": "Luis Salom (es)"}},
+{"id": "2012-15-giappone", "data": "2012-10-14", "nome": "GP del Giappone", "circuito": "Motegi", "paese": "jp", "classi": {"MotoGP": "Dani Pedrosa (es)", "Moto2": "Marc Márquez (es)", "Moto3": "Danny Kent (gb)"}},
+{"id": "2012-16-malesia", "data": "2012-10-21", "nome": "GP della Malesia", "circuito": "Sepang", "paese": "my", "classi": {"MotoGP": "Dani Pedrosa (es)", "Moto2": "Alex de Angelis (sm)", "Moto3": "Sandro Cortese (de)"}},
+{"id": "2012-17-australia", "data": "2012-10-28", "nome": "GP d'Australia", "circuito": "Phillip Island", "paese": "au", "classi": {"MotoGP": "Casey Stoner (au)", "Moto2": "Pol Espargaró (es)", "Moto3": "Sandro Cortese (de)"}},
+{"id": "2012-18-valencia", "data": "2012-11-11", "nome": "GP della Comunità Valenciana", "circuito": "Valencia", "paese": "es", "classi": {"MotoGP": "Dani Pedrosa (es)", "Moto2": "Marc Márquez (es)", "Moto3": "Danny Kent (gb)"}}
+]}

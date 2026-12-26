@@ -1,0 +1,21 @@
+{"anno": 2013, "fonte": {"url": "https://en.wikipedia.org/wiki/2013_MotoGP_World_Championship", "letta": "2026-12-26"}, "stato": "Candidato", "altre_fonti": ["https://en.wikipedia.org/wiki/2013_Moto2_World_Championship", "https://en.wikipedia.org/wiki/2013_Moto3_World_Championship"],
+"gare": [
+{"id": "2013-01-qatar", "data": "2013-04-07", "nome": "GP del Qatar", "circuito": "Lusail", "paese": "qa", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Pol Espargaró (es)", "Moto3": "Luis Salom (es)"}},
+{"id": "2013-02-americhe", "data": "2013-04-21", "nome": "GP delle Americhe", "circuito": "Circuit of the Americas", "paese": "us", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Nicolás Terol (es)", "Moto3": "Álex Rins (es)"}},
+{"id": "2013-03-spagna", "data": "2013-05-05", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"MotoGP": "Dani Pedrosa (es)", "Moto2": "Tito Rabat (es)", "Moto3": "Maverick Viñales (es)"}},
+{"id": "2013-04-francia", "data": "2013-05-19", "nome": "GP di Francia", "circuito": "Le Mans", "paese": "fr", "classi": {"MotoGP": "Dani Pedrosa (es)", "Moto2": "Scott Redding (gb)", "Moto3": "Maverick Viñales (es)"}},
+{"id": "2013-05-italia", "data": "2013-06-02", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Scott Redding (gb)", "Moto3": "Luis Salom (es)"}},
+{"id": "2013-06-catalogna", "data": "2013-06-16", "nome": "GP di Catalogna", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Pol Espargaró (es)", "Moto3": "Luis Salom (es)"}},
+{"id": "2013-07-olanda", "data": "2013-06-29", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"MotoGP": "Valentino Rossi (it)", "Moto2": "Pol Espargaró (es)", "Moto3": "Luis Salom (es)"}},
+{"id": "2013-08-germania", "data": "2013-07-14", "nome": "GP di Germania", "circuito": "Sachsenring", "paese": "de", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Jordi Torres (es)", "Moto3": "Álex Rins (es)"}},
+{"id": "2013-09-stati-uniti", "data": "2013-07-21", "nome": "GP degli Stati Uniti", "circuito": "Laguna Seca", "paese": "us", "classi": {"MotoGP": "Marc Márquez (es)"}},
+{"id": "2013-10-indianapolis", "data": "2013-08-18", "nome": "GP di Indianapolis", "circuito": "Indianapolis", "paese": "us", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Tito Rabat (es)", "Moto3": "Álex Rins (es)"}},
+{"id": "2013-11-rep-ceca", "data": "2013-08-25", "nome": "GP della Repubblica Ceca", "circuito": "Brno", "paese": "cz", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Mika Kallio (fi)", "Moto3": "Luis Salom (es)"}},
+{"id": "2013-12-gran-bretagna", "data": "2013-09-01", "nome": "GP di Gran Bretagna", "circuito": "Silverstone", "paese": "gb", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Scott Redding (gb)", "Moto3": "Luis Salom (es)"}},
+{"id": "2013-13-san-marino", "data": "2013-09-15", "nome": "GP di San Marino", "circuito": "Misano", "paese": "it", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Pol Espargaró (es)", "Moto3": "Álex Rins (es)"}},
+{"id": "2013-14-aragona", "data": "2013-09-29", "nome": "GP d'Aragona", "circuito": "MotorLand Aragón", "paese": "es", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Nicolás Terol (es)", "Moto3": "Álex Rins (es)"}},
+{"id": "2013-15-malesia", "data": "2013-10-13", "nome": "GP della Malesia", "circuito": "Sepang", "paese": "my", "classi": {"MotoGP": "Dani Pedrosa (es)", "Moto2": "Tito Rabat (es)", "Moto3": "Luis Salom (es)"}},
+{"id": "2013-16-australia", "data": "2013-10-20", "nome": "GP d'Australia", "circuito": "Phillip Island", "paese": "au", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Pol Espargaró (es)", "Moto3": "Álex Rins (es)"}},
+{"id": "2013-17-giappone", "data": "2013-10-27", "nome": "GP del Giappone", "circuito": "Motegi", "paese": "jp", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Pol Espargaró (es)", "Moto3": "Álex Márquez (es)"}},
+{"id": "2013-18-valencia", "data": "2013-11-10", "nome": "GP della Comunità Valenciana", "circuito": "Valencia", "paese": "es", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Nicolás Terol (es)", "Moto3": "Maverick Viñales (es)"}}
+]}

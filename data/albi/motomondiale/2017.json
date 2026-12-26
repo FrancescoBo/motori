@@ -1,0 +1,21 @@
+{"anno": 2017, "fonte": {"url": "https://en.wikipedia.org/wiki/2017_MotoGP_World_Championship", "letta": "2026-12-26"}, "stato": "Candidato", "altre_fonti": ["https://en.wikipedia.org/wiki/2017_Moto2_World_Championship", "https://en.wikipedia.org/wiki/2017_Moto3_World_Championship"],
+"gare": [
+{"id": "2017-01-qatar", "data": "2017-03-26", "nome": "GP del Qatar", "circuito": "Lusail", "paese": "qa", "classi": {"MotoGP": "Maverick Viñales (es)", "Moto2": "Franco Morbidelli (it)", "Moto3": "Joan Mir (es)"}},
+{"id": "2017-02-argentina", "data": "2017-04-09", "nome": "GP d'Argentina", "circuito": "Termas de Río Hondo", "paese": "ar", "classi": {"MotoGP": "Maverick Viñales (es)", "Moto2": "Franco Morbidelli (it)", "Moto3": "Joan Mir (es)"}},
+{"id": "2017-03-americhe", "data": "2017-04-23", "nome": "GP delle Americhe", "circuito": "Circuit of the Americas", "paese": "us", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Franco Morbidelli (it)", "Moto3": "Romano Fenati (it)"}},
+{"id": "2017-04-spagna", "data": "2017-05-07", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"MotoGP": "Dani Pedrosa (es)", "Moto2": "Álex Márquez (es)", "Moto3": "Arón Canet (es)"}},
+{"id": "2017-05-francia", "data": "2017-05-21", "nome": "GP di Francia", "circuito": "Le Mans", "paese": "fr", "classi": {"MotoGP": "Maverick Viñales (es)", "Moto2": "Franco Morbidelli (it)", "Moto3": "Joan Mir (es)"}},
+{"id": "2017-06-italia", "data": "2017-06-04", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"MotoGP": "Andrea Dovizioso (it)", "Moto2": "Mattia Pasini (it)", "Moto3": "Andrea Migno (it)"}},
+{"id": "2017-07-catalogna", "data": "2017-06-11", "nome": "GP di Catalogna", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"MotoGP": "Andrea Dovizioso (it)", "Moto2": "Álex Márquez (es)", "Moto3": "Joan Mir (es)"}},
+{"id": "2017-08-olanda", "data": "2017-06-25", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"MotoGP": "Valentino Rossi (it)", "Moto2": "Franco Morbidelli (it)", "Moto3": "Arón Canet (es)"}},
+{"id": "2017-09-germania", "data": "2017-07-02", "nome": "GP di Germania", "circuito": "Sachsenring", "paese": "de", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Franco Morbidelli (it)", "Moto3": "Joan Mir (es)"}},
+{"id": "2017-10-rep-ceca", "data": "2017-08-06", "nome": "GP della Repubblica Ceca", "circuito": "Brno", "paese": "cz", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Thomas Lüthi (ch)", "Moto3": "Joan Mir (es)"}},
+{"id": "2017-11-austria", "data": "2017-08-13", "nome": "GP d'Austria", "circuito": "Red Bull Ring", "paese": "at", "classi": {"MotoGP": "Andrea Dovizioso (it)", "Moto2": "Franco Morbidelli (it)", "Moto3": "Joan Mir (es)"}},
+{"id": "2017-12-gran-bretagna", "data": "2017-08-27", "nome": "GP di Gran Bretagna", "circuito": "Silverstone", "paese": "gb", "classi": {"MotoGP": "Andrea Dovizioso (it)", "Moto2": "Takaaki Nakagami (jp)", "Moto3": "Arón Canet (es)"}},
+{"id": "2017-13-san-marino", "data": "2017-09-10", "nome": "GP di San Marino", "circuito": "Misano", "paese": "it", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Thomas Lüthi (ch)", "Moto3": "Romano Fenati (it)"}},
+{"id": "2017-14-aragona", "data": "2017-09-24", "nome": "GP d'Aragona", "circuito": "MotorLand Aragón", "paese": "es", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Franco Morbidelli (it)", "Moto3": "Joan Mir (es)"}},
+{"id": "2017-15-giappone", "data": "2017-10-15", "nome": "GP del Giappone", "circuito": "Motegi", "paese": "jp", "classi": {"MotoGP": "Andrea Dovizioso (it)", "Moto2": "Álex Márquez (es)", "Moto3": "Romano Fenati (it)"}},
+{"id": "2017-16-australia", "data": "2017-10-22", "nome": "GP d'Australia", "circuito": "Phillip Island", "paese": "au", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Miguel Oliveira (pt)", "Moto3": "Joan Mir (es)"}},
+{"id": "2017-17-malesia", "data": "2017-10-29", "nome": "GP della Malesia", "circuito": "Sepang", "paese": "my", "classi": {"MotoGP": "Andrea Dovizioso (it)", "Moto2": "Miguel Oliveira (pt)", "Moto3": "Joan Mir (es)"}},
+{"id": "2017-18-valencia", "data": "2017-11-12", "nome": "GP della Comunità Valenciana", "circuito": "Valencia", "paese": "es", "classi": {"MotoGP": "Dani Pedrosa (es)", "Moto2": "Miguel Oliveira (pt)", "Moto3": "Jorge Martín (es)"}}
+]}

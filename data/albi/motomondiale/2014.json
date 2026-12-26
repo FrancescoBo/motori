@@ -1,0 +1,21 @@
+{"anno": 2014, "fonte": {"url": "https://en.wikipedia.org/wiki/2014_MotoGP_World_Championship", "letta": "2026-12-26"}, "stato": "Candidato", "altre_fonti": ["https://en.wikipedia.org/wiki/2014_Moto2_World_Championship", "https://en.wikipedia.org/wiki/2014_Moto3_World_Championship"],
+"gare": [
+{"id": "2014-01-qatar", "data": "2014-03-23", "nome": "GP del Qatar", "circuito": "Lusail", "paese": "qa", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Tito Rabat (es)", "Moto3": "Jack Miller (au)"}},
+{"id": "2014-02-americhe", "data": "2014-04-13", "nome": "GP delle Americhe", "circuito": "Circuit of the Americas", "paese": "us", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Maverick Viñales (es)", "Moto3": "Jack Miller (au)"}},
+{"id": "2014-03-argentina", "data": "2014-04-27", "nome": "GP d'Argentina", "circuito": "Termas de Río Hondo", "paese": "ar", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Tito Rabat (es)", "Moto3": "Romano Fenati (it)"}},
+{"id": "2014-04-spagna", "data": "2014-05-04", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Mika Kallio (fi)", "Moto3": "Romano Fenati (it)"}},
+{"id": "2014-05-francia", "data": "2014-05-18", "nome": "GP di Francia", "circuito": "Le Mans", "paese": "fr", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Mika Kallio (fi)", "Moto3": "Jack Miller (au)"}},
+{"id": "2014-06-italia", "data": "2014-06-01", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Tito Rabat (es)", "Moto3": "Romano Fenati (it)"}},
+{"id": "2014-07-catalogna", "data": "2014-06-15", "nome": "GP di Catalogna", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Tito Rabat (es)", "Moto3": "Álex Márquez (es)"}},
+{"id": "2014-08-olanda", "data": "2014-06-28", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Anthony West (au)", "Moto3": "Álex Márquez (es)"}},
+{"id": "2014-09-germania", "data": "2014-07-13", "nome": "GP di Germania", "circuito": "Sachsenring", "paese": "de", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Dominique Aegerter (ch)", "Moto3": "Jack Miller (au)"}},
+{"id": "2014-10-indianapolis", "data": "2014-08-10", "nome": "GP di Indianapolis", "circuito": "Indianapolis", "paese": "us", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Mika Kallio (fi)", "Moto3": "Efrén Vázquez (es)"}},
+{"id": "2014-11-rep-ceca", "data": "2014-08-17", "nome": "GP della Repubblica Ceca", "circuito": "Brno", "paese": "cz", "classi": {"MotoGP": "Dani Pedrosa (es)", "Moto2": "Tito Rabat (es)", "Moto3": "Alexis Masbou (fr)"}},
+{"id": "2014-12-gran-bretagna", "data": "2014-08-31", "nome": "GP di Gran Bretagna", "circuito": "Silverstone", "paese": "gb", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Tito Rabat (es)", "Moto3": "Álex Rins (es)"}},
+{"id": "2014-13-san-marino", "data": "2014-09-14", "nome": "GP di San Marino", "circuito": "Misano", "paese": "it", "classi": {"MotoGP": "Valentino Rossi (it)", "Moto2": "Tito Rabat (es)", "Moto3": "Álex Rins (es)"}},
+{"id": "2014-14-aragona", "data": "2014-09-28", "nome": "GP d'Aragona", "circuito": "MotorLand Aragón", "paese": "es", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Maverick Viñales (es)", "Moto3": "Romano Fenati (it)"}},
+{"id": "2014-15-giappone", "data": "2014-10-12", "nome": "GP del Giappone", "circuito": "Motegi", "paese": "jp", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Thomas Lüthi (ch)", "Moto3": "Álex Márquez (es)"}},
+{"id": "2014-16-australia", "data": "2014-10-19", "nome": "GP d'Australia", "circuito": "Phillip Island", "paese": "au", "classi": {"MotoGP": "Valentino Rossi (it)", "Moto2": "Maverick Viñales (es)", "Moto3": "Jack Miller (au)"}},
+{"id": "2014-17-malesia", "data": "2014-10-26", "nome": "GP della Malesia", "circuito": "Sepang", "paese": "my", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Maverick Viñales (es)", "Moto3": "Efrén Vázquez (es)"}},
+{"id": "2014-18-valencia", "data": "2014-11-09", "nome": "GP della Comunità Valenciana", "circuito": "Valencia", "paese": "es", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Thomas Lüthi (ch)", "Moto3": "Jack Miller (au)"}}
+]}

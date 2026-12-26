@@ -1,0 +1,21 @@
+{"anno": 2016, "fonte": {"url": "https://en.wikipedia.org/wiki/2016_MotoGP_World_Championship", "letta": "2026-12-26"}, "stato": "Candidato", "altre_fonti": ["https://en.wikipedia.org/wiki/2016_Moto2_World_Championship", "https://en.wikipedia.org/wiki/2016_Moto3_World_Championship"],
+"gare": [
+{"id": "2016-01-qatar", "data": "2016-03-20", "nome": "GP del Qatar", "circuito": "Lusail", "paese": "qa", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Thomas Lüthi (ch)", "Moto3": "Niccolò Antonelli (it)"}},
+{"id": "2016-02-argentina", "data": "2016-04-03", "nome": "GP d'Argentina", "circuito": "Termas de Río Hondo", "paese": "ar", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Johann Zarco (fr)", "Moto3": "Khairul Idham Pawi (my)"}},
+{"id": "2016-03-americhe", "data": "2016-04-10", "nome": "GP delle Americhe", "circuito": "Circuit of the Americas", "paese": "us", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Álex Rins (es)", "Moto3": "Romano Fenati (it)"}},
+{"id": "2016-04-spagna", "data": "2016-04-24", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"MotoGP": "Valentino Rossi (it)", "Moto2": "Sam Lowes (gb)", "Moto3": "Brad Binder (za)"}},
+{"id": "2016-05-francia", "data": "2016-05-08", "nome": "GP di Francia", "circuito": "Le Mans", "paese": "fr", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Álex Rins (es)", "Moto3": "Brad Binder (za)"}},
+{"id": "2016-06-italia", "data": "2016-05-22", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Johann Zarco (fr)", "Moto3": "Brad Binder (za)"}},
+{"id": "2016-07-catalogna", "data": "2016-06-05", "nome": "GP di Catalogna", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"MotoGP": "Valentino Rossi (it)", "Moto2": "Johann Zarco (fr)", "Moto3": "Jorge Navarro (es)"}},
+{"id": "2016-08-olanda", "data": "2016-06-26", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"MotoGP": "Jack Miller (au)", "Moto2": "Takaaki Nakagami (jp)", "Moto3": "Francesco Bagnaia (it)"}},
+{"id": "2016-09-germania", "data": "2016-07-17", "nome": "GP di Germania", "circuito": "Sachsenring", "paese": "de", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Johann Zarco (fr)", "Moto3": "Khairul Idham Pawi (my)"}},
+{"id": "2016-10-austria", "data": "2016-08-14", "nome": "GP d'Austria", "circuito": "Red Bull Ring", "paese": "at", "classi": {"MotoGP": "Andrea Iannone (it)", "Moto2": "Johann Zarco (fr)", "Moto3": "Joan Mir (es)"}},
+{"id": "2016-11-rep-ceca", "data": "2016-08-21", "nome": "GP della Repubblica Ceca", "circuito": "Brno", "paese": "cz", "classi": {"MotoGP": "Cal Crutchlow (gb)", "Moto2": "Jonas Folger (de)", "Moto3": "John McPhee (gb)"}},
+{"id": "2016-12-gran-bretagna", "data": "2016-09-04", "nome": "GP di Gran Bretagna", "circuito": "Silverstone", "paese": "gb", "classi": {"MotoGP": "Maverick Viñales (es)", "Moto2": "Thomas Lüthi (ch)", "Moto3": "Brad Binder (za)"}},
+{"id": "2016-13-san-marino", "data": "2016-09-11", "nome": "GP di San Marino", "circuito": "Misano", "paese": "it", "classi": {"MotoGP": "Dani Pedrosa (es)", "Moto2": "Lorenzo Baldassarri (it)", "Moto3": "Brad Binder (za)"}},
+{"id": "2016-14-aragona", "data": "2016-09-25", "nome": "GP d'Aragona", "circuito": "MotorLand Aragón", "paese": "es", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Sam Lowes (gb)", "Moto3": "Jorge Navarro (es)"}},
+{"id": "2016-15-giappone", "data": "2016-10-16", "nome": "GP del Giappone", "circuito": "Motegi", "paese": "jp", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Thomas Lüthi (ch)", "Moto3": "Enea Bastianini (it)"}},
+{"id": "2016-16-australia", "data": "2016-10-23", "nome": "GP d'Australia", "circuito": "Phillip Island", "paese": "au", "classi": {"MotoGP": "Cal Crutchlow (gb)", "Moto2": "Thomas Lüthi (ch)", "Moto3": "Brad Binder (za)"}},
+{"id": "2016-17-malesia", "data": "2016-10-30", "nome": "GP della Malesia", "circuito": "Sepang", "paese": "my", "classi": {"MotoGP": "Andrea Dovizioso (it)", "Moto2": "Johann Zarco (fr)", "Moto3": "Francesco Bagnaia (it)"}},
+{"id": "2016-18-valencia", "data": "2016-11-13", "nome": "GP della Comunità Valenciana", "circuito": "Valencia", "paese": "es", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Johann Zarco (fr)", "Moto3": "Brad Binder (za)"}}
+]}

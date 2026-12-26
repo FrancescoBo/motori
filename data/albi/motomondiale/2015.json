@@ -1,0 +1,21 @@
+{"anno": 2015, "fonte": {"url": "https://en.wikipedia.org/wiki/2015_MotoGP_World_Championship", "letta": "2026-12-26"}, "stato": "Candidato", "altre_fonti": ["https://en.wikipedia.org/wiki/2015_Moto2_World_Championship", "https://en.wikipedia.org/wiki/2015_Moto3_World_Championship"],
+"gare": [
+{"id": "2015-01-qatar", "data": "2015-03-29", "nome": "GP del Qatar", "circuito": "Lusail", "paese": "qa", "classi": {"MotoGP": "Valentino Rossi (it)", "Moto2": "Jonas Folger (de)", "Moto3": "Alexis Masbou (fr)"}},
+{"id": "2015-02-americhe", "data": "2015-04-12", "nome": "GP delle Americhe", "circuito": "Circuit of the Americas", "paese": "us", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Sam Lowes (gb)", "Moto3": "Danny Kent (gb)"}},
+{"id": "2015-03-argentina", "data": "2015-04-19", "nome": "GP d'Argentina", "circuito": "Termas de Río Hondo", "paese": "ar", "classi": {"MotoGP": "Valentino Rossi (it)", "Moto2": "Johann Zarco (fr)", "Moto3": "Danny Kent (gb)"}},
+{"id": "2015-04-spagna", "data": "2015-05-03", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Jonas Folger (de)", "Moto3": "Danny Kent (gb)"}},
+{"id": "2015-05-francia", "data": "2015-05-17", "nome": "GP di Francia", "circuito": "Le Mans", "paese": "fr", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Thomas Lüthi (ch)", "Moto3": "Romano Fenati (it)"}},
+{"id": "2015-06-italia", "data": "2015-05-31", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Tito Rabat (es)", "Moto3": "Miguel Oliveira (pt)"}},
+{"id": "2015-07-catalogna", "data": "2015-06-14", "nome": "GP di Catalogna", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Johann Zarco (fr)", "Moto3": "Danny Kent (gb)"}},
+{"id": "2015-08-olanda", "data": "2015-06-27", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"MotoGP": "Valentino Rossi (it)", "Moto2": "Johann Zarco (fr)", "Moto3": "Miguel Oliveira (pt)"}},
+{"id": "2015-09-germania", "data": "2015-07-12", "nome": "GP di Germania", "circuito": "Sachsenring", "paese": "de", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Xavier Siméon (be)", "Moto3": "Danny Kent (gb)"}},
+{"id": "2015-10-indianapolis", "data": "2015-08-09", "nome": "GP di Indianapolis", "circuito": "Indianapolis", "paese": "us", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Álex Rins (es)", "Moto3": "Livio Loi (be)"}},
+{"id": "2015-11-rep-ceca", "data": "2015-08-16", "nome": "GP della Repubblica Ceca", "circuito": "Brno", "paese": "cz", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Johann Zarco (fr)", "Moto3": "Niccolò Antonelli (it)"}},
+{"id": "2015-12-gran-bretagna", "data": "2015-08-30", "nome": "GP di Gran Bretagna", "circuito": "Silverstone", "paese": "gb", "classi": {"MotoGP": "Valentino Rossi (it)", "Moto2": "Johann Zarco (fr)", "Moto3": "Danny Kent (gb)"}},
+{"id": "2015-13-san-marino", "data": "2015-09-13", "nome": "GP di San Marino", "circuito": "Misano", "paese": "it", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Johann Zarco (fr)", "Moto3": "Enea Bastianini (it)"}},
+{"id": "2015-14-aragona", "data": "2015-09-27", "nome": "GP d'Aragona", "circuito": "MotorLand Aragón", "paese": "es", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Tito Rabat (es)", "Moto3": "Miguel Oliveira (pt)"}},
+{"id": "2015-15-giappone", "data": "2015-10-11", "nome": "GP del Giappone", "circuito": "Motegi", "paese": "jp", "classi": {"MotoGP": "Dani Pedrosa (es)", "Moto2": "Johann Zarco (fr)", "Moto3": "Niccolò Antonelli (it)"}},
+{"id": "2015-16-australia", "data": "2015-10-18", "nome": "GP d'Australia", "circuito": "Phillip Island", "paese": "au", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Álex Rins (es)", "Moto3": "Miguel Oliveira (pt)"}},
+{"id": "2015-17-malesia", "data": "2015-10-25", "nome": "GP della Malesia", "circuito": "Sepang", "paese": "my", "classi": {"MotoGP": "Dani Pedrosa (es)", "Moto2": "Johann Zarco (fr)", "Moto3": "Miguel Oliveira (pt)"}},
+{"id": "2015-18-valencia", "data": "2015-11-08", "nome": "GP della Comunità Valenciana", "circuito": "Valencia", "paese": "es", "classi": {"MotoGP": "Jorge Lorenzo (es)", "Moto2": "Tito Rabat (es)", "Moto3": "Miguel Oliveira (pt)"}}
+]}

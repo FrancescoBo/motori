@@ -1,0 +1,21 @@
+{"anno": 2011, "fonte": {"url": "https://en.wikipedia.org/wiki/2011_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "2011-01-qatar", "data": "2011-03-20", "nome": "GP del Qatar", "circuito": "Lusail", "paese": "qa", "classi": {"125": "Nicolás Terol (es)", "MotoGP": "Casey Stoner (au)", "Moto2": "Stefan Bradl (de)"}},
+{"id": "2011-02-spagna", "data": "2011-04-03", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"125": "Nicolás Terol (es)", "MotoGP": "Jorge Lorenzo (es)", "Moto2": "Andrea Iannone (it)"}},
+{"id": "2011-03-portogallo", "data": "2011-05-01", "nome": "GP del Portogallo", "circuito": "Estoril", "paese": "pt", "classi": {"125": "Nicolás Terol (es)", "MotoGP": "Dani Pedrosa (es)", "Moto2": "Stefan Bradl (de)"}},
+{"id": "2011-04-francia", "data": "2011-05-15", "nome": "GP di Francia", "circuito": "Le Mans", "paese": "fr", "classi": {"125": "Maverick Viñales (es)", "MotoGP": "Casey Stoner (au)", "Moto2": "Marc Márquez (es)"}},
+{"id": "2011-05-catalogna", "data": "2011-06-05", "nome": "GP di Catalogna", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"125": "Nicolás Terol (es)", "MotoGP": "Casey Stoner (au)", "Moto2": "Stefan Bradl (de)"}},
+{"id": "2011-06-gran-bretagna", "data": "2011-06-12", "nome": "GP di Gran Bretagna", "circuito": "Silverstone", "paese": "gb", "classi": {"125": "Jonas Folger (de)", "MotoGP": "Casey Stoner (au)", "Moto2": "Stefan Bradl (de)"}},
+{"id": "2011-07-olanda", "data": "2011-06-25", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Maverick Viñales (es)", "MotoGP": "Ben Spies (us)", "Moto2": "Marc Márquez (es)"}},
+{"id": "2011-08-italia", "data": "2011-07-03", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"125": "Nicolás Terol (es)", "MotoGP": "Jorge Lorenzo (es)", "Moto2": "Marc Márquez (es)"}},
+{"id": "2011-09-germania", "data": "2011-07-17", "nome": "GP di Germania", "circuito": "Sachsenring", "paese": "de", "classi": {"125": "Héctor Faubel (es)", "MotoGP": "Dani Pedrosa (es)", "Moto2": "Marc Márquez (es)"}},
+{"id": "2011-10-stati-uniti", "data": "2011-07-24", "nome": "GP degli Stati Uniti", "circuito": "Laguna Seca", "paese": "us", "classi": {"MotoGP": "Casey Stoner (au)"}},
+{"id": "2011-11-rep-ceca", "data": "2011-08-14", "nome": "GP della Repubblica Ceca", "circuito": "Brno", "paese": "cz", "classi": {"125": "Sandro Cortese (de)", "MotoGP": "Casey Stoner (au)", "Moto2": "Andrea Iannone (it)"}},
+{"id": "2011-12-indianapolis", "data": "2011-08-28", "nome": "GP di Indianapolis", "circuito": "Indianapolis", "paese": "us", "classi": {"125": "Nicolás Terol (es)", "MotoGP": "Casey Stoner (au)", "Moto2": "Marc Márquez (es)"}},
+{"id": "2011-13-san-marino", "data": "2011-09-04", "nome": "GP di San Marino", "circuito": "Misano", "paese": "it", "classi": {"125": "Nicolás Terol (es)", "MotoGP": "Jorge Lorenzo (es)", "Moto2": "Marc Márquez (es)"}},
+{"id": "2011-14-aragona", "data": "2011-09-18", "nome": "GP d'Aragona", "circuito": "MotorLand Aragón", "paese": "es", "classi": {"125": "Nicolás Terol (es)", "MotoGP": "Casey Stoner (au)", "Moto2": "Marc Márquez (es)"}},
+{"id": "2011-15-giappone", "data": "2011-10-02", "nome": "GP del Giappone", "circuito": "Motegi", "paese": "jp", "classi": {"125": "Johann Zarco (fr)", "MotoGP": "Dani Pedrosa (es)", "Moto2": "Andrea Iannone (it)"}},
+{"id": "2011-16-australia", "data": "2011-10-16", "nome": "GP d'Australia", "circuito": "Phillip Island", "paese": "au", "classi": {"125": "Sandro Cortese (de)", "MotoGP": "Casey Stoner (au)", "Moto2": "Alex de Angelis (sm)"}},
+{"id": "2011-17-malesia", "data": "2011-10-23", "nome": "GP della Malesia", "circuito": "Sepang", "paese": "my", "classi": {"125": "Maverick Viñales (es)", "Moto2": "Thomas Lüthi (ch)"}, "nota": "La gara della MotoGP fu annullata dopo l'incidente mortale di Marco Simoncelli."},
+{"id": "2011-18-valencia", "data": "2011-11-06", "nome": "GP della Comunità Valenciana", "circuito": "Valencia", "paese": "es", "classi": {"125": "Maverick Viñales (es)", "MotoGP": "Casey Stoner (au)", "Moto2": "Michele Pirro (it)"}}
+]}
