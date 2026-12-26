@@ -1,0 +1,9 @@
+{"anno": 1957, "fonte": {"url": "https://en.wikipedia.org/wiki/1957_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1957-01-germania", "data": "1957-05-19", "nome": "GP di Germania", "circuito": "Hockenheim", "paese": "de", "classi": {"125": "Carlo Ubbiali (it)", "250": "Carlo Ubbiali (it)", "350": "Libero Liberati (it)", "500": "Libero Liberati (it)"}},
+{"id": "1957-02-tt", "data": "1957-06-07", "nome": "Tourist Trophy", "circuito": "Isola di Man", "paese": "gb", "classi": {"125": "Tarquinio Provini (it)", "250": "Cecil Sandford (gb)", "350": "Bob McIntyre (gb)", "500": "Bob McIntyre (gb)"}, "nota": "Al TT le classi corrono in giorni diversi: la data è quella riportata per il GP e vale solo per una parte delle gare, da verificare prima dell'uso."},
+{"id": "1957-03-olanda", "data": "1957-06-29", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Tarquinio Provini (it)", "250": "Tarquinio Provini (it)", "350": "Keith Campbell (au)", "500": "John Surtees (gb)"}},
+{"id": "1957-04-belgio", "data": "1957-07-07", "nome": "GP del Belgio", "circuito": "Spa-Francorchamps", "paese": "be", "classi": {"125": "Tarquinio Provini (it)", "250": "John Hartle (gb)", "350": "Keith Campbell (au)", "500": "Libero Liberati (it)"}},
+{"id": "1957-05-ulster", "data": "1957-08-10", "nome": "GP dell'Ulster", "circuito": "Dundrod", "paese": "gb", "classi": {"125": "Luigi Taveri (ch)", "250": "Cecil Sandford (gb)", "350": "Keith Campbell (au)", "500": "Libero Liberati (it)"}},
+{"id": "1957-06-nazioni", "data": "1957-09-01", "nome": "GP delle Nazioni", "circuito": "Monza", "paese": "it", "classi": {"125": "Carlo Ubbiali (it)", "250": "Tarquinio Provini (it)", "350": "Bob McIntyre (gb)", "500": "Libero Liberati (it)"}}
+]}

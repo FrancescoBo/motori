@@ -1,0 +1,9 @@
+{"anno": 1956, "fonte": {"url": "https://en.wikipedia.org/wiki/1956_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1956-01-tt", "data": "1956-06-08", "nome": "Tourist Trophy", "circuito": "Isola di Man", "paese": "gb", "classi": {"125": "Carlo Ubbiali (it)", "250": "Carlo Ubbiali (it)", "350": "Ken Kavanagh (au)", "500": "John Surtees (gb)"}, "nota": "Al TT le classi corrono in giorni diversi: la data è quella riportata per il GP e vale solo per una parte delle gare, da verificare prima dell'uso."},
+{"id": "1956-02-olanda", "data": "1956-06-30", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Carlo Ubbiali (it)", "250": "Carlo Ubbiali (it)", "350": "Bill Lomas (gb)", "500": "John Surtees (gb)"}},
+{"id": "1956-03-belgio", "data": "1956-07-08", "nome": "GP del Belgio", "circuito": "Spa-Francorchamps", "paese": "be", "classi": {"125": "Carlo Ubbiali (it)", "250": "Carlo Ubbiali (it)", "350": "John Surtees (gb)", "500": "John Surtees (gb)"}},
+{"id": "1956-04-germania", "data": "1956-07-22", "nome": "GP di Germania", "circuito": "Solitude", "paese": "de", "classi": {"125": "Romolo Ferri (it)", "250": "Carlo Ubbiali (it)", "350": "Bill Lomas (gb)", "500": "Reg Armstrong (ie)"}},
+{"id": "1956-05-ulster", "data": "1956-08-11", "nome": "GP dell'Ulster", "circuito": "Dundrod", "paese": "gb", "classi": {"125": "Carlo Ubbiali (it)", "250": "Luigi Taveri (ch)", "350": "Bill Lomas (gb)", "500": "John Hartle (gb)"}},
+{"id": "1956-06-nazioni", "data": "1956-09-09", "nome": "GP delle Nazioni", "circuito": "Monza", "paese": "it", "classi": {"125": "Carlo Ubbiali (it)", "250": "Carlo Ubbiali (it)", "350": "Libero Liberati (it)", "500": "Geoff Duke (gb)"}}
+]}

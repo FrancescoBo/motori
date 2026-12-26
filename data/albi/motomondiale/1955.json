@@ -1,0 +1,11 @@
+{"anno": 1955, "fonte": {"url": "https://en.wikipedia.org/wiki/1955_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1955-01-spagna", "data": "1955-05-01", "nome": "GP di Spagna", "circuito": "Montjuïc", "paese": "es", "classi": {"125": "Luigi Taveri (ch)", "500": "Reg Armstrong (ie)"}},
+{"id": "1955-02-francia", "data": "1955-05-15", "nome": "GP di Francia", "circuito": "Reims", "paese": "fr", "classi": {"125": "Carlo Ubbiali (it)", "350": "Duilio Agostini (it)", "500": "Geoff Duke (gb)"}},
+{"id": "1955-03-tt", "data": "1955-06-10", "nome": "Tourist Trophy", "circuito": "Isola di Man", "paese": "gb", "classi": {"125": "Carlo Ubbiali (it)", "250": "Bill Lomas (gb)", "350": "Bill Lomas (gb)", "500": "Geoff Duke (gb)"}, "nota": "Al TT le classi corrono in giorni diversi: la data è quella riportata per il GP e vale solo per una parte delle gare, da verificare prima dell'uso."},
+{"id": "1955-04-germania", "data": "1955-06-26", "nome": "GP di Germania", "circuito": "Nürburgring", "paese": "de", "classi": {"125": "Carlo Ubbiali (it)", "250": "Hermann Paul Müller (de)", "350": "Bill Lomas (gb)", "500": "Geoff Duke (gb)"}},
+{"id": "1955-05-belgio", "data": "1955-07-03", "nome": "GP del Belgio", "circuito": "Spa-Francorchamps", "paese": "be", "classi": {"350": "Bill Lomas (gb)", "500": "Giuseppe Colnago (it)"}},
+{"id": "1955-06-olanda", "data": "1955-07-16", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Carlo Ubbiali (it)", "250": "Luigi Taveri (ch)", "350": "Ken Kavanagh (au)", "500": "Geoff Duke (gb)"}},
+{"id": "1955-07-ulster", "data": "1955-08-13", "nome": "GP dell'Ulster", "circuito": "Dundrod", "paese": "gb", "classi": {"250": "John Surtees (gb)", "350": "Bill Lomas (gb)", "500": "Bill Lomas (gb)"}},
+{"id": "1955-08-nazioni", "data": "1955-09-04", "nome": "GP delle Nazioni", "circuito": "Monza", "paese": "it", "classi": {"125": "Carlo Ubbiali (it)", "250": "Carlo Ubbiali (it)", "350": "Dickie Dale (gb)", "500": "Umberto Masetti (it)"}}
+]}

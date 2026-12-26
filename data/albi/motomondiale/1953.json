@@ -1,0 +1,12 @@
+{"anno": 1953, "fonte": {"url": "https://en.wikipedia.org/wiki/1953_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1953-01-tt", "data": "1953-06-12", "nome": "Tourist Trophy", "circuito": "Isola di Man", "paese": "gb", "classi": {"125": "Leslie Graham (gb)", "250": "Fergus Anderson (gb)", "350": "Ray Amm (zw)", "500": "Ray Amm (zw)"}, "nota": "Al TT le classi corrono in giorni diversi: la data è quella riportata per il GP e vale solo per una parte delle gare, da verificare prima dell'uso."},
+{"id": "1953-02-olanda", "data": "1953-06-27", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Werner Haas (de)", "250": "Werner Haas (de)", "350": "Enrico Lorenzetti (it)", "500": "Geoff Duke (gb)"}},
+{"id": "1953-03-belgio", "data": "1953-07-05", "nome": "GP del Belgio", "circuito": "Spa-Francorchamps", "paese": "be", "classi": {"350": "Fergus Anderson (gb)", "500": "Alfredo Milani (it)"}},
+{"id": "1953-04-germania", "data": "1953-07-19", "nome": "GP di Germania", "circuito": "Schottenring", "paese": "de", "classi": {"125": "Carlo Ubbiali (it)", "250": "Werner Haas (de)"}, "nota": "La gara della 350, vinta da Carlo Bandirola, non valeva per il Mondiale. La gara della 500, vinta da Walter Zeller, non valeva per il Mondiale."},
+{"id": "1953-05-francia", "data": "1953-08-02", "nome": "GP di Francia", "circuito": "Rouen", "paese": "fr", "classi": {"350": "Fergus Anderson (gb)", "500": "Geoff Duke (gb)"}},
+{"id": "1953-06-ulster", "data": "1953-08-15", "nome": "GP dell'Ulster", "circuito": "Dundrod", "paese": "gb", "classi": {"125": "Werner Haas (de)", "250": "Reg Armstrong (ie)", "350": "Ken Mudford (nz)", "500": "Ken Kavanagh (au)"}},
+{"id": "1953-07-svizzera", "data": "1953-08-23", "nome": "GP di Svizzera", "circuito": "Bremgarten", "paese": "ch", "classi": {"250": "Reg Armstrong (ie)", "350": "Fergus Anderson (gb)", "500": "Geoff Duke (gb)"}},
+{"id": "1953-08-nazioni", "data": "1953-09-06", "nome": "GP delle Nazioni", "circuito": "Monza", "paese": "it", "classi": {"125": "Werner Haas (de)", "250": "Enrico Lorenzetti (it)", "350": "Enrico Lorenzetti (it)", "500": "Geoff Duke (gb)"}},
+{"id": "1953-09-spagna", "data": "1953-10-04", "nome": "GP di Spagna", "circuito": "Montjuïc", "paese": "es", "classi": {"125": "Angelo Copeta (it)", "250": "Enrico Lorenzetti (it)", "500": "Fergus Anderson (gb)"}}
+]}

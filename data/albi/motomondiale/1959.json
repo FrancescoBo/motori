@@ -1,0 +1,11 @@
+{"anno": 1959, "fonte": {"url": "https://en.wikipedia.org/wiki/1959_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1959-01-francia", "data": "1959-05-17", "nome": "GP di Francia", "circuito": "Clermont-Ferrand (Charade)", "paese": "fr", "classi": {"350": "John Surtees (gb)", "500": "John Surtees (gb)"}},
+{"id": "1959-02-tt", "data": "1959-06-06", "nome": "Tourist Trophy", "circuito": "Isola di Man", "paese": "gb", "classi": {"125": "Tarquinio Provini (it)", "250": "Tarquinio Provini (it)", "350": "John Surtees (gb)", "500": "John Surtees (gb)"}, "nota": "Al TT le classi corrono in giorni diversi: la data è quella riportata per il GP e vale solo per una parte delle gare, da verificare prima dell'uso."},
+{"id": "1959-03-germania", "data": "1959-06-14", "nome": "GP di Germania", "circuito": "Hockenheim", "paese": "de", "classi": {"125": "Carlo Ubbiali (it)", "250": "Carlo Ubbiali (it)", "350": "John Surtees (gb)", "500": "John Surtees (gb)"}},
+{"id": "1959-04-olanda", "data": "1959-06-27", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Carlo Ubbiali (it)", "250": "Tarquinio Provini (it)", "500": "John Surtees (gb)"}, "nota": "La gara della 350, vinta da Bob Brown, non valeva per il Mondiale."},
+{"id": "1959-05-belgio", "data": "1959-07-05", "nome": "GP del Belgio", "circuito": "Spa-Francorchamps", "paese": "be", "classi": {"125": "Carlo Ubbiali (it)", "500": "John Surtees (gb)"}, "nota": "La gara della 250, vinta da Gary Hocking, non valeva per il Mondiale."},
+{"id": "1959-06-svezia", "data": "1959-07-26", "nome": "GP di Svezia", "circuito": "Kristianstad (Råbelöv)", "paese": "se", "classi": {"125": "Tarquinio Provini (it)", "250": "Gary Hocking (zw)", "350": "John Surtees (gb)"}, "nota": "La gara della 500, vinta da Bob Brown, non valeva per il Mondiale."},
+{"id": "1959-07-ulster", "data": "1959-08-08", "nome": "GP dell'Ulster", "circuito": "Dundrod", "paese": "gb", "classi": {"125": "Mike Hailwood (gb)", "250": "Gary Hocking (zw)", "350": "John Surtees (gb)", "500": "John Surtees (gb)"}},
+{"id": "1959-08-nazioni", "data": "1959-09-06", "nome": "GP delle Nazioni", "circuito": "Monza", "paese": "it", "classi": {"125": "Ernst Degner (de)", "250": "Carlo Ubbiali (it)", "350": "John Surtees (gb)", "500": "John Surtees (gb)"}}
+]}

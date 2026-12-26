@@ -1,0 +1,11 @@
+{"anno": 1952, "fonte": {"url": "https://en.wikipedia.org/wiki/1952_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1952-01-svizzera", "data": "1952-05-18", "nome": "GP di Svizzera", "circuito": "Bremgarten", "paese": "ch", "classi": {"250": "Fergus Anderson (gb)", "350": "Geoff Duke (gb)", "500": "Jack Brett (gb)"}},
+{"id": "1952-02-tt", "data": "1952-06-13", "nome": "Tourist Trophy", "circuito": "Isola di Man", "paese": "gb", "classi": {"125": "Cecil Sandford (gb)", "250": "Fergus Anderson (gb)", "350": "Geoff Duke (gb)", "500": "Reg Armstrong (ie)"}, "nota": "Al TT le classi corrono in giorni diversi: la data è quella riportata per il GP e vale solo per una parte delle gare, da verificare prima dell'uso."},
+{"id": "1952-03-olanda", "data": "1952-06-28", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"125": "Cecil Sandford (gb)", "250": "Enrico Lorenzetti (it)", "350": "Geoff Duke (gb)", "500": "Umberto Masetti (it)"}},
+{"id": "1952-04-belgio", "data": "1952-07-06", "nome": "GP del Belgio", "circuito": "Spa-Francorchamps", "paese": "be", "classi": {"350": "Geoff Duke (gb)", "500": "Umberto Masetti (it)"}},
+{"id": "1952-05-germania", "data": "1952-07-20", "nome": "GP di Germania", "circuito": "Solitude", "paese": "de", "classi": {"125": "Werner Haas (de)", "250": "Rudi Felgenheier (de)", "350": "Reg Armstrong (ie)", "500": "Reg Armstrong (ie)"}},
+{"id": "1952-06-ulster", "data": "1952-08-16", "nome": "GP dell'Ulster", "circuito": "Clady", "paese": "gb", "classi": {"125": "Cecil Sandford (gb)", "250": "Maurice Cann (gb)", "350": "Ken Kavanagh (au)", "500": "Cromie McCandless (gb)"}},
+{"id": "1952-07-nazioni", "data": "1952-09-14", "nome": "GP delle Nazioni", "circuito": "Monza", "paese": "it", "classi": {"125": "Emilio Mendogni (it)", "250": "Enrico Lorenzetti (it)", "350": "Ray Amm (zw)", "500": "Leslie Graham (gb)"}},
+{"id": "1952-08-spagna", "data": "1952-10-05", "nome": "GP di Spagna", "circuito": "Montjuïc", "paese": "es", "classi": {"125": "Emilio Mendogni (it)", "500": "Leslie Graham (gb)"}}
+]}
