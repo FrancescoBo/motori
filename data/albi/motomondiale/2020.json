@@ -1,0 +1,18 @@
+{"anno": 2020, "fonte": {"url": "https://en.wikipedia.org/wiki/2020_MotoGP_World_Championship", "letta": "2026-12-26"}, "stato": "Candidato", "altre_fonti": ["https://en.wikipedia.org/wiki/2020_Moto2_World_Championship", "https://en.wikipedia.org/wiki/2020_Moto3_World_Championship"],
+"gare": [
+{"id": "2020-01-qatar", "data": "2020-03-08", "nome": "GP del Qatar", "circuito": "Lusail", "paese": "qa", "classi": {"Moto2": "Tetsuta Nagashima (jp)", "Moto3": "Albert Arenas (es)"}, "nota": "La gara della MotoGP non si disputò."},
+{"id": "2020-02-spagna", "data": "2020-07-19", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"MotoGP": "Fabio Quartararo (fr)", "Moto2": "Luca Marini (it)", "Moto3": "Albert Arenas (es)"}},
+{"id": "2020-03-andalusia", "data": "2020-07-26", "nome": "GP d'Andalusia", "circuito": "Jerez", "paese": "es", "classi": {"MotoGP": "Fabio Quartararo (fr)", "Moto2": "Enea Bastianini (it)", "Moto3": "Tatsuki Suzuki (jp)"}},
+{"id": "2020-04-rep-ceca", "data": "2020-08-09", "nome": "GP della Repubblica Ceca", "circuito": "Brno", "paese": "cz", "classi": {"MotoGP": "Brad Binder (za)", "Moto2": "Enea Bastianini (it)", "Moto3": "Dennis Foggia (it)"}},
+{"id": "2020-05-austria", "data": "2020-08-16", "nome": "GP d'Austria", "circuito": "Red Bull Ring", "paese": "at", "classi": {"MotoGP": "Andrea Dovizioso (it)", "Moto2": "Jorge Martín (es)", "Moto3": "Albert Arenas (es)"}},
+{"id": "2020-06-stiria", "data": "2020-08-23", "nome": "GP di Stiria", "circuito": "Red Bull Ring", "paese": "at", "classi": {"MotoGP": "Miguel Oliveira (pt)", "Moto2": "Marco Bezzecchi (it)", "Moto3": "Celestino Vietti (it)"}},
+{"id": "2020-07-san-marino", "data": "2020-09-13", "nome": "GP di San Marino", "circuito": "Misano", "paese": "it", "classi": {"MotoGP": "Franco Morbidelli (it)", "Moto2": "Luca Marini (it)", "Moto3": "John McPhee (gb)"}},
+{"id": "2020-08-emilia-romagna", "data": "2020-09-20", "nome": "GP dell'Emilia-Romagna", "circuito": "Misano", "paese": "it", "classi": {"MotoGP": "Maverick Viñales (es)", "Moto2": "Enea Bastianini (it)", "Moto3": "Romano Fenati (it)"}},
+{"id": "2020-09-catalogna", "data": "2020-09-27", "nome": "GP di Catalogna", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"MotoGP": "Fabio Quartararo (fr)", "Moto2": "Luca Marini (it)", "Moto3": "Darryn Binder (za)"}},
+{"id": "2020-10-francia", "data": "2020-10-11", "nome": "GP di Francia", "circuito": "Le Mans", "paese": "fr", "classi": {"MotoGP": "Danilo Petrucci (it)", "Moto2": "Sam Lowes (gb)", "Moto3": "Celestino Vietti (it)"}},
+{"id": "2020-11-aragona", "data": "2020-10-18", "nome": "GP d'Aragona", "circuito": "MotorLand Aragón", "paese": "es", "classi": {"MotoGP": "Álex Rins (es)", "Moto2": "Sam Lowes (gb)", "Moto3": "Jaume Masià (es)"}},
+{"id": "2020-12-teruel", "data": "2020-10-25", "nome": "GP di Teruel", "circuito": "MotorLand Aragón", "paese": "es", "classi": {"MotoGP": "Franco Morbidelli (it)", "Moto2": "Sam Lowes (gb)", "Moto3": "Jaume Masià (es)"}},
+{"id": "2020-13-europa", "data": "2020-11-08", "nome": "GP d'Europa", "circuito": "Valencia", "paese": "es", "classi": {"MotoGP": "Joan Mir (es)", "Moto2": "Marco Bezzecchi (it)", "Moto3": "Raúl Fernández (es)"}},
+{"id": "2020-14-valencia", "data": "2020-11-15", "nome": "GP della Comunità Valenciana", "circuito": "Valencia", "paese": "es", "classi": {"MotoGP": "Franco Morbidelli (it)", "Moto2": "Jorge Martín (es)", "Moto3": "Tony Arbolino (it)"}},
+{"id": "2020-15-portogallo", "data": "2020-11-22", "nome": "GP del Portogallo", "circuito": "Portimão", "paese": "pt", "classi": {"MotoGP": "Miguel Oliveira (pt)", "Moto2": "Remy Gardner (au)", "Moto3": "Raúl Fernández (es)"}}
+]}

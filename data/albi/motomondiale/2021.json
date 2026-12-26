@@ -1,0 +1,21 @@
+{"anno": 2021, "fonte": {"url": "https://en.wikipedia.org/wiki/2021_MotoGP_World_Championship", "letta": "2026-12-26"}, "stato": "Candidato", "altre_fonti": ["https://en.wikipedia.org/wiki/2021_Moto2_World_Championship", "https://en.wikipedia.org/wiki/2021_Moto3_World_Championship"],
+"gare": [
+{"id": "2021-01-qatar", "data": "2021-03-28", "nome": "GP del Qatar", "circuito": "Lusail", "paese": "qa", "classi": {"MotoGP": "Maverick Viñales (es)", "Moto2": "Sam Lowes (gb)", "Moto3": "Jaume Masià (es)"}},
+{"id": "2021-02-doha", "data": "2021-04-04", "nome": "GP di Doha", "circuito": "Lusail", "paese": "qa", "classi": {"MotoGP": "Fabio Quartararo (fr)", "Moto2": "Sam Lowes (gb)", "Moto3": "Pedro Acosta (es)"}},
+{"id": "2021-03-portogallo", "data": "2021-04-18", "nome": "GP del Portogallo", "circuito": "Portimão", "paese": "pt", "classi": {"MotoGP": "Fabio Quartararo (fr)", "Moto2": "Raúl Fernández (es)", "Moto3": "Pedro Acosta (es)"}},
+{"id": "2021-04-spagna", "data": "2021-05-02", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"MotoGP": "Jack Miller (au)", "Moto2": "Fabio Di Giannantonio (it)", "Moto3": "Pedro Acosta (es)"}},
+{"id": "2021-05-francia", "data": "2021-05-16", "nome": "GP di Francia", "circuito": "Le Mans", "paese": "fr", "classi": {"MotoGP": "Jack Miller (au)", "Moto2": "Raúl Fernández (es)", "Moto3": "Sergio García (es)"}},
+{"id": "2021-06-italia", "data": "2021-05-30", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"MotoGP": "Fabio Quartararo (fr)", "Moto2": "Remy Gardner (au)", "Moto3": "Dennis Foggia (it)"}},
+{"id": "2021-07-catalogna", "data": "2021-06-06", "nome": "GP di Catalogna", "circuito": "Barcellona-Catalogna", "paese": "es", "classi": {"MotoGP": "Miguel Oliveira (pt)", "Moto2": "Remy Gardner (au)", "Moto3": "Sergio García (es)"}},
+{"id": "2021-08-germania", "data": "2021-06-20", "nome": "GP di Germania", "circuito": "Sachsenring", "paese": "de", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Remy Gardner (au)", "Moto3": "Pedro Acosta (es)"}},
+{"id": "2021-09-olanda", "data": "2021-06-27", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"MotoGP": "Fabio Quartararo (fr)", "Moto2": "Raúl Fernández (es)", "Moto3": "Dennis Foggia (it)"}},
+{"id": "2021-10-stiria", "data": "2021-08-08", "nome": "GP di Stiria", "circuito": "Red Bull Ring", "paese": "at", "classi": {"MotoGP": "Jorge Martín (es)", "Moto2": "Marco Bezzecchi (it)", "Moto3": "Pedro Acosta (es)"}},
+{"id": "2021-11-austria", "data": "2021-08-15", "nome": "GP d'Austria", "circuito": "Red Bull Ring", "paese": "at", "classi": {"MotoGP": "Brad Binder (za)", "Moto2": "Raúl Fernández (es)", "Moto3": "Sergio García (es)"}},
+{"id": "2021-12-gran-bretagna", "data": "2021-08-29", "nome": "GP di Gran Bretagna", "circuito": "Silverstone", "paese": "gb", "classi": {"MotoGP": "Fabio Quartararo (fr)", "Moto2": "Remy Gardner (au)", "Moto3": "Romano Fenati (it)"}},
+{"id": "2021-13-aragona", "data": "2021-09-12", "nome": "GP d'Aragona", "circuito": "MotorLand Aragón", "paese": "es", "classi": {"MotoGP": "Francesco Bagnaia (it)", "Moto2": "Raúl Fernández (es)", "Moto3": "Dennis Foggia (it)"}},
+{"id": "2021-14-san-marino", "data": "2021-09-19", "nome": "GP di San Marino", "circuito": "Misano", "paese": "it", "classi": {"MotoGP": "Francesco Bagnaia (it)", "Moto2": "Raúl Fernández (es)", "Moto3": "Dennis Foggia (it)"}},
+{"id": "2021-15-americhe", "data": "2021-10-03", "nome": "GP delle Americhe", "circuito": "Circuit of the Americas", "paese": "us", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Raúl Fernández (es)", "Moto3": "Izan Guevara (es)"}},
+{"id": "2021-16-emilia-romagna", "data": "2021-10-24", "nome": "GP dell'Emilia-Romagna", "circuito": "Misano", "paese": "it", "classi": {"MotoGP": "Marc Márquez (es)", "Moto2": "Sam Lowes (gb)", "Moto3": "Dennis Foggia (it)"}},
+{"id": "2021-17-algarve", "data": "2021-11-07", "nome": "GP dell'Algarve", "circuito": "Portimão", "paese": "pt", "classi": {"MotoGP": "Francesco Bagnaia (it)", "Moto2": "Remy Gardner (au)", "Moto3": "Pedro Acosta (es)"}},
+{"id": "2021-18-valencia", "data": "2021-11-14", "nome": "GP della Comunità Valenciana", "circuito": "Valencia", "paese": "es", "classi": {"MotoGP": "Francesco Bagnaia (it)", "Moto2": "Raúl Fernández (es)", "Moto3": "Xavier Artigas (es)"}}
+]}
