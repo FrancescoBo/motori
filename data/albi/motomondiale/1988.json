@@ -1,0 +1,18 @@
+{"anno": 1988, "fonte": {"url": "https://en.wikipedia.org/wiki/1988_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1988-01-giappone", "data": "1988-03-27", "nome": "GP del Giappone", "circuito": "Suzuka", "paese": "jp", "classi": {"250": "Anton Mang (de)", "500": "Kevin Schwantz (us)"}},
+{"id": "1988-02-stati-uniti", "data": "1988-04-10", "nome": "GP degli Stati Uniti", "circuito": "Laguna Seca", "paese": "us", "classi": {"250": "Jim Filice (us)", "500": "Eddie Lawson (us)"}},
+{"id": "1988-03-spagna", "data": "1988-04-24", "nome": "GP di Spagna", "circuito": "Jarama", "paese": "es", "classi": {"80": "Stefan Dörflinger (ch)", "125": "Jorge Martínez (es)", "250": "Sito Pons (es)", "500": "Kevin Magee (au)"}},
+{"id": "1988-04-expo92", "data": "1988-05-01", "nome": "GP Expo 92", "circuito": "Jerez", "paese": "es", "classi": {"80": "Jorge Martínez (es)", "250": "Joan Garriga (es)", "500": "Eddie Lawson (us)"}},
+{"id": "1988-05-italia", "data": "1988-05-22", "nome": "GP d'Italia", "circuito": "Imola", "paese": "it", "classi": {"80": "Jorge Martínez (es)", "125": "Jorge Martínez (es)", "250": "Dominique Sarron (fr)", "500": "Eddie Lawson (us)"}},
+{"id": "1988-06-germania", "data": "1988-05-29", "nome": "GP di Germania", "circuito": "Nürburgring", "paese": "de", "classi": {"80": "Jorge Martínez (es)", "125": "Ezio Gianola (it)", "250": "Luca Cadalora (it)", "500": "Kevin Schwantz (us)"}},
+{"id": "1988-07-austria", "data": "1988-06-12", "nome": "GP d'Austria", "circuito": "Salzburgring", "paese": "at", "classi": {"125": "Jorge Martínez (es)", "250": "Jacques Cornu (ch)", "500": "Eddie Lawson (us)"}},
+{"id": "1988-08-olanda", "data": "1988-06-25", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"80": "Jorge Martínez (es)", "125": "Jorge Martínez (es)", "250": "Joan Garriga (es)", "500": "Wayne Gardner (au)"}},
+{"id": "1988-09-belgio", "data": "1988-07-03", "nome": "GP del Belgio", "circuito": "Spa-Francorchamps", "paese": "be", "classi": {"125": "Jorge Martínez (es)", "250": "Sito Pons (es)", "500": "Wayne Gardner (au)"}},
+{"id": "1988-10-jugoslavia", "data": "1988-07-17", "nome": "GP di Jugoslavia", "circuito": "Rijeka", "paese": "hr", "classi": {"80": "Jorge Martínez (es)", "125": "Jorge Martínez (es)", "250": "Sito Pons (es)", "500": "Wayne Gardner (au)"}},
+{"id": "1988-11-francia", "data": "1988-07-24", "nome": "GP di Francia", "circuito": "Paul Ricard", "paese": "fr", "classi": {"125": "Jorge Martínez (es)", "250": "Jacques Cornu (ch)", "500": "Eddie Lawson (us)"}},
+{"id": "1988-12-gran-bretagna", "data": "1988-08-07", "nome": "GP di Gran Bretagna", "circuito": "Donington Park", "paese": "gb", "classi": {"125": "Ezio Gianola (it)", "250": "Luca Cadalora (it)", "500": "Wayne Rainey (us)"}},
+{"id": "1988-13-svezia", "data": "1988-08-14", "nome": "GP di Svezia", "circuito": "Anderstorp", "paese": "se", "classi": {"125": "Jorge Martínez (es)", "250": "Sito Pons (es)", "500": "Eddie Lawson (us)"}},
+{"id": "1988-14-cecoslovacchia", "data": "1988-08-28", "nome": "GP di Cecoslovacchia", "circuito": "Brno", "paese": "cz", "classi": {"80": "Jorge Martínez (es)", "125": "Jorge Martínez (es)", "250": "Joan Garriga (es)", "500": "Wayne Gardner (au)"}},
+{"id": "1988-15-brasile", "data": "1988-09-17", "nome": "GP del Brasile", "circuito": "Goiânia", "paese": "br", "classi": {"250": "Dominique Sarron (fr)", "500": "Eddie Lawson (us)"}}
+]}

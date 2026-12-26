@@ -1,0 +1,13 @@
+{"anno": 1980, "fonte": {"url": "https://en.wikipedia.org/wiki/1980_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1980-01-nazioni", "data": "1980-05-11", "nome": "GP delle Nazioni", "circuito": "Misano", "paese": "it", "classi": {"50": "Eugenio Lazzarini (it)", "125": "Pier Paolo Bianchi (it)", "250": "Anton Mang (de)", "350": "Johnny Cecotto (ve)", "500": "Kenny Roberts (us)"}},
+{"id": "1980-02-spagna", "data": "1980-05-18", "nome": "GP di Spagna", "circuito": "Jarama", "paese": "es", "classi": {"50": "Eugenio Lazzarini (it)", "125": "Pier Paolo Bianchi (it)", "250": "Kork Ballington (za)", "500": "Kenny Roberts (us)"}},
+{"id": "1980-03-francia", "data": "1980-05-25", "nome": "GP di Francia", "circuito": "Paul Ricard", "paese": "fr", "classi": {"125": "Ángel Nieto (es)", "250": "Kork Ballington (za)", "350": "Jon Ekerold (za)", "500": "Kenny Roberts (us)"}},
+{"id": "1980-04-jugoslavia", "data": "1980-06-15", "nome": "GP di Jugoslavia", "circuito": "Rijeka", "paese": "hr", "classi": {"50": "Ricardo Tormo (es)", "125": "Guy Bertin (fr)", "250": "Anton Mang (de)"}},
+{"id": "1980-05-olanda", "data": "1980-06-28", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"50": "Ricardo Tormo (es)", "125": "Ángel Nieto (es)", "250": "Carlos Lavado (ve)", "350": "Jon Ekerold (za)", "500": "Jack Middelburg (nl)"}},
+{"id": "1980-06-belgio", "data": "1980-07-06", "nome": "GP del Belgio", "circuito": "Zolder", "paese": "be", "classi": {"50": "Stefan Dörflinger (ch)", "125": "Ángel Nieto (es)", "250": "Anton Mang (de)", "500": "Randy Mamola (us)"}},
+{"id": "1980-07-finlandia", "data": "1980-07-27", "nome": "GP di Finlandia", "circuito": "Imatra", "paese": "fi", "classi": {"125": "Ángel Nieto (es)", "250": "Kork Ballington (za)", "500": "Wil Hartog (nl)"}},
+{"id": "1980-08-gran-bretagna", "data": "1980-08-10", "nome": "GP di Gran Bretagna", "circuito": "Silverstone", "paese": "gb", "classi": {"125": "Loris Reggiani (it)", "250": "Kork Ballington (za)", "350": "Anton Mang (de)", "500": "Randy Mamola (us)"}},
+{"id": "1980-09-cecoslovacchia", "data": "1980-08-17", "nome": "GP di Cecoslovacchia", "circuito": "Brno", "paese": "cz", "classi": {"125": "Guy Bertin (fr)", "250": "Anton Mang (de)", "350": "Anton Mang (de)"}},
+{"id": "1980-10-germania", "data": "1980-08-24", "nome": "GP di Germania", "circuito": "Nürburgring", "paese": "de", "classi": {"50": "Stefan Dörflinger (ch)", "125": "Guy Bertin (fr)", "250": "Kork Ballington (za)", "350": "Jon Ekerold (za)", "500": "Marco Lucchinelli (it)"}}
+]}

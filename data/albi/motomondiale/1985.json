@@ -1,0 +1,15 @@
+{"anno": 1985, "fonte": {"url": "https://en.wikipedia.org/wiki/1985_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1985-01-sudafrica", "data": "1985-03-23", "nome": "GP del Sudafrica", "circuito": "Kyalami", "paese": "za", "classi": {"250": "Freddie Spencer (us)", "500": "Eddie Lawson (us)"}},
+{"id": "1985-02-spagna", "data": "1985-05-05", "nome": "GP di Spagna", "circuito": "Jarama", "paese": "es", "classi": {"80": "Jorge Martínez (es)", "125": "Pier Paolo Bianchi (it)", "250": "Carlos Lavado (ve)", "500": "Freddie Spencer (us)"}},
+{"id": "1985-03-germania", "data": "1985-05-19", "nome": "GP di Germania", "circuito": "Hockenheim", "paese": "de", "classi": {"80": "Stefan Dörflinger (ch)", "125": "August Auinger (at)", "250": "Martin Wimmer (de)", "500": "Christian Sarron (fr)"}},
+{"id": "1985-04-italia", "data": "1985-05-26", "nome": "GP d'Italia", "circuito": "Mugello", "paese": "it", "classi": {"80": "Jorge Martínez (es)", "125": "Pier Paolo Bianchi (it)", "250": "Freddie Spencer (us)", "500": "Freddie Spencer (us)"}},
+{"id": "1985-05-austria", "data": "1985-06-02", "nome": "GP d'Austria", "circuito": "Salzburgring", "paese": "at", "classi": {"125": "Fausto Gresini (it)", "250": "Freddie Spencer (us)", "500": "Freddie Spencer (us)"}},
+{"id": "1985-06-jugoslavia", "data": "1985-06-16", "nome": "GP di Jugoslavia", "circuito": "Rijeka", "paese": "hr", "classi": {"80": "Stefan Dörflinger (ch)", "250": "Freddie Spencer (us)", "500": "Eddie Lawson (us)"}},
+{"id": "1985-07-olanda", "data": "1985-06-29", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"80": "Gerd Kafka (at)", "125": "Pier Paolo Bianchi (it)", "250": "Freddie Spencer (us)", "500": "Randy Mamola (us)"}},
+{"id": "1985-08-belgio", "data": "1985-07-07", "nome": "GP del Belgio", "circuito": "Spa-Francorchamps", "paese": "be", "classi": {"125": "Fausto Gresini (it)", "250": "Freddie Spencer (us)", "500": "Freddie Spencer (us)"}},
+{"id": "1985-09-francia", "data": "1985-07-21", "nome": "GP di Francia", "circuito": "Le Mans", "paese": "fr", "classi": {"80": "Ángel Nieto (es)", "125": "Ezio Gianola (it)", "250": "Freddie Spencer (us)", "500": "Freddie Spencer (us)"}},
+{"id": "1985-10-gran-bretagna", "data": "1985-08-04", "nome": "GP di Gran Bretagna", "circuito": "Silverstone", "paese": "gb", "classi": {"125": "August Auinger (at)", "250": "Anton Mang (de)", "500": "Freddie Spencer (us)"}},
+{"id": "1985-11-svezia", "data": "1985-08-10", "nome": "GP di Svezia", "circuito": "Anderstorp", "paese": "se", "classi": {"125": "August Auinger (at)", "250": "Anton Mang (de)", "500": "Freddie Spencer (us)"}},
+{"id": "1985-12-san-marino", "data": "1985-09-01", "nome": "GP di San Marino", "circuito": "Misano", "paese": "it", "classi": {"80": "Jorge Martínez (es)", "125": "Fausto Gresini (it)", "250": "Carlos Lavado (ve)", "500": "Eddie Lawson (us)"}}
+]}

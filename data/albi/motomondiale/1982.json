@@ -1,0 +1,17 @@
+{"anno": 1982, "fonte": {"url": "https://en.wikipedia.org/wiki/1982_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1982-01-argentina", "data": "1982-03-29", "nome": "GP d'Argentina", "circuito": "Buenos Aires", "paese": "ar", "classi": {"125": "Ángel Nieto (es)", "350": "Carlos Lavado (ve)", "500": "Kenny Roberts (us)"}},
+{"id": "1982-02-austria", "data": "1982-05-02", "nome": "GP d'Austria", "circuito": "Salzburgring", "paese": "at", "classi": {"125": "Ángel Nieto (es)", "350": "Eric Saul (fr)", "500": "Franco Uncini (it)"}},
+{"id": "1982-03-francia", "data": "1982-05-09", "nome": "GP di Francia", "circuito": "Nogaro", "paese": "fr", "classi": {"125": "Jean-Claude Selini (fr)", "250": "Jean-Louis Tournadre (fr)", "350": "Jean-François Baldé (fr)", "500": "Michel Frutschi (ch)"}},
+{"id": "1982-04-spagna", "data": "1982-05-23", "nome": "GP di Spagna", "circuito": "Jarama", "paese": "es", "classi": {"50": "Stefan Dörflinger (ch)", "125": "Ángel Nieto (es)", "250": "Carlos Lavado (ve)", "500": "Kenny Roberts (us)"}},
+{"id": "1982-05-nazioni", "data": "1982-05-30", "nome": "GP delle Nazioni", "circuito": "Misano", "paese": "it", "classi": {"50": "Stefan Dörflinger (ch)", "125": "Ángel Nieto (es)", "250": "Anton Mang (de)", "350": "Didier de Radiguès (be)", "500": "Franco Uncini (it)"}},
+{"id": "1982-06-olanda", "data": "1982-06-26", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"50": "Stefan Dörflinger (ch)", "125": "Ángel Nieto (es)", "250": "Anton Mang (de)", "350": "Jean-François Baldé (fr)", "500": "Franco Uncini (it)"}},
+{"id": "1982-07-belgio", "data": "1982-07-04", "nome": "GP del Belgio", "circuito": "Spa-Francorchamps", "paese": "be", "classi": {"125": "Ricardo Tormo (es)", "250": "Anton Mang (de)", "500": "Freddie Spencer (us)"}},
+{"id": "1982-08-jugoslavia", "data": "1982-07-18", "nome": "GP di Jugoslavia", "circuito": "Rijeka", "paese": "hr", "classi": {"50": "Eugenio Lazzarini (it)", "125": "Eugenio Lazzarini (it)", "250": "Didier de Radiguès (be)", "500": "Franco Uncini (it)"}},
+{"id": "1982-09-gran-bretagna", "data": "1982-08-01", "nome": "GP di Gran Bretagna", "circuito": "Silverstone", "paese": "gb", "classi": {"125": "Ángel Nieto (es)", "250": "Martin Wimmer (de)", "350": "Jean-François Baldé (fr)", "500": "Franco Uncini (it)"}},
+{"id": "1982-10-svezia", "data": "1982-08-08", "nome": "GP di Svezia", "circuito": "Anderstorp", "paese": "se", "classi": {"125": "Iván Palazzese (ve)", "250": "Roland Freymond (ch)", "500": "Takazumi Katayama (jp)"}},
+{"id": "1982-11-finlandia", "data": "1982-08-15", "nome": "GP di Finlandia", "circuito": "Imatra", "paese": "fi", "classi": {"125": "Iván Palazzese (ve)", "250": "Christian Sarron (fr)", "350": "Anton Mang (de)"}},
+{"id": "1982-12-cecoslovacchia", "data": "1982-08-29", "nome": "GP di Cecoslovacchia", "circuito": "Brno", "paese": "cz", "classi": {"125": "Eugenio Lazzarini (it)", "250": "Carlos Lavado (ve)", "350": "Didier de Radiguès (be)"}},
+{"id": "1982-13-san-marino", "data": "1982-09-05", "nome": "GP di San Marino", "circuito": "Mugello", "paese": "it", "classi": {"50": "Eugenio Lazzarini (it)", "250": "Anton Mang (de)", "500": "Freddie Spencer (us)"}},
+{"id": "1982-14-germania", "data": "1982-09-26", "nome": "GP di Germania", "circuito": "Hockenheim", "paese": "de", "classi": {"50": "Eugenio Lazzarini (it)", "250": "Anton Mang (de)", "350": "Manfred Herweh (de)", "500": "Randy Mamola (us)"}}
+]}

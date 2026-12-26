@@ -1,0 +1,18 @@
+{"anno": 1987, "fonte": {"url": "https://en.wikipedia.org/wiki/1987_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1987-01-giappone", "data": "1987-03-29", "nome": "GP del Giappone", "circuito": "Suzuka", "paese": "jp", "classi": {"250": "Masaru Kobayashi (jp)", "500": "Randy Mamola (us)"}},
+{"id": "1987-02-spagna", "data": "1987-04-26", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"80": "Jorge Martínez (es)", "125": "Fausto Gresini (it)", "250": "Martin Wimmer (de)", "500": "Wayne Gardner (au)"}},
+{"id": "1987-03-germania", "data": "1987-05-17", "nome": "GP di Germania", "circuito": "Hockenheim", "paese": "de", "classi": {"80": "Gerhard Waibel (de)", "125": "Fausto Gresini (it)", "250": "Anton Mang (de)", "500": "Eddie Lawson (us)"}},
+{"id": "1987-04-italia", "data": "1987-05-24", "nome": "GP d'Italia", "circuito": "Monza", "paese": "it", "classi": {"80": "Jorge Martínez (es)", "125": "Fausto Gresini (it)", "250": "Anton Mang (de)", "500": "Wayne Gardner (au)"}},
+{"id": "1987-05-austria", "data": "1987-06-07", "nome": "GP d'Austria", "circuito": "Salzburgring", "paese": "at", "classi": {"80": "Jorge Martínez (es)", "125": "Fausto Gresini (it)", "250": "Anton Mang (de)", "500": "Wayne Gardner (au)"}},
+{"id": "1987-06-jugoslavia", "data": "1987-06-14", "nome": "GP di Jugoslavia", "circuito": "Rijeka", "paese": "hr", "classi": {"80": "Jorge Martínez (es)", "250": "Carlos Lavado (ve)", "500": "Wayne Gardner (au)"}},
+{"id": "1987-07-olanda", "data": "1987-06-27", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"80": "Jorge Martínez (es)", "125": "Fausto Gresini (it)", "250": "Anton Mang (de)", "500": "Eddie Lawson (us)"}},
+{"id": "1987-08-francia", "data": "1987-07-19", "nome": "GP di Francia", "circuito": "Le Mans", "paese": "fr", "classi": {"125": "Fausto Gresini (it)", "250": "Reinhold Roth (de)", "500": "Randy Mamola (us)"}},
+{"id": "1987-09-gran-bretagna", "data": "1987-08-02", "nome": "GP di Gran Bretagna", "circuito": "Donington Park", "paese": "gb", "classi": {"80": "Jorge Martínez (es)", "125": "Fausto Gresini (it)", "250": "Anton Mang (de)", "500": "Eddie Lawson (us)"}},
+{"id": "1987-10-svezia", "data": "1987-08-09", "nome": "GP di Svezia", "circuito": "Anderstorp", "paese": "se", "classi": {"125": "Fausto Gresini (it)", "250": "Anton Mang (de)", "500": "Wayne Gardner (au)"}},
+{"id": "1987-11-cecoslovacchia", "data": "1987-08-23", "nome": "GP di Cecoslovacchia", "circuito": "Brno", "paese": "cz", "classi": {"80": "Stefan Dörflinger (ch)", "125": "Fausto Gresini (it)", "250": "Anton Mang (de)", "500": "Wayne Gardner (au)"}},
+{"id": "1987-12-san-marino", "data": "1987-08-30", "nome": "GP di San Marino", "circuito": "Misano", "paese": "it", "classi": {"80": "Manuel Herreros (es)", "125": "Fausto Gresini (it)", "250": "Loris Reggiani (it)", "500": "Randy Mamola (us)"}},
+{"id": "1987-13-portogallo", "data": "1987-09-13", "nome": "GP del Portogallo", "circuito": "Jarama", "paese": "es", "classi": {"80": "Jorge Martínez (es)", "125": "Paolo Casoli (it)", "250": "Anton Mang (de)", "500": "Eddie Lawson (us)"}},
+{"id": "1987-14-brasile", "data": "1987-09-27", "nome": "GP del Brasile", "circuito": "Goiânia", "paese": "br", "classi": {"250": "Dominique Sarron (fr)", "500": "Wayne Gardner (au)"}},
+{"id": "1987-15-argentina", "data": "1987-10-04", "nome": "GP d'Argentina", "circuito": "Buenos Aires", "paese": "ar", "classi": {"250": "Sito Pons (es)", "500": "Eddie Lawson (us)"}}
+]}

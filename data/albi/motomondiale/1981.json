@@ -1,0 +1,17 @@
+{"anno": 1981, "fonte": {"url": "https://en.wikipedia.org/wiki/1981_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1981-01-argentina", "data": "1981-03-22", "nome": "GP d'Argentina", "circuito": "Buenos Aires", "paese": "ar", "classi": {"125": "Ángel Nieto (es)", "250": "Jean-François Baldé (fr)", "350": "Jon Ekerold (za)"}},
+{"id": "1981-02-austria", "data": "1981-04-26", "nome": "GP d'Austria", "circuito": "Salzburgring", "paese": "at", "classi": {"125": "Ángel Nieto (es)", "350": "Patrick Fernandez (fr)", "500": "Randy Mamola (us)"}},
+{"id": "1981-03-germania", "data": "1981-05-03", "nome": "GP di Germania", "circuito": "Hockenheim", "paese": "de", "classi": {"50": "Stefan Dörflinger (ch)", "125": "Ángel Nieto (es)", "250": "Anton Mang (de)", "350": "Anton Mang (de)", "500": "Kenny Roberts (us)"}},
+{"id": "1981-04-nazioni", "data": "1981-05-10", "nome": "GP delle Nazioni", "circuito": "Monza", "paese": "it", "classi": {"50": "Ricardo Tormo (es)", "125": "Guy Bertin (fr)", "250": "Eric Saul (fr)", "350": "Jon Ekerold (za)", "500": "Kenny Roberts (us)"}},
+{"id": "1981-05-francia", "data": "1981-05-17", "nome": "GP di Francia", "circuito": "Paul Ricard", "paese": "fr", "classi": {"125": "Ángel Nieto (es)", "250": "Anton Mang (de)", "500": "Marco Lucchinelli (it)"}},
+{"id": "1981-06-spagna", "data": "1981-05-24", "nome": "GP di Spagna", "circuito": "Jarama", "paese": "es", "classi": {"50": "Ricardo Tormo (es)", "125": "Ángel Nieto (es)", "250": "Anton Mang (de)"}},
+{"id": "1981-07-jugoslavia", "data": "1981-05-31", "nome": "GP di Jugoslavia", "circuito": "Rijeka", "paese": "hr", "classi": {"50": "Ricardo Tormo (es)", "125": "Loris Reggiani (it)", "350": "Anton Mang (de)", "500": "Randy Mamola (us)"}},
+{"id": "1981-08-olanda", "data": "1981-06-27", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"50": "Ricardo Tormo (es)", "125": "Ángel Nieto (es)", "250": "Anton Mang (de)", "350": "Anton Mang (de)", "500": "Marco Lucchinelli (it)"}},
+{"id": "1981-09-belgio", "data": "1981-07-05", "nome": "GP del Belgio", "circuito": "Spa-Francorchamps", "paese": "be", "classi": {"50": "Ricardo Tormo (es)", "250": "Anton Mang (de)", "500": "Marco Lucchinelli (it)"}},
+{"id": "1981-10-san-marino", "data": "1981-07-12", "nome": "GP di San Marino", "circuito": "Imola", "paese": "it", "classi": {"50": "Ricardo Tormo (es)", "125": "Loris Reggiani (it)", "250": "Anton Mang (de)", "500": "Marco Lucchinelli (it)"}},
+{"id": "1981-11-gran-bretagna", "data": "1981-08-02", "nome": "GP di Gran Bretagna", "circuito": "Silverstone", "paese": "gb", "classi": {"125": "Ángel Nieto (es)", "250": "Anton Mang (de)", "350": "Anton Mang (de)", "500": "Jack Middelburg (nl)"}},
+{"id": "1981-12-finlandia", "data": "1981-08-09", "nome": "GP di Finlandia", "circuito": "Imatra", "paese": "fi", "classi": {"125": "Ángel Nieto (es)", "250": "Anton Mang (de)", "500": "Marco Lucchinelli (it)"}},
+{"id": "1981-13-svezia", "data": "1981-08-16", "nome": "GP di Svezia", "circuito": "Anderstorp", "paese": "se", "classi": {"125": "Ricardo Tormo (es)", "250": "Anton Mang (de)", "500": "Barry Sheene (gb)"}},
+{"id": "1981-14-cecoslovacchia", "data": "1981-08-30", "nome": "GP di Cecoslovacchia", "circuito": "Brno", "paese": "cz", "classi": {"50": "Theo Timmer (nl)", "250": "Anton Mang (de)", "350": "Anton Mang (de)"}}
+]}

@@ -1,0 +1,18 @@
+{"anno": 1989, "fonte": {"url": "https://en.wikipedia.org/wiki/1989_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1989-01-giappone", "data": "1989-03-26", "nome": "GP del Giappone", "circuito": "Suzuka", "paese": "jp", "classi": {"125": "Ezio Gianola (it)", "250": "John Kocinski (us)", "500": "Kevin Schwantz (us)"}},
+{"id": "1989-02-australia", "data": "1989-04-09", "nome": "GP d'Australia", "circuito": "Phillip Island", "paese": "au", "classi": {"125": "Àlex Crivillé (es)", "250": "Sito Pons (es)", "500": "Wayne Gardner (au)"}},
+{"id": "1989-03-stati-uniti", "data": "1989-04-16", "nome": "GP degli Stati Uniti", "circuito": "Laguna Seca", "paese": "us", "classi": {"250": "John Kocinski (us)", "500": "Wayne Rainey (us)"}},
+{"id": "1989-04-spagna", "data": "1989-04-30", "nome": "GP di Spagna", "circuito": "Jerez", "paese": "es", "classi": {"80": "Herri Torrontegui (es)", "125": "Àlex Crivillé (es)", "250": "Luca Cadalora (it)", "500": "Eddie Lawson (us)"}},
+{"id": "1989-05-nazioni", "data": "1989-05-14", "nome": "GP delle Nazioni", "circuito": "Misano", "paese": "it", "classi": {"80": "Jorge Martínez (es)", "125": "Ezio Gianola (it)", "250": "Sito Pons (es)", "500": "Pierfrancesco Chili (it)"}},
+{"id": "1989-06-germania", "data": "1989-05-28", "nome": "GP di Germania", "circuito": "Hockenheim", "paese": "de", "classi": {"80": "Peter Öttl (de)", "125": "Àlex Crivillé (es)", "250": "Sito Pons (es)", "500": "Wayne Rainey (us)"}},
+{"id": "1989-07-austria", "data": "1989-06-04", "nome": "GP d'Austria", "circuito": "Salzburgring", "paese": "at", "classi": {"125": "Hans Spaan (nl)", "250": "Sito Pons (es)", "500": "Kevin Schwantz (us)"}},
+{"id": "1989-08-jugoslavia", "data": "1989-06-11", "nome": "GP di Jugoslavia", "circuito": "Rijeka", "paese": "hr", "classi": {"80": "Peter Öttl (de)", "250": "Sito Pons (es)", "500": "Kevin Schwantz (us)"}},
+{"id": "1989-09-olanda", "data": "1989-06-24", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"80": "Peter Öttl (de)", "125": "Hans Spaan (nl)", "250": "Reinhold Roth (de)", "500": "Wayne Rainey (us)"}},
+{"id": "1989-10-belgio", "data": "1989-07-02", "nome": "GP del Belgio", "circuito": "Spa-Francorchamps", "paese": "be", "classi": {"125": "Hans Spaan (nl)", "250": "Jacques Cornu (ch)", "500": "Eddie Lawson (us)"}},
+{"id": "1989-11-francia", "data": "1989-07-16", "nome": "GP di Francia", "circuito": "Le Mans", "paese": "fr", "classi": {"125": "Jorge Martínez (es)", "250": "Carlos Cardús (es)", "500": "Eddie Lawson (us)"}},
+{"id": "1989-12-gran-bretagna", "data": "1989-08-06", "nome": "GP di Gran Bretagna", "circuito": "Donington Park", "paese": "gb", "classi": {"125": "Hans Spaan (nl)", "250": "Sito Pons (es)", "500": "Kevin Schwantz (us)"}},
+{"id": "1989-13-svezia", "data": "1989-08-13", "nome": "GP di Svezia", "circuito": "Anderstorp", "paese": "se", "classi": {"125": "Àlex Crivillé (es)", "250": "Sito Pons (es)", "500": "Eddie Lawson (us)"}},
+{"id": "1989-14-cecoslovacchia", "data": "1989-08-27", "nome": "GP di Cecoslovacchia", "circuito": "Brno", "paese": "cz", "classi": {"80": "Herri Torrontegui (es)", "125": "Àlex Crivillé (es)", "250": "Reinhold Roth (de)", "500": "Kevin Schwantz (us)"}},
+{"id": "1989-15-brasile", "data": "1989-09-17", "nome": "GP del Brasile", "circuito": "Goiânia", "paese": "br", "classi": {"250": "Luca Cadalora (it)", "500": "Kevin Schwantz (us)"}}
+]}

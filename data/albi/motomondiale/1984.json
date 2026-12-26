@@ -1,0 +1,15 @@
+{"anno": 1984, "fonte": {"url": "https://en.wikipedia.org/wiki/1984_Grand_Prix_motorcycle_racing_season", "letta": "2026-12-26"}, "stato": "Candidato",
+"gare": [
+{"id": "1984-01-sudafrica", "data": "1984-03-24", "nome": "GP del Sudafrica", "circuito": "Kyalami", "paese": "za", "classi": {"250": "Patrick Fernandez (fr)", "500": "Eddie Lawson (us)"}},
+{"id": "1984-02-italia", "data": "1984-04-15", "nome": "GP d'Italia", "circuito": "Misano", "paese": "it", "classi": {"80": "Pier Paolo Bianchi (it)", "125": "Ángel Nieto (es)", "250": "Fausto Ricci (it)", "500": "Freddie Spencer (us)"}},
+{"id": "1984-03-spagna", "data": "1984-05-06", "nome": "GP di Spagna", "circuito": "Jarama", "paese": "es", "classi": {"80": "Pier Paolo Bianchi (it)", "125": "Ángel Nieto (es)", "250": "Sito Pons (es)", "500": "Eddie Lawson (us)"}},
+{"id": "1984-04-austria", "data": "1984-05-20", "nome": "GP d'Austria", "circuito": "Salzburgring", "paese": "at", "classi": {"80": "Stefan Dörflinger (ch)", "250": "Christian Sarron (fr)", "500": "Eddie Lawson (us)"}},
+{"id": "1984-05-germania", "data": "1984-05-27", "nome": "GP di Germania", "circuito": "Nürburgring", "paese": "de", "classi": {"80": "Stefan Dörflinger (ch)", "125": "Ángel Nieto (es)", "250": "Christian Sarron (fr)", "500": "Freddie Spencer (us)"}},
+{"id": "1984-06-francia", "data": "1984-06-11", "nome": "GP di Francia", "circuito": "Paul Ricard", "paese": "fr", "classi": {"125": "Ángel Nieto (es)", "250": "Anton Mang (de)", "500": "Freddie Spencer (us)"}},
+{"id": "1984-07-jugoslavia", "data": "1984-06-17", "nome": "GP di Jugoslavia", "circuito": "Rijeka", "paese": "hr", "classi": {"80": "Stefan Dörflinger (ch)", "250": "Manfred Herweh (de)", "500": "Freddie Spencer (us)"}},
+{"id": "1984-08-olanda", "data": "1984-06-30", "nome": "GP d'Olanda", "circuito": "Assen", "paese": "nl", "classi": {"80": "Jorge Martínez (es)", "125": "Ángel Nieto (es)", "250": "Carlos Lavado (ve)", "500": "Randy Mamola (us)"}},
+{"id": "1984-09-belgio", "data": "1984-07-08", "nome": "GP del Belgio", "circuito": "Spa-Francorchamps", "paese": "be", "classi": {"80": "Stefan Dörflinger (ch)", "250": "Manfred Herweh (de)", "500": "Freddie Spencer (us)"}},
+{"id": "1984-10-gran-bretagna", "data": "1984-08-05", "nome": "GP di Gran Bretagna", "circuito": "Silverstone", "paese": "gb", "classi": {"125": "Ángel Nieto (es)", "250": "Christian Sarron (fr)", "500": "Randy Mamola (us)"}},
+{"id": "1984-11-svezia", "data": "1984-08-12", "nome": "GP di Svezia", "circuito": "Anderstorp", "paese": "se", "classi": {"125": "Fausto Gresini (it)", "250": "Manfred Herweh (de)", "500": "Eddie Lawson (us)"}},
+{"id": "1984-12-san-marino", "data": "1984-09-02", "nome": "GP di San Marino", "circuito": "Mugello", "paese": "it", "classi": {"80": "Gerhard Waibel (de)", "125": "Maurizio Vitali (it)", "250": "Manfred Herweh (de)", "500": "Randy Mamola (us)"}}
+]}
