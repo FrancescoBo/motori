@@ -56,3 +56,26 @@ Differenze e scelte:
 - Anni senza gara (1936, 1940-1948): non hanno una riga.
 
 La domenica è rispettata in tutte le edizioni, per costruzione dalla data di partenza (sempre di sabato).
+
+## Rallye Monte-Carlo (94 edizioni, 1911-2026)
+
+Fonte dei vincitori e delle vetture: [palmarès dell'Automobile Club de Monaco](https://acm.mc/automobile-club/le-club/lautomobile-club-de-monaco/palmares/?epreuve=rallye-monte-carlo), indipendente da Wikipedia. Per 2022-2023 e 2025-2026 il palmarès mette la squadra al posto della vettura: il modello è stato aggiunto dal modello di IA.
+
+Date:
+
+- 1973-2026: [Wikipedia inglese](https://en.wikipedia.org/wiki/Monte_Carlo_Rally).
+- 1949-1951, 1959: pagine di edizione di Wikipedia inglese.
+- 1960-1962, 1964, 1968-1972: [eWRC-results](https://ewrc-results.com/events/1-rallye-automobile-monte-carlo), letto dagli estratti del motore di ricerca.
+- 1939, 1953-1956, 1958: [archivio speedfreaks](http://www.dlg.speedfreaks.org/archive/www2/miscral/54miscra.html), sempre da estratti.
+- 1963, 1965-1967: compromisedinternals, Wikipedia polacca, eWRC.
+
+**Date mancanti (18):** 1911, 1912, 1924-1938, 1952.
+
+Differenze:
+
+- 1964: eWRC dà 18-21 gennaio, Autosport 18-24; usato eWRC.
+- 1968 e 1969: Autosport e Motorsport.com confermano il 25 nel 1968; per il 1969 Motorsport.com dà il 25 ed eWRC il 24; usato eWRC.
+- 1973: la tabella generale di Wikipedia dà 19-26 gennaio, la pagina dell'edizione 19-29; usato il 26.
+- 2016: la tabella dà 22-24, la pagina dell'edizione 22-25 (e nel testo 21-24); usato 22-24.
+
+Il rally dura più giorni: l'arrivo cade spesso in un giorno feriale e il controllo sulla domenica non si applica. 1939: un solo record per i due equipaggi a pari merito. Anni senza gara (1913-1923, 1940-1948, 1957, 1974): non hanno una riga.
