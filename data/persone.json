@@ -10,7 +10,7 @@
 {"id": "enea-bastianini", "nome": "Enea", "cognome": "Bastianini", "nazione": "it"},
 {"id": "celestino-vietti", "nome": "Celestino", "cognome": "Vietti", "nazione": "it"},
 {"id": "andrea-migno", "nome": "Andrea", "cognome": "Migno", "nazione": "it"},
-{"id": "frank-williams", "nome": "Frank", "cognome": "Williams", "nazione": "gb"},
+{"id": "frank-williams", "nome": "Frank", "cognome": "Williams", "nazione": "gb", "nascita": "1942-04-16", "morte": "2021-11-28"},
 {"id": "patrick-head", "nome": "Patrick", "cognome": "Head", "nazione": "gb"},
 {"id": "milt-marion", "nome": "Milt", "cognome": "Marion", "nazione": "us"},
 {"id": "bill-france", "nome": "Bill", "cognome": "France", "nazione": "us"},
@@ -56,5 +56,16 @@
 {"id": "max-biaggi", "nome": "Max", "cognome": "Biaggi", "nazione": "it", "nascita": "1971-06-26"},
 {"id": "alan-kulwicki", "nome": "Alan", "cognome": "Kulwicki", "nazione": "us", "nascita": "1954-12-14", "morte": "1993-04-01"},
 {"id": "paul-rosche", "nome": "Paul", "cognome": "Rosche", "nazione": "de", "nascita": "1934-04-01", "morte": "2016-11-15"},
-{"id": "daijiro-kato", "nome": "Daijiro", "cognome": "Kato", "nazione": "jp", "morte": "2003-04-20"}
+{"id": "daijiro-kato", "nome": "Daijiro", "cognome": "Kato", "nazione": "jp", "morte": "2003-04-20"},
+{"id": "bjorn-waldegard", "nome": "Björn", "cognome": "Waldegård", "nazione": "se"},
+{"id": "rauno-aaltonen", "nome": "Rauno", "cognome": "Aaltonen", "nazione": "fi"},
+{"id": "carlos-sainz", "nome": "Carlos", "cognome": "Sainz", "nazione": "es", "nascita": "1962-04-12"},
+{"id": "achille-varzi", "nome": "Achille", "cognome": "Varzi", "nazione": "it"},
+{"id": "william-grover-williams", "nome": "William", "cognome": "Grover-Williams", "nazione": "gb"},
+{"id": "carlo-pintacuda", "nome": "Carlo", "cognome": "Pintacuda", "nazione": "it"},
+{"id": "alessandro-della-stufa", "nome": "Alessandro", "cognome": "Della Stufa", "nazione": "it"},
+{"id": "joginder-singh", "nome": "Joginder", "cognome": "Singh", "nazione": "ke", "nascita": "1932-02-09", "morte": "2013-10-20"},
+{"id": "henry-ford-ii", "nome": "Henry", "cognome": "Ford II", "nazione": "us"},
+{"id": "danica-patrick", "nome": "Danica", "cognome": "Patrick", "nazione": "us", "nascita": "1982-03-25"},
+{"id": "gian-battista-guidotti", "nome": "Gian Battista", "cognome": "Guidotti", "nazione": "it"}
 ]

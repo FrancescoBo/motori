@@ -14,5 +14,7 @@
 {"id": "daimler", "nome": "Daimler", "nazione": "de"},
 {"id": "bimota", "nome": "Bimota", "nazione": "it"},
 {"id": "mv-agusta", "nome": "MV Agusta", "nazione": "it"},
-{"id": "firestone", "nome": "Firestone", "nazione": "us"}
+{"id": "firestone", "nome": "Firestone", "nazione": "us"},
+{"id": "mitsubishi", "nome": "Mitsubishi", "nazione": "jp"},
+{"id": "rondeau", "nome": "Rondeau", "nazione": "fr"}
 ]
