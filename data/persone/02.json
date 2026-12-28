@@ -40,5 +40,6 @@
 {"id": "john-barnard", "nome": "John", "cognome": "Barnard", "nazione": "GB", "nascita": "1946-05-04", "luogo": "Londra"},
 {"id": "mauro-forghieri", "nome": "Mauro", "cognome": "Forghieri", "nazione": "IT"},
 {"id": "bob-hall", "nome": "Bob", "cognome": "Hall", "nazione": "US"},
-{"id": "elon-musk", "nome": "Elon", "cognome": "Musk", "nazione": "US", "nascita": "1971-06-28", "luogo": "Pretoria"}
+{"id": "elon-musk", "nome": "Elon", "cognome": "Musk", "nazione": "US", "nascita": "1971-06-28", "luogo": "Pretoria"},
+{"id": "susanna-raganelli", "nome": "Susanna", "cognome": "Raganelli", "nazione": "it", "nascita": "1946-02-21"}
 ]
