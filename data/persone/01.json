@@ -14,5 +14,6 @@
 {"id": "stefan-pierer", "nome": "Stefan", "cognome": "Pierer", "nazione": "at", "nascita": "1956-11-25"},
 {"id": "paul-stoddart", "nome": "Paul", "cognome": "Stoddart", "nazione": "au"},
 {"id": "cesare-fiorio", "nome": "Cesare", "cognome": "Fiorio", "nazione": "it", "nascita": "1939-05-26", "luogo": "Torino"},
-{"id": "giancarlo-minardi", "nome": "Giancarlo", "cognome": "Minardi", "nazione": "it", "nascita": "1947-09-18", "luogo": "Faenza"}
+{"id": "giancarlo-minardi", "nome": "Giancarlo", "cognome": "Minardi", "nazione": "it", "nascita": "1947-09-18", "luogo": "Faenza"},
+{"id": "alfie-cox", "nome": "Alfie", "cognome": "Cox", "nazione": "za"}
 ]

@@ -5,5 +5,6 @@
 {"id": "bentley", "nome": "Bentley", "nazione": "gb"},
 {"id": "mazda", "nome": "Mazda", "nazione": "jp"},
 {"id": "rover", "nome": "Rover", "nazione": "gb"},
-{"id": "husqvarna", "nome": "Husqvarna", "nazione": "se"}
+{"id": "husqvarna", "nome": "Husqvarna", "nazione": "se"},
+{"id": "ktm", "nome": "KTM", "nazione": "at"}
 ]
