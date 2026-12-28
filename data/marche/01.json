@@ -6,5 +6,12 @@
 {"id": "mazda", "nome": "Mazda", "nazione": "jp"},
 {"id": "rover", "nome": "Rover", "nazione": "gb"},
 {"id": "husqvarna", "nome": "Husqvarna", "nazione": "se"},
-{"id": "ktm", "nome": "KTM", "nazione": "at"}
+{"id": "ktm", "nome": "KTM", "nazione": "at"},
+{"id": "general-motors", "nome": "General Motors", "nazione": "us"},
+{"id": "autobianchi", "nome": "Autobianchi", "nazione": "it"},
+{"id": "pirelli", "nome": "Pirelli", "nazione": "it"},
+{"id": "magneti-marelli", "nome": "Magneti Marelli", "nazione": "it"},
+{"id": "chevrolet", "nome": "Chevrolet", "nazione": "us"},
+{"id": "delorean", "nome": "DeLorean", "nazione": "us"},
+{"id": "land-rover", "nome": "Land Rover", "nazione": "gb"}
 ]

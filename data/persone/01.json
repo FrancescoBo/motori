@@ -15,5 +15,14 @@
 {"id": "paul-stoddart", "nome": "Paul", "cognome": "Stoddart", "nazione": "au"},
 {"id": "cesare-fiorio", "nome": "Cesare", "cognome": "Fiorio", "nazione": "it", "nascita": "1939-05-26", "luogo": "Torino"},
 {"id": "giancarlo-minardi", "nome": "Giancarlo", "cognome": "Minardi", "nazione": "it", "nascita": "1947-09-18", "luogo": "Faenza"},
-{"id": "alfie-cox", "nome": "Alfie", "cognome": "Cox", "nazione": "za"}
+{"id": "alfie-cox", "nome": "Alfie", "cognome": "Cox", "nazione": "za"},
+{"id": "dante-giacosa", "nome": "Dante", "cognome": "Giacosa", "nazione": "it", "nascita": "1905-01-03", "morte": "1996-03-31", "luogo": "Roma"},
+{"id": "george-selden", "nome": "George", "cognome": "Selden", "nazione": "us", "nascita": "1846-09-14", "morte": "1922-01-17", "luogo": "Clarkson"},
+{"id": "gaston-de-chasseloup-laubat", "nome": "Gaston", "cognome": "de Chasseloup-Laubat", "nazione": "fr", "nascita": "1866-06-07", "morte": "1903-11-20", "luogo": "Parigi"},
+{"id": "harley-earl", "nome": "Harley", "cognome": "Earl", "nazione": "us", "nascita": "1893-11-22", "morte": "1969-04-10"},
+{"id": "giorgetto-giugiaro", "nome": "Giorgetto", "cognome": "Giugiaro", "nazione": "it", "nascita": "1938-08-07", "luogo": "Garessio"},
+{"id": "john-delorean", "nome": "John", "cognome": "DeLorean", "nazione": "us", "nascita": "1925-01-06", "morte": "2005-03-19", "luogo": "Detroit"},
+{"id": "bela-barenyi", "nome": "Béla", "cognome": "Barényi", "nazione": "at", "nascita": "1907-03-01", "morte": "1997-05-30", "luogo": "Hirtenberg"},
+{"id": "giovanni-battista-pirelli", "nome": "Giovanni Battista", "cognome": "Pirelli", "nazione": "it", "nascita": "1848-12-27", "morte": "1932-10-20", "luogo": "Varenna"},
+{"id": "walter-arnold", "nome": "Walter", "cognome": "Arnold", "nazione": "gb"}
 ]
