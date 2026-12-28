@@ -5,11 +5,11 @@ Generato il 2026-12-28 da `tools/check_data.py`.
 - Fatti: 2629 (raccolti a mano o da modelli: 340; automatici: 2289)
 - Stato: Candidato 2558, Da rivedere 10, Verificato 61
 - Giorni con un fatto di forza 2 o 3: 332 su 366
-- Errori: 1; avvisi: 0
+- Errori: 0; avvisi: 0
 
 ## Errori
 
-- data/fatti/12.json: 1993-12-28-dakar-partenza-parigi-orioli: tipo di fonte «Altro» non ammesso
+Nessuno.
 
 ## Avvisi
 
