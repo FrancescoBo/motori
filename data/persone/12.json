@@ -2,5 +2,8 @@
 {"id": "bertha-benz", "nome": "Bertha", "cognome": "Benz", "nazione": "de", "nascita": "1849-05-03", "morte": "1944-05-05"},
 {"id": "richard-nixon", "nome": "Richard", "cognome": "Nixon", "nazione": "us", "nascita": "1913-01-09", "morte": "1994-04-22"},
 {"id": "edmund-muskie", "nome": "Edmund", "cognome": "Muskie", "nazione": "us", "nascita": "1914-03-28", "morte": "1996-03-26"},
-{"id": "george-eyston", "nome": "George", "cognome": "Eyston", "nazione": "gb", "nascita": "1897-06-28", "morte": "1979-06-11"}
+{"id": "george-eyston", "nome": "George", "cognome": "Eyston", "nazione": "gb", "nascita": "1897-06-28", "morte": "1979-06-11"},
+{"id": "charles-goodyear", "nome": "Charles", "cognome": "Goodyear", "nazione": "us", "nascita": "1800-12-29", "morte": "1860-07-01"},
+{"id": "otto-zachow", "nome": "Otto", "cognome": "Zachow", "nazione": "us"},
+{"id": "william-besserdich", "nome": "William", "cognome": "Besserdich", "nazione": "us"}
 ]
