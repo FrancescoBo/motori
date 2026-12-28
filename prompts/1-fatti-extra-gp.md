@@ -39,6 +39,17 @@ Se per un giorno non trovi niente di solido, lascialo scoperto e scrivilo nel ra
 - Per almeno 5 fatti italiani prova un giornale dell'epoca (archivio de La Stampa, archivio de l'Unità, emeroteca del CONI): è la fonte che vale di più.
 - Per ogni fatto prova a trovare una seconda fonte indipendente. Due articoli dello stesso sito, o due testate che riprendono lo stesso comunicato, valgono come una. Se non c'è, il fatto entra lo stesso con una sola.
 
+## Solo per gennaio e febbraio
+
+Si corre poco, quindi i risultati aiutano meno. Cerca prima di tutto nei **giorni scoperti** e in questi filoni: presentazioni di monoposto e di auto stradali, passaggi di pilota, fondazioni e fallimenti di case e squadre, regolamenti, brevetti, record di velocità, prove invernali, Montecarlo, Dakar e altri raid, Daytona, 1000 km di Buenos Aires, GP d'Argentina, Brasile e Sudafrica, Temporada argentina.
+
+Tieni fuori la Dakar e Daytona recenti, se non c'è una storia vera: sono già ben coperte dagli spunti. Il 29 febbraio può restare scoperto.
+
+**Piste di partenza.** Sono solo idee: data e contenuto vanno trovati e controllati sulle fonti come per ogni altro fatto, e scartati se non tornano.
+
+- **Gennaio:** Ignazio Giunti a Buenos Aires (10/1/1971); Marco Simoncelli, nascita (20/1/1987); sciopero dei piloti a Kyalami (gennaio 1982); Bernd Rosemeyer e il record in autostrada (28/1/1938); brevetto dell'auto di Karl Benz (29/1/1886); Munari e la Fulvia a Montecarlo (28/1/1972); Gilles Villeneuve, nascita (18/1/1950).
+- **Febbraio:** Hamilton annunciato alla Ferrari (1/2/2024); arrivo in parata delle Ferrari a Daytona (5/2/1967, 60 anni nel 2027); Valentino Rossi, nascita (16/2/1979); Enzo Ferrari, nascita (18/2/1898, ma registrata il 20); Dale Earnhardt a Daytona (18/2/2001); Fangio rapito a Cuba (23/2/1958); Fausto Gresini (23/2/2021); Sandro Munari (27/2/2026).
+
 ## Regole che non si discutono
 
 - **Niente dalla memoria.** Se una cosa la sai ma non trovi la pagina che la dice, non la scrivi.
