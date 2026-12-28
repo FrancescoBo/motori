@@ -28,5 +28,17 @@
 {"id": "tommi-makinen", "nome": "Tommi", "cognome": "Mäkinen", "nazione": "fi", "nascita": "1964-06-26", "luogo": "Puuppola"},
 {"id": "toprak-razgatlioglu", "nome": "Toprak", "cognome": "Razgatlıoğlu", "nazione": "tr", "nascita": "1996-10-16"},
 {"id": "trevor-bayne", "nome": "Trevor", "cognome": "Bayne", "nazione": "us", "nascita": "1991-02-19", "luogo": "Knoxville"},
-{"id": "vincenzo-lancia", "nome": "Vincenzo", "cognome": "Lancia", "nazione": "it", "nascita": "1881-08-24", "morte": "1937-02-15", "luogo": "Fobello"}
+{"id": "vincenzo-lancia", "nome": "Vincenzo", "cognome": "Lancia", "nazione": "it", "nascita": "1881-08-24", "morte": "1937-02-15", "luogo": "Fobello"},
+{"id": "felice-matteucci", "nome": "Felice", "cognome": "Matteucci", "nazione": "IT", "nascita": "1808-02-12", "morte": "1887-09-13", "luogo": "Lucca"},
+{"id": "eugenio-barsanti", "nome": "Eugenio", "cognome": "Barsanti", "nazione": "IT", "nascita": "1821-10-12", "morte": "1864-04-19", "luogo": "Pietrasanta"},
+{"id": "john-boyd-dunlop", "nome": "John Boyd", "cognome": "Dunlop", "nazione": "GB", "nascita": "1840-02-05", "morte": "1921-10-23", "luogo": "Dreghorn"},
+{"id": "robert-william-thomson", "nome": "Robert William", "cognome": "Thomson", "nazione": "GB"},
+{"id": "rudolf-diesel", "nome": "Rudolf", "cognome": "Diesel", "nazione": "DE", "nascita": "1858-03-18", "morte": "1913-09-29", "luogo": "Parigi"},
+{"id": "moritz-schroter", "nome": "Moritz", "cognome": "Schröter", "nazione": "DE"},
+{"id": "felix-wankel", "nome": "Felix", "cognome": "Wankel", "nazione": "DE", "nascita": "1902-08-13", "morte": "1988-10-09"},
+{"id": "aldo-mantovani", "nome": "Aldo", "cognome": "Mantovani", "nazione": "IT"},
+{"id": "john-barnard", "nome": "John", "cognome": "Barnard", "nazione": "GB", "nascita": "1946-05-04", "luogo": "Londra"},
+{"id": "mauro-forghieri", "nome": "Mauro", "cognome": "Forghieri", "nazione": "IT"},
+{"id": "bob-hall", "nome": "Bob", "cognome": "Hall", "nazione": "US"},
+{"id": "elon-musk", "nome": "Elon", "cognome": "Musk", "nazione": "US", "nascita": "1971-06-28", "luogo": "Pretoria"}
 ]

@@ -2,5 +2,8 @@
 {"id": "citroen", "nome": "Citroën", "nazione": "fr"},
 {"id": "fiat", "nome": "Fiat", "nazione": "it"},
 {"id": "peugeot", "nome": "Peugeot", "nazione": "fr"},
-{"id": "zust", "nome": "Züst", "nazione": "it"}
+{"id": "zust", "nome": "Züst", "nazione": "it"},
+{"id": "nsu", "nome": "NSU", "nazione": "DE"},
+{"id": "tesla", "nome": "Tesla", "nazione": "US"},
+{"id": "italdesign", "nome": "Italdesign", "nazione": "IT"}
 ]
