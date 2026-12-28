@@ -1,5 +1,9 @@
 [
 {"id": "chrysler", "nome": "Chrysler", "nazione": "us"},
 {"id": "kawasaki", "nome": "Kawasaki", "nazione": "jp"},
-{"id": "tata", "nome": "Tata", "nazione": "in"}
+{"id": "tata", "nome": "Tata", "nazione": "in"},
+{"id": "bentley", "nome": "Bentley", "nazione": "gb"},
+{"id": "mazda", "nome": "Mazda", "nazione": "jp"},
+{"id": "rover", "nome": "Rover", "nazione": "gb"},
+{"id": "husqvarna", "nome": "Husqvarna", "nazione": "se"}
 ]

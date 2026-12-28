@@ -5,5 +5,14 @@
 {"id": "mark-thatcher", "nome": "Mark", "cognome": "Thatcher", "nazione": "gb"},
 {"id": "thierry-sabine", "nome": "Thierry", "cognome": "Sabine", "nazione": "fr", "morte": "1986-01-14"},
 {"id": "daniel-balavoine", "nome": "Daniel", "cognome": "Balavoine", "nazione": "fr", "nascita": "1952-02-05", "morte": "1986-01-14"},
-{"id": "jean-bugatti", "nome": "Jean", "cognome": "Bugatti", "nazione": "fr", "nascita": "1909-01-15", "morte": "1939-08-11"}
+{"id": "jean-bugatti", "nome": "Jean", "cognome": "Bugatti", "nazione": "fr", "nascita": "1909-01-15", "morte": "1939-08-11"},
+{"id": "david-hunt", "nome": "David", "cognome": "Hunt", "nazione": "gb", "nascita": "1960-05-20", "morte": "2015-10-11"},
+{"id": "walter-owen-bentley", "nome": "Walter Owen", "cognome": "Bentley", "nazione": "gb", "nascita": "1888-09-16", "morte": "1971-08-13"},
+{"id": "chase-carey", "nome": "Chase", "cognome": "Carey", "nazione": "us", "nascita": "1953-11-22", "luogo": "Dublin"},
+{"id": "bernd-rosemeyer", "nome": "Bernd", "cognome": "Rosemeyer", "nazione": "de", "nascita": "1909-10-14", "morte": "1938-01-28", "luogo": "Lingen"},
+{"id": "karl-benz", "nome": "Karl", "cognome": "Benz", "nazione": "de", "nascita": "1844-11-25", "morte": "1929-04-04", "luogo": "Karlsruhe"},
+{"id": "stefan-pierer", "nome": "Stefan", "cognome": "Pierer", "nazione": "at", "nascita": "1956-11-25"},
+{"id": "paul-stoddart", "nome": "Paul", "cognome": "Stoddart", "nazione": "au"},
+{"id": "cesare-fiorio", "nome": "Cesare", "cognome": "Fiorio", "nazione": "it", "nascita": "1939-05-26", "luogo": "Torino"},
+{"id": "giancarlo-minardi", "nome": "Giancarlo", "cognome": "Minardi", "nazione": "it", "nascita": "1947-09-18", "luogo": "Faenza"}
 ]
