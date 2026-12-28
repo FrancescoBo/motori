@@ -1,1 +1,5 @@
-[]
+[
+{"id": "chrysler", "nome": "Chrysler", "nazione": "us"},
+{"id": "kawasaki", "nome": "Kawasaki", "nazione": "jp"},
+{"id": "tata", "nome": "Tata", "nazione": "in"}
+]

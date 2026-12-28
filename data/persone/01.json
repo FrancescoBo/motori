@@ -1,1 +1,9 @@
-[]
+[
+{"id": "ken-block", "nome": "Ken", "cognome": "Block", "nazione": "us", "morte": "2023-01-02"},
+{"id": "donald-campbell", "nome": "Donald", "cognome": "Campbell", "nazione": "gb", "morte": "1967-01-04"},
+{"id": "henry-ford", "nome": "Henry", "cognome": "Ford", "nazione": "us", "nascita": "1863-07-30", "morte": "1947-04-07"},
+{"id": "mark-thatcher", "nome": "Mark", "cognome": "Thatcher", "nazione": "gb"},
+{"id": "thierry-sabine", "nome": "Thierry", "cognome": "Sabine", "nazione": "fr", "morte": "1986-01-14"},
+{"id": "daniel-balavoine", "nome": "Daniel", "cognome": "Balavoine", "nazione": "fr", "nascita": "1952-02-05", "morte": "1986-01-14"},
+{"id": "jean-bugatti", "nome": "Jean", "cognome": "Bugatti", "nazione": "fr", "nascita": "1909-01-15", "morte": "1939-08-11"}
+]
