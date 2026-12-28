@@ -1,1 +1,6 @@
-[]
+[
+{"id": "bertone", "nome": "Bertone", "nazione": "it"},
+{"id": "citroen", "nome": "Citroën", "nazione": "fr"},
+{"id": "fiat", "nome": "Fiat", "nazione": "it"},
+{"id": "zust", "nome": "Züst", "nazione": "it"}
+]

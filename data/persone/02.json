@@ -1,1 +1,17 @@
-[]
+[
+{"id": "antonio-scarfoglio", "nome": "Antonio", "cognome": "Scarfoglio", "nazione": "it", "nascita": "1886-07-05", "morte": "1969-04-19"},
+{"id": "bobby-allison", "nome": "Bobby", "cognome": "Allison", "nazione": "us", "nascita": "1937-12-03", "morte": "2024-11-09"},
+{"id": "cale-yarborough", "nome": "Cale", "cognome": "Yarborough", "nazione": "us", "nascita": "1939-03-27", "morte": "2023-12-31"},
+{"id": "donnie-allison", "nome": "Donnie", "cognome": "Allison", "nazione": "us", "nascita": "1939-09-07"},
+{"id": "filippo-tommaso-marinetti", "nome": "Filippo Tommaso", "cognome": "Marinetti", "nazione": "it", "nascita": "1876-12-22", "morte": "1944-12-02"},
+{"id": "gianni-agnelli", "nome": "Gianni", "cognome": "Agnelli", "nazione": "it", "nascita": "1921-03-12", "morte": "2003-01-24", "luogo": "Torino"},
+{"id": "jari-matti-latvala", "nome": "Jari-Matti", "cognome": "Latvala", "nazione": "fi", "nascita": "1985-04-03"},
+{"id": "johnny-beauchamp", "nome": "Johnny", "cognome": "Beauchamp", "nazione": "us", "nascita": "1923-03-23", "morte": "1981-04-17"},
+{"id": "lee-petty", "nome": "Lee", "cognome": "Petty", "nazione": "us", "nascita": "1914-03-14", "morte": "2000-04-05"},
+{"id": "malcolm-campbell", "nome": "Malcolm", "cognome": "Campbell", "nazione": "gb", "nascita": "1885-03-11", "morte": "1948-12-31"},
+{"id": "nuccio-bertone", "nome": "Nuccio", "cognome": "Bertone", "nazione": "it", "nascita": "1914-07-04", "morte": "1997-02-26"},
+{"id": "richard-petty", "nome": "Richard", "cognome": "Petty", "nazione": "us", "nascita": "1937-07-02"},
+{"id": "sandro-pertini", "nome": "Sandro", "cognome": "Pertini", "nazione": "it", "nascita": "1896-09-25", "morte": "1990-02-24"},
+{"id": "sebastien-loeb", "nome": "Sébastien", "cognome": "Loeb", "nazione": "fr", "nascita": "1974-02-26"},
+{"id": "vincenzo-lancia", "nome": "Vincenzo", "cognome": "Lancia", "nazione": "it", "nascita": "1881-08-24", "morte": "1937-02-15", "luogo": "Fobello"}
+]
