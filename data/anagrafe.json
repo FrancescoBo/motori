@@ -141,5 +141,6 @@
 "max-biaggi": {"nascita": "1971-06-26", "morte": null, "luogo": "Roma", "fonte": "https://it.wikipedia.org/wiki/Max_Biaggi", "letta": "2026-12-26"},
 "fernando-minoia": {"nascita": "1884-06-02", "morte": "1940-06-27", "luogo": "Milano", "fonte": "https://it.wikipedia.org/wiki/Ferdinando_Minoia", "letta": "2026-12-26", "nota": "Persona registrata come Ferdinando Minoia, pilota automobilistico."},
 "guido-scagliarini": {"nascita": "1914-11-14", "morte": "2017-08-04", "luogo": "Finale Emilia", "fonte": "https://it.wikipedia.org/wiki/Guido_Scagliarini", "letta": "2026-12-26"},
-"alex-criville": {"nascita": "1970-03-04", "morte": null, "luogo": "Barcellona", "fonte": "https://en.wikipedia.org/wiki/%C3%80lex_Crivill%C3%A9", "letta": "2026-12-26"}
+"alex-criville": {"nascita": "1970-03-04", "morte": null, "luogo": "Barcellona", "fonte": "https://en.wikipedia.org/wiki/%C3%80lex_Crivill%C3%A9", "letta": "2026-12-26"},
+"edi-orioli": {"nascita": "1962-12-05", "morte": null, "luogo": "Udine", "fonte": "https://en.wikipedia.org/wiki/Edi_Orioli", "letta": "2026-12-28"}
 }
