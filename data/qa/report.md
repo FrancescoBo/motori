@@ -1,9 +1,9 @@
 # Controllo dei dati
 
-Generato il 2026-12-28 da `tools/check_data.py`.
+Generato il 2026-12-30 da `tools/check_data.py`.
 
-- Fatti: 2629 (raccolti a mano o da modelli: 340; automatici: 2289)
-- Stato: Candidato 2555, Da rivedere 10, Verificato 64
+- Fatti: 2629 (raccolti a mano o da modelli: 341; automatici: 2288)
+- Stato: Candidato 2549, Verificato 70, Da rivedere 10
 - Giorni con un fatto di forza 2 o 3: 332 su 366
 - Errori: 0; avvisi: 0
 
@@ -17,7 +17,7 @@ Nessuno.
 
 ## Equilibrio della raccolta
 
-- 01: 82 fatti; F1 29%, moto 12%; dal 2010 in poi 13% (obiettivo: massimo 25%); nascite e morti 21% (massimo 20%); italiani 43%
+- 01: 83 fatti; F1 30%, moto 12%; dal 2010 in poi 13% (obiettivo: massimo 25%); nascite e morti 20% (massimo 20%); italiani 42%
 - 02: 75 fatti; F1 29%, moto 16%; dal 2010 in poi 17% (obiettivo: massimo 25%); nascite e morti 25% (massimo 20%); italiani 44%
 - 03: 69 fatti; F1 45%, moto 22%; dal 2010 in poi 35% (obiettivo: massimo 25%); nascite e morti 22% (massimo 20%); italiani 52%
 - 04: 49 fatti; F1 29%, moto 20%; dal 2010 in poi 0% (obiettivo: massimo 25%); nascite e morti 18% (massimo 20%); italiani 53%
